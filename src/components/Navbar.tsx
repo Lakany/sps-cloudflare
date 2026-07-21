@@ -31,11 +31,12 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 group">
-            <div className="relative">
-              <div className="bg-gradient-to-br from-[#f0a500] to-[#d4890a] text-white px-3 py-1.5 rounded-lg text-sm font-black tracking-wider shadow-lg shadow-[#d4890a]/30 group-hover:shadow-[#d4890a]/50 transition-shadow">
-                SPS
-              </div>
-              <div className="absolute -inset-1 bg-[#d4890a]/20 rounded-lg blur opacity-0 group-hover:opacity-100 transition-opacity" />
+            <div className="relative flex items-center">
+              <img
+                src="/logo.jfif"
+                alt="SPS International Logo"
+                className="h-10 w-auto object-contain group-hover:brightness-110 transition-all duration-300"
+              />
             </div>
             <div className="hidden sm:block">
               <span className="font-bold text-white text-lg tracking-tight">Space Saver</span>

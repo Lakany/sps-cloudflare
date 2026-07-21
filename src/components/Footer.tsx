@@ -26,9 +26,11 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-5">
-              <div className="bg-gradient-to-br from-[#f0a500] to-[#d4890a] text-white px-3 py-1.5 rounded-lg text-sm font-black tracking-wider shadow-lg shadow-[#d4890a]/20">
-                SPS
-              </div>
+              <img
+                src="/logo.jfif"
+                alt="SPS International Logo"
+                className="h-10 w-auto object-contain"
+              />
               <div>
                 <span className="font-bold text-lg">Space Saver</span>
                 <span className="block text-[10px] text-white/40 uppercase tracking-[0.2em]">International</span>

@@ -35,7 +35,7 @@ export default function Navbar() {
               <img
                 src="/logo.png"
                 alt="SPS International Logo"
-                className="h-10 w-auto object-contain group-hover:brightness-110 transition-all duration-300"
+                className="h-14 w-auto object-contain group-hover:brightness-110 transition-all duration-300"
               />
             </div>
             <div className="hidden sm:block">

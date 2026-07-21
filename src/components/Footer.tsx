@@ -29,7 +29,7 @@ export default function Footer() {
               <img
                 src="/logo.png"
                 alt="SPS International Logo"
-                className="h-10 w-auto object-contain"
+                className="h-14 w-auto object-contain"
               />
               <div>
                 <span className="font-bold text-lg">Space Saver</span>

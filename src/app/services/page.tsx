@@ -8,7 +8,7 @@ const services = [
     id: "racking",
     title: "Racking & Storage Solutions",
     subtitle: "Maximize Every Square Meter",
-    desc: "Comprehensive range of industrial racking systems designed to maximize your warehouse space and operational efficiency. From single-bay selective racking to high-density drive-in systems.",
+    desc: "Comprehensive range of industrial racking systems designed to maximize your warehouse space and operational efficiency. From selective pallet racking to high-density drive-in systems.",
     features: [
       "Selective Pallet Racking",
       "Drive-In / Drive-Through Racking",
@@ -21,6 +21,7 @@ const services = [
     ],
     gradient: "from-blue-600 to-indigo-700",
     bgGlow: "from-blue-500/10",
+    image: "/forklift2.jfif",
     icon: (
       <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
@@ -66,6 +67,7 @@ const services = [
     ],
     gradient: "from-[#d4890a] to-[#a06800]",
     bgGlow: "from-[#d4890a]/10",
+    image: "/forklift1.jfif",
     icon: (
       <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0" />
@@ -152,13 +154,26 @@ export default function Services() {
                   <div className={`${i % 2 === 1 ? "lg:order-1" : ""}`}>
                     <div className="relative">
                       <div className={`absolute -inset-4 bg-gradient-to-br ${s.bgGlow} to-transparent rounded-3xl blur-2xl`} />
-                      <div className={`relative bg-gradient-to-br ${s.gradient} rounded-3xl aspect-[4/3] flex items-center justify-center shadow-2xl overflow-hidden`}>
-                        <div className="absolute inset-0 hero-grid opacity-10" />
-                        <div className="relative text-white/30">{s.icon}</div>
-                        <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/40 to-transparent p-8">
-                          <p className="text-white/80 text-sm font-medium">{s.features.length}+ Solutions Available</p>
+                      {s.image ? (
+                        <div className="relative rounded-3xl overflow-hidden shadow-2xl h-[300px] md:h-[400px] border-4 border-white">
+                          <img
+                            src={s.image}
+                            alt={s.title}
+                            className="w-full h-full object-cover object-center"
+                          />
+                          <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/60 to-transparent p-8">
+                            <p className="text-white/80 text-sm font-medium">{s.features.length}+ Solutions Available</p>
+                          </div>
                         </div>
-                      </div>
+                      ) : (
+                        <div className={`relative bg-gradient-to-br ${s.gradient} rounded-3xl aspect-[4/3] flex items-center justify-center shadow-2xl overflow-hidden`}>
+                          <div className="absolute inset-0 hero-grid opacity-10" />
+                          <div className="relative text-white/30">{s.icon}</div>
+                          <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/40 to-transparent p-8">
+                            <p className="text-white/80 text-sm font-medium">{s.features.length}+ Solutions Available</p>
+                          </div>
+                        </div>
+                      )}
                     </div>
                   </div>
                 </div>

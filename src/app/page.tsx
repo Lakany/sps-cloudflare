@@ -67,29 +67,29 @@ export default function Home() {
   return (
     <>
       {/* Hero */}
-      <section className="relative min-h-screen flex items-center bg-[#0c1f3f] overflow-hidden">
+      <section className="relative min-h-screen flex items-center bg-[#0c1f3f]">
         {/* Animated grid background */}
         <div className="absolute inset-0">
           <div className="absolute inset-0 hero-grid opacity-30" />
-          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-[#d4890a]/5 rounded-full blur-[120px]" />
-          <div className="absolute bottom-0 right-0 w-[600px] h-[600px] bg-blue-500/5 rounded-full blur-[100px]" />
+          <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[600px] h-[600px] sm:w-[800px] sm:h-[800px] bg-[#d4890a]/5 rounded-full blur-[120px]" />
+          <div className="absolute bottom-0 right-0 w-[400px] h-[400px] sm:w-[600px] sm:h-[600px] bg-blue-500/5 rounded-full blur-[100px]" />
         </div>
 
-        {/* Floating orbs */}
-        <div className="absolute top-20 left-10 w-3 h-3 bg-[#f0a500]/30 rounded-full animate-float" />
-        <div className="absolute top-40 right-20 w-2 h-2 bg-blue-400/30 rounded-full animate-float delay-200" />
-        <div className="absolute bottom-40 left-1/4 w-4 h-4 bg-[#f0a500]/20 rounded-full animate-float delay-400" />
+        {/* Floating orbs - hidden on mobile for performance */}
+        <div className="absolute top-20 left-10 w-3 h-3 bg-[#f0a500]/30 rounded-full animate-float hidden sm:block" />
+        <div className="absolute top-40 right-20 w-2 h-2 bg-blue-400/30 rounded-full animate-float delay-200 hidden sm:block" />
+        <div className="absolute bottom-40 left-1/4 w-4 h-4 bg-[#f0a500]/20 rounded-full animate-float delay-400 hidden sm:block" />
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-32">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-32">
           <div className="max-w-4xl">
             <div className="animate-fade-up opacity-0">
-              <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/5 border border-white/10 rounded-full mb-8">
+              <div className="inline-flex items-center gap-2 px-4 py-2 bg-white/5 border border-white/10 rounded-full mb-6 sm:mb-8">
                 <div className="w-2 h-2 bg-[#f0a500] rounded-full animate-pulse" />
                 <span className="text-white/60 text-sm font-medium">Established 2004 — Jordan</span>
               </div>
             </div>
 
-            <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-black text-white leading-[0.95] mb-8 animate-fade-up opacity-0 delay-100">
+            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-black text-white leading-tight mb-6 sm:mb-8 animate-fade-up opacity-0 delay-100">
               Warehousing
               <br />
               <span className="text-gradient">Solutions</span> &amp;
@@ -97,7 +97,7 @@ export default function Home() {
               Advanced Storage
             </h1>
 
-            <p className="text-lg md:text-xl text-white/50 max-w-2xl mb-10 leading-relaxed animate-fade-up opacity-0 delay-200">
+            <p className="text-base md:text-lg text-white/50 max-w-2xl mb-8 sm:mb-10 leading-relaxed animate-fade-up opacity-0 delay-200">
               Jordan&apos;s premier provider of racking systems, material handling equipment,
               forklift trucks, and industrial doors. From design to installation and beyond.
             </p>
@@ -105,7 +105,7 @@ export default function Home() {
             <div className="flex flex-col sm:flex-row gap-4 animate-fade-up opacity-0 delay-300">
               <Link
                 href="/services"
-                className="group relative px-8 py-4 bg-gradient-to-r from-[#f0a500] to-[#d4890a] rounded-xl font-bold text-white shadow-2xl shadow-[#d4890a]/30 hover:shadow-[#d4890a]/50 transition-all duration-300 hover:scale-105 text-center"
+                className="group relative px-6 sm:px-8 py-3.5 sm:py-4 bg-gradient-to-r from-[#f0a500] to-[#d4890a] rounded-xl font-bold text-white shadow-2xl shadow-[#d4890a]/30 hover:shadow-[#d4890a]/50 transition-all duration-300 hover:scale-105 text-center"
               >
                 <span className="relative z-10 flex items-center justify-center gap-2">
                   Explore Services
@@ -116,15 +116,15 @@ export default function Home() {
               </Link>
               <Link
                 href="/contact"
-                className="px-8 py-4 border-2 border-white/15 hover:border-white/30 rounded-xl font-bold text-white/70 hover:text-white transition-all duration-300 text-center hover:bg-white/5"
+                className="px-6 sm:px-8 py-3.5 sm:py-4 border-2 border-white/15 hover:border-white/30 rounded-xl font-bold text-white/70 hover:text-white transition-all duration-300 text-center hover:bg-white/5"
               >
                 Contact Us
               </Link>
             </div>
           </div>
 
-          {/* Scroll indicator */}
-          <div className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-40">
+          {/* Scroll indicator - hidden on mobile */}
+          <div className="absolute bottom-6 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 opacity-40 hidden sm:flex">
             <span className="text-xs text-white/40 uppercase tracking-widest">Scroll</span>
             <div className="w-5 h-8 border-2 border-white/20 rounded-full flex justify-center pt-1.5">
               <div className="w-1 h-2 bg-white/40 rounded-full scroll-indicator" />
@@ -133,17 +133,17 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Stats */}
-      <section className="relative -mt-16 z-10">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="glass-dark rounded-2xl p-8 grid grid-cols-2 md:grid-cols-4 gap-8 shadow-2xl shadow-black/20">
+      {/* Stats - fixed overlap on mobile */}
+      <section className="relative z-10 -mt-12 sm:-mt-16 px-4 sm:px-0">
+        <div className="max-w-6xl mx-auto">
+          <div className="glass-dark rounded-2xl p-4 sm:p-8 grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8 shadow-2xl shadow-black/20">
             {stats.map((stat) => (
               <div key={stat.label} className="text-center">
-                <div className="text-3xl md:text-4xl font-black text-white mb-1">
+                <div className="text-2xl sm:text-3xl md:text-4xl font-black text-white mb-1">
                   <CountUp target={stat.value} />
                   <span className="text-[#f0a500]">{stat.suffix}</span>
                 </div>
-                <div className="text-xs text-white/40 uppercase tracking-wider">{stat.label}</div>
+                <div className="text-[10px] sm:text-xs text-white/40 uppercase tracking-wider">{stat.label}</div>
               </div>
             ))}
           </div>
@@ -216,27 +216,27 @@ export default function Home() {
       </section>
 
       {/* Services */}
-      <section className="py-28 bg-gray-50 relative overflow-hidden">
+      <section className="py-16 sm:py-28 bg-gray-50 relative overflow-hidden">
         <div className="absolute bottom-0 left-0 w-72 h-72 bg-[#d4890a]/5 rounded-full blur-[80px]" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
-            <div className="text-center mb-16">
+            <div className="text-center mb-12 sm:mb-16">
               <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-widest mb-4">What We Do</span>
-              <h2 className="text-4xl md:text-5xl font-black text-[#0c1f3f]">Our Services</h2>
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-[#0c1f3f]">Our Services</h2>
             </div>
           </ScrollReveal>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
             {services.map((s, i) => (
               <ScrollReveal key={s.title} delay={i * 0.1}>
-                <div className="group relative bg-white rounded-2xl p-7 border border-gray-100 card-hover cursor-pointer overflow-hidden">
+                <div className="group relative bg-white rounded-2xl p-5 sm:p-7 border border-gray-100 card-hover cursor-pointer overflow-hidden">
                   <div className={`absolute inset-0 bg-gradient-to-br ${s.gradient} opacity-0 group-hover:opacity-5 transition-opacity duration-500`} />
                   <div className="relative">
-                    <div className={`w-14 h-14 bg-gradient-to-br ${s.gradient} rounded-2xl flex items-center justify-center text-white mb-5 shadow-lg group-hover:scale-110 transition-transform duration-300`}>
+                    <div className={`w-12 h-12 sm:w-14 sm:h-14 bg-gradient-to-br ${s.gradient} rounded-2xl flex items-center justify-center text-white mb-4 sm:mb-5 shadow-lg group-hover:scale-110 transition-transform duration-300`}>
                       {s.icon}
                     </div>
-                    <h3 className="font-bold text-lg text-[#0c1f3f] mb-3">{s.title}</h3>
-                    <p className="text-sm text-gray-500 leading-relaxed mb-5">{s.desc}</p>
+                    <h3 className="font-bold text-base sm:text-lg text-[#0c1f3f] mb-2 sm:mb-3">{s.title}</h3>
+                    <p className="text-sm text-gray-500 leading-relaxed mb-4 sm:mb-5">{s.desc}</p>
                     <div className="flex items-center gap-2 text-[#d4890a] font-semibold text-sm group-hover:gap-3 transition-all">
                       Learn More
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -252,18 +252,18 @@ export default function Home() {
       </section>
 
       {/* Clients Marquee */}
-      <section className="py-16 bg-white border-y border-gray-100 overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8">
+      <section className="py-12 sm:py-16 bg-white border-y border-gray-100 overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6 sm:mb-8">
           <ScrollReveal>
             <p className="text-center text-sm text-gray-400 uppercase tracking-widest font-medium">Trusted by Industry Leaders</p>
           </ScrollReveal>
         </div>
         <div className="relative">
-          <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-white to-transparent z-10" />
-          <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-white to-transparent z-10" />
-          <div className="flex gap-16 items-center marquee whitespace-nowrap">
+          <div className="absolute left-0 top-0 bottom-0 w-20 sm:w-32 bg-gradient-to-r from-white to-transparent z-10" />
+          <div className="absolute right-0 top-0 bottom-0 w-20 sm:w-32 bg-gradient-to-l from-white to-transparent z-10" />
+          <div className="flex gap-8 sm:gap-16 items-center marquee whitespace-nowrap">
             {[...clients, ...clients].map((client, i) => (
-              <span key={i} className="text-xl font-bold text-gray-200 hover:text-[#d4890a] transition-colors cursor-default">
+              <span key={i} className="text-lg sm:text-xl font-bold text-gray-200 hover:text-[#d4890a] transition-colors cursor-default">
                 {client}
               </span>
             ))}
@@ -272,30 +272,30 @@ export default function Home() {
       </section>
 
       {/* CTA */}
-      <section className="relative py-24 bg-[#0c1f3f] overflow-hidden">
+      <section className="relative py-16 sm:py-24 bg-[#0c1f3f]">
         <div className="absolute inset-0">
           <div className="absolute inset-0 hero-grid opacity-20" />
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#d4890a]/10 rounded-full blur-[120px]" />
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] sm:w-[500px] sm:h-[500px] bg-[#d4890a]/10 rounded-full blur-[120px]" />
         </div>
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <ScrollReveal>
-            <h2 className="text-4xl md:text-5xl font-black text-white mb-6">
+            <h2 className="text-3xl md:text-4xl lg:text-5xl font-black text-white mb-6">
               Ready to <span className="text-gradient">Optimize</span> Your Warehouse?
             </h2>
-            <p className="text-white/40 text-lg mb-10 max-w-2xl mx-auto">
+            <p className="text-white/40 text-base md:text-lg mb-8 sm:mb-10 max-w-2xl mx-auto">
               Get in touch with our team for a free consultation and customized warehousing solution
               tailored to your specific needs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 href="/contact"
-                className="px-10 py-4 bg-gradient-to-r from-[#f0a500] to-[#d4890a] hover:from-[#d4890a] hover:to-[#f0a500] text-white rounded-xl font-bold text-lg shadow-2xl shadow-[#d4890a]/30 hover:shadow-[#d4890a]/50 transition-all duration-300 hover:scale-105 animate-pulse-glow"
+                className="px-8 sm:px-10 py-3.5 sm:py-4 bg-gradient-to-r from-[#f0a500] to-[#d4890a] hover:from-[#d4890a] hover:to-[#f0a500] text-white rounded-xl font-bold text-base sm:text-lg shadow-2xl shadow-[#d4890a]/30 hover:shadow-[#d4890a]/50 transition-all duration-300 hover:scale-105"
               >
                 Request a Free Quote
               </Link>
               <Link
                 href="/services"
-                className="px-10 py-4 border-2 border-white/15 hover:border-white/30 text-white/70 hover:text-white rounded-xl font-bold text-lg transition-all duration-300 hover:bg-white/5"
+                className="px-8 sm:px-10 py-3.5 sm:py-4 border-2 border-white/15 hover:border-white/30 text-white/70 hover:text-white rounded-xl font-bold text-base sm:text-lg transition-all duration-300 hover:bg-white/5"
               >
                 View Services
               </Link>

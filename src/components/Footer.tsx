@@ -27,7 +27,7 @@ export default function Footer() {
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-5">
               <img
-                src="/logo.jfif"
+                src="/logo.png"
                 alt="SPS International Logo"
                 className="h-10 w-auto object-contain"
               />

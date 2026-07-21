@@ -33,7 +33,7 @@ export default function Navbar() {
           <Link href="/" className="flex items-center gap-3 group">
             <div className="relative flex items-center">
               <img
-                src="/logo.jfif"
+                src="/logo.png"
                 alt="SPS International Logo"
                 className="h-10 w-auto object-contain group-hover:brightness-110 transition-all duration-300"
               />

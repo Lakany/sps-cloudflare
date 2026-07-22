@@ -31,7 +31,7 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 group">
             <img
-              src="https://sps-intl.com/wp-content/uploads/2021/03/icon-1.png"
+              src="/sps-logo-ar.png"
               alt="SPS Logo"
               className="h-12 w-auto group-hover:scale-105 transition-transform"
             />

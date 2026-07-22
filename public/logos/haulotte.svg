@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80">
+  <rect width="200" height="80" fill="white"/>
+  <text x="20" y="52" font-family="Arial" font-size="28" font-weight="400" fill="#666" letter-spacing="4">Haulotte</text>
+  <polygon points="155,25 185,40 155,55" fill="#E30613"/>
+  <polygon points="170,25 200,40 170,55" fill="#E30613"/>
+</svg>

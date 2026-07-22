@@ -365,11 +365,11 @@ export default function Home() {
       </section>
 
       {/* Clients Marquee */}
-      <section className="py-20 bg-[#0a0f1c] relative overflow-hidden">
+      <section className="py-16 sm:py-20 bg-[#0a0f1c] relative overflow-hidden">
         <div className="absolute inset-0 hero-grid opacity-20" />
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#d4890a]/5 rounded-full blur-[150px]" />
 
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
           <ScrollReveal>
             <div className="text-center">
               <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">Trusted By</span>
@@ -379,13 +379,13 @@ export default function Home() {
         </div>
 
         <div className="relative overflow-hidden">
-          <div className="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-[#0a0f1c] to-transparent z-10" />
-          <div className="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-[#0a0f1c] to-transparent z-10" />
-          <div className="flex marquee">
-            {[...clients, ...clients].map((client, i) => (
-              <div key={i} className="flex-shrink-0 px-8 py-4">
-                <div className="glass rounded-xl px-8 py-5 whitespace-nowrap">
-                  <span className="text-white/40 font-semibold text-sm tracking-wide">{client}</span>
+          <div className="absolute left-0 top-0 bottom-0 w-16 sm:w-32 bg-gradient-to-r from-[#0a0f1c] to-transparent z-10" />
+          <div className="absolute right-0 top-0 bottom-0 w-16 sm:w-32 bg-gradient-to-l from-[#0a0f1c] to-transparent z-10" />
+          <div className="flex marquee-fast sm:marquee">
+            {[...clients, ...clients, ...clients].map((client, i) => (
+              <div key={i} className="flex-shrink-0 px-3 sm:px-6 py-3">
+                <div className="glass rounded-lg sm:rounded-xl px-5 sm:px-8 py-3 sm:py-5 whitespace-nowrap">
+                  <span className="text-white/40 font-semibold text-xs sm:text-sm tracking-wide">{client}</span>
                 </div>
               </div>
             ))}

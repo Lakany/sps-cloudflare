@@ -328,9 +328,13 @@ body {
   animation: marquee 35s linear infinite;
 }
 
+.marquee-fast {
+  animation: marquee 15s linear infinite;
+}
+
 @keyframes marquee {
   0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
+  100% { transform: translateX(-33.333%); }
 }
 
 .scroll-indicator {

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
 import { useState } from "react";
+import { subServices } from "@/lib/services-data";
 
 const categories = [
   {
@@ -213,22 +214,33 @@ export default function Services() {
 
           {/* Sub-services Grid */}
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {current.subs.map((sub, i) => (
-              <ScrollReveal key={sub.name} delay={i * 0.06}>
-                <div className="group glass-card rounded-2xl overflow-hidden h-full">
-                  <div className="image-overlay h-48">
-                    <img src={sub.img} alt={sub.name} className="w-full h-full object-cover" loading="lazy" />
+            {current.subs.map((sub, i) => {
+              const slug = subServices.find((s) => s.name === sub.name)?.slug;
+              return (
+                <ScrollReveal key={sub.name} delay={i * 0.06}>
+                  <div className="group glass-card rounded-2xl overflow-hidden h-full flex flex-col">
+                    <div className="image-overlay h-48">
+                      <img src={sub.img} alt={sub.name} className="w-full h-full object-cover" loading="lazy" />
+                    </div>
+                    <div className="p-6 flex flex-col flex-1">
+                      <span className={`inline-block text-[10px] font-bold uppercase tracking-widest mb-2 bg-gradient-to-r ${current.gradient} bg-clip-text text-transparent`}>
+                        {sub.tag}
+                      </span>
+                      <h3 className="font-bold text-lg text-[#0a0f1c] mb-2 group-hover:text-[#d4890a] transition-colors">{sub.name}</h3>
+                      <p className="text-sm text-gray-400 leading-relaxed flex-1">{sub.desc}</p>
+                      {slug && (
+                        <Link href={`/products/${slug}`} className="inline-flex items-center gap-2 mt-4 text-sm font-semibold text-[#d4890a] hover:text-[#a06800] transition-colors">
+                          Learn More
+                          <svg className="w-4 h-4 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                          </svg>
+                        </Link>
+                      )}
+                    </div>
                   </div>
-                  <div className="p-6">
-                    <span className={`inline-block text-[10px] font-bold uppercase tracking-widest mb-2 bg-gradient-to-r ${current.gradient} bg-clip-text text-transparent`}>
-                      {sub.tag}
-                    </span>
-                    <h3 className="font-bold text-lg text-[#0a0f1c] mb-2 group-hover:text-[#d4890a] transition-colors">{sub.name}</h3>
-                    <p className="text-sm text-gray-400 leading-relaxed">{sub.desc}</p>
-                  </div>
-                </div>
-              </ScrollReveal>
-            ))}
+                </ScrollReveal>
+              );
+            })}
           </div>
         </div>
       </section>

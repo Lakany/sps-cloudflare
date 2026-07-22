@@ -6,10 +6,29 @@ import ScrollReveal from "@/components/ScrollReveal";
 export default function Contact() {
   const [form, setForm] = useState({ name: "", email: "", phone: "", company: "", subject: "", message: "" });
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    setSubmitted(true);
+    setSending(true);
+
+    try {
+      const res = await fetch("https://formspree.io/f/xjkyqkgg", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(form),
+      });
+
+      if (res.ok) {
+        setSubmitted(true);
+      } else {
+        alert("Error sending message. Please try again.");
+      }
+    } catch {
+      alert("Network error. Please try again.");
+    } finally {
+      setSending(false);
+    }
   };
 
   return (
@@ -188,9 +207,10 @@ export default function Contact() {
                       </div>
                       <button
                         type="submit"
-                        className="w-full px-8 py-4 bg-gradient-to-r from-[#f0a500] to-[#d4890a] hover:from-[#d4890a] hover:to-[#f0a500] text-white rounded-xl font-bold text-base shadow-xl shadow-[#d4890a]/25 hover:shadow-[#d4890a]/40 transition-all duration-300 hover:scale-[1.02]"
+                        disabled={sending}
+                        className="w-full px-8 py-4 bg-gradient-to-r from-[#f0a500] to-[#d4890a] hover:from-[#d4890a] hover:to-[#f0a500] text-white rounded-xl font-bold text-base shadow-xl shadow-[#d4890a]/25 hover:shadow-[#d4890a]/40 transition-all duration-300 hover:scale-[1.02] disabled:opacity-50 disabled:cursor-not-allowed"
                       >
-                        Send Message
+                        {sending ? "Sending..." : "Send Message"}
                       </button>
                     </div>
                   </form>

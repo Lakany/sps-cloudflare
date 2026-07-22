@@ -393,6 +393,72 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Partners */}
+      <section className="py-20 bg-white relative overflow-hidden">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <ScrollReveal>
+            <div className="text-center mb-14">
+              <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">Our Partners</span>
+              <h2 className="text-3xl md:text-4xl font-black text-[#0a0f1c]">World-Class Brands</h2>
+            </div>
+          </ScrollReveal>
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+            {[
+              { name: "STILL", desc: "Forklift Trucks", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg" },
+              { name: "HAULOTTE", desc: "Access Platforms", img: "https://sps-intl.com/wp-content/uploads/2021/07/turkish_technic_1_1500x1000.jpg" },
+              { name: "EIKTO", desc: "Lithium Batteries", img: "https://sps-intl.com/wp-content/uploads/2024/06/1212.png" },
+              { name: "Atlanta Stretch", desc: "Packaging Machines", img: "https://sps-intl.com/wp-content/uploads/2021/05/1.png" },
+            ].map((p, i) => (
+              <ScrollReveal key={p.name} delay={i * 0.1}>
+                <div className="group relative rounded-2xl overflow-hidden h-48 cursor-pointer">
+                  <img src={p.img} alt={p.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1c]/80 via-[#0a0f1c]/20 to-transparent" />
+                  <div className="absolute bottom-0 left-0 right-0 p-5">
+                    <h3 className="font-black text-white text-lg">{p.name}</h3>
+                    <p className="text-white/50 text-xs">{p.desc}</p>
+                  </div>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Why Choose Us */}
+      <section className="py-24 bg-gray-50 relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#d4890a]/3 rounded-full blur-[120px]" />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <ScrollReveal>
+            <div className="text-center mb-16">
+              <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">Why Choose Us</span>
+              <h2 className="text-3xl md:text-4xl font-black text-[#0a0f1c]">The SPS Advantage</h2>
+            </div>
+          </ScrollReveal>
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              { title: "Warehouse Total Solution", desc: "We don't sell products alone. We study your construction and plans to provide complete solutions for storage, forklifts, doors and more.", icon: "M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5" },
+              { title: "20+ Years Experience", desc: "Established in 2004, we have over 20 years of expertise in providing warehousing solutions across Jordan and the Middle East.", icon: "M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" },
+              { title: "6 Maintenance Teams", desc: "Quick response with 6 dedicated maintenance teams ready to serve you. Well trained and equipped with latest tools.", icon: "M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z" },
+              { title: "Spare Parts Warehouse", desc: "Our own spare parts warehouse ensures no delays. If not in stock, obtained in a short time.", icon: "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" },
+              { title: "Battery Services", desc: "Latest equipment for battery inspection, diagnosis, repairs and regeneration for lead acid batteries.", icon: "M13 10V3L4 14h7v7l9-11h-7z" },
+              { title: "Regional Coverage", desc: "Serving clients across Jordan and neighboring countries with unchallenged dedication to quality.", icon: "M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064" },
+            ].map((item, i) => (
+              <ScrollReveal key={item.title} delay={i * 0.08}>
+                <div className="glass-card rounded-2xl p-7 h-full">
+                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-[#d4890a] to-[#a06800] flex items-center justify-center text-white mb-5 shadow-lg shadow-[#d4890a]/20">
+                    <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d={item.icon} />
+                    </svg>
+                  </div>
+                  <h3 className="font-bold text-lg text-[#0a0f1c] mb-2">{item.title}</h3>
+                  <p className="text-sm text-gray-400 leading-relaxed">{item.desc}</p>
+                </div>
+              </ScrollReveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* CTA */}
       <section className="py-28 bg-white relative overflow-hidden">
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-[#d4890a]/3 rounded-full blur-[120px]" />

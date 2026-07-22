@@ -11,9 +11,7 @@ export default function Footer() {
             {/* Brand */}
             <div className="sm:col-span-2 lg:col-span-1">
               <Link href="/" className="flex items-center gap-3 mb-5">
-                <div className="w-10 h-10 bg-gradient-to-br from-[#d4890a] to-[#a06800] rounded-xl flex items-center justify-center shadow-lg shadow-[#d4890a]/20">
-                  <span className="text-white font-black text-lg">S</span>
-                </div>
+                <img src="https://sps-intl.com/wp-content/uploads/2021/03/icon-1.png" alt="SPS Logo" className="h-12 w-auto" />
                 <div>
                   <span className="font-black text-white text-lg">SPS</span>
                   <span className="block text-[9px] text-white/30 uppercase tracking-[0.2em] -mt-0.5">Space Saver International</span>

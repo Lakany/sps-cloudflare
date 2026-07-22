@@ -105,44 +105,50 @@ const clients = [
 const brands = [
   {
     name: "STILL",
+    logo: "/logos/still.svg",
     desc: "World leader in intralogistics. Electric, diesel and LPG forklift trucks, warehouse equipment, racking systems and fully automated solutions. 100+ years of innovation.",
-    color: "#003399",
-    gradient: "from-[#003399] to-[#0055cc]",
+    color: "#FF6600",
+    gradient: "from-[#FF6600] to-[#FF8833]",
     tagline: "Simply Efficient",
   },
   {
     name: "HÖRMANN",
+    logo: "/logos/hoermann.svg",
     desc: "Europe's largest manufacturer of doors. Industrial sectional doors, high-speed PVC doors, garage doors, loading technology and entrance doors for commercial and residential.",
-    color: "#005baa",
-    gradient: "from-[#005baa] to-[#0088e0]",
+    color: "#FFB800",
+    gradient: "from-[#003366] to-[#004488]",
     tagline: "Innovation für Tor und Tür",
   },
   {
     name: "HAULOTTE",
+    logo: "/logos/haulotte.svg",
     desc: "World leading manufacturer of aerial work platforms. Scissor lifts, telescopic booms, articulating booms, telehandlers and vertical masts. Global solutions provider.",
-    color: "#e30613",
-    gradient: "from-[#e30613] to-[#ff3344]",
+    color: "#E30613",
+    gradient: "from-[#E30613] to-[#ff3344]",
     tagline: "Reach New Heights",
   },
   {
     name: "INKEMA",
+    logo: "/logos/inkema.svg",
     desc: "Spanish specialists in loading bays and industrial doors. Dock levellers, shelters, high-speed doors, sectional doors and complete loading dock solutions.",
-    color: "#c8a200",
-    gradient: "from-[#c8a200] to-[#e6b800]",
+    color: "#D4A017",
+    gradient: "from-[#D4A017] to-[#e6b800]",
     tagline: "Loading Bay Solutions",
   },
   {
     name: "BMP",
+    logo: "/logos/bmp.svg",
     desc: "PT Berca Mandiri Perkasa. Forklift sales, rental, service and spare parts. Electric and diesel forklifts for heavy duty industrial operations.",
-    color: "#ff6600",
-    gradient: "from-[#ff6600] to-[#ff8833]",
+    color: "#333333",
+    gradient: "from-[#333333] to-[#555555]",
     tagline: "Heavy Duty Solutions",
   },
   {
     name: "DITEC",
+    logo: "/logos/ditec.svg",
     desc: "Automatic doors and gate systems. Industrial, commercial and residential door solutions with advanced automation and smart control technology.",
-    color: "#0066cc",
-    gradient: "from-[#0066cc] to-[#0099ff]",
+    color: "#1a171b",
+    gradient: "from-[#1a171b] to-[#333]",
     tagline: "Smart Automation",
   },
 ];
@@ -454,17 +460,27 @@ export default function Home() {
                   <div className="bg-white rounded-2xl border border-gray-100 p-5 h-full flex flex-col items-center justify-center text-center hover:shadow-2xl transition-all duration-500 cursor-pointer min-h-[170px] relative overflow-hidden">
                     <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${brand.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
                     <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style={{ background: `radial-gradient(circle at center, ${brand.color}08 0%, transparent 70%)` }} />
-                    <div className="h-14 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform duration-500 relative z-10">
-                      <span className="font-black text-2xl tracking-tight" style={{ color: brand.color, letterSpacing: "-0.02em" }}>
-                        {brand.name}
-                      </span>
+                    <div className="h-16 flex items-center justify-center mb-2 group-hover:scale-110 transition-transform duration-500 relative z-10">
+                      <img
+                        src={brand.logo}
+                        alt={brand.name}
+                        className="max-h-14 max-w-[120px] object-contain"
+                        onError={(e) => {
+                          const target = e.target as HTMLImageElement;
+                          target.style.display = "none";
+                          target.nextElementSibling?.classList.remove("hidden");
+                        }}
+                      />
+                      <span className="hidden font-black text-xl" style={{ color: brand.color }}>{brand.name}</span>
                     </div>
+                    <h3 className="font-bold text-sm text-[#0a0f1c] relative z-10">{brand.name}</h3>
                     <p className="text-[10px] text-gray-400 mt-0.5 relative z-10 uppercase tracking-widest">{brand.tagline}</p>
                   </div>
                   <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-72 opacity-0 group-hover:opacity-100 pointer-events-none transition-all duration-300 z-50 group-hover:translate-y-0 translate-y-2">
                     <div className="rounded-2xl p-5 shadow-2xl relative" style={{ background: `linear-gradient(135deg, ${brand.color}f0, ${brand.color}cc)` }}>
                       <div className="flex items-center gap-3 mb-2">
-                        <span className="font-black text-white text-lg">{brand.name}</span>
+                        <img src={brand.logo} alt={brand.name} className="h-6 object-contain brightness-0 invert" onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
+                        <span className="font-bold text-white text-sm">{brand.name}</span>
                       </div>
                       <p className="text-white/80 text-xs leading-relaxed">{brand.desc}</p>
                     </div>

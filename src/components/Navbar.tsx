@@ -31,9 +31,9 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 group">
             <img
-              src="/sps-logo-ar.png"
+              src="/sps-icon.png"
               alt="SPS Logo"
-              className="h-12 w-auto group-hover:scale-105 transition-transform"
+              className="h-10 w-auto group-hover:scale-105 transition-transform"
             />
             <div className="hidden sm:block">
               <span className="font-black text-white text-lg tracking-tight">SPS</span>

@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 const siteUrl = "https://sps.molyn.top";
-const logoUrl = "/sps-icon.svg";
-const fullLogo = "/sps-icon.svg";
+const logoUrl = "/sps-icon.png";
+const fullLogo = "/sps-icon.png";
 
 export const metadata: Metadata = {
   title: "SPS International | Warehousing Solutions & Material Handling",

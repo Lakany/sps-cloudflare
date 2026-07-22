@@ -1,74 +1,49 @@
-# دليل إعداد موقع SPS International
+# SPS International - Website
 
-## نظرة عامة
-هذا الموقع الإلكتروني الخاص بشركة Space Saver International (SPS) - شركة أردنية متخصصة في حلول التخزين والمعدات الصناعية.
+## Overview
+Professional corporate website for Space Saver International (SPS) - a Jordanian warehousing solutions company established in 2004.
 
-## المتطلبات الأساسية
-- حساب GitHub
-- حساب Vercel (للنشر)
-- بريد إلكتروني للشركة (مثل: info@sps-intl.com)
+## Pages
+- `/` - Home (hero, stats, services, partners, clients, why choose us)
+- `/about` - About us, mission, timeline
+- `/services` - All 7 product categories with sub-services
+- `/after-sales` - Maintenance, spare parts, battery services
+- `/contact` - Formspree contact form, map, real contact info
+- `/products/[slug]` - 20 individual product detail pages
 
-## خطوات النشر
+## Product Categories
+1. **Storage Solutions** - Shuttle, Conventional, Drive-in, Pallet Live, Long Span, Light, Mezzanine
+2. **STILL Forklifts** - Electric, Diesel, LPG, Reach, Order Pickers, Platform Trucks, etc.
+3. **Door Solutions** - Sectional, High Speed, Rolling, Cold Chain, Hinged, Garage, Air Curtains
+4. **HAULOTTE Platforms** - Scissor Lifts, Telescopic Booms, Telehandlers, etc.
+5. **Lithium Ion Batteries** - EIKTO partnership
+6. **Pallets & Packaging** - CS3, EURO H1, D1, CR3, Stretch Wrapping, Strappers
+7. **After Sales Services** - Maintenance, Quick Response, Spare Parts, Battery Services
 
-### 1. ربط المشروع بحسابك
-1. سجل الدخول إلى حسابك على Vercel
-2. اضغط على "New Project"
-3. اختر المستودع `Lakany/sps`
-4. اضغط على "Deploy"
+## Tech Stack
+- Next.js 16 (App Router)
+- Tailwind CSS
+- TypeScript
+- Formspree (contact form)
+- Static export (`output: "export"`)
 
-### 2. إعداد إرسال النماذج (Feedback/Quote)
-النموذج في صفحة الاتصال يحتاج إعداد لإرسال الرسائل.
+## Deployment
+- Pushed to GitHub: `Lakany/sps`
+- Vercel auto-deploys from GitHub
+- Static export with `out/` directory
 
-**طريقة سهلة - استخدام Formspree:**
-1. اذهب إلى [formspree.io](https://formspree.io)
-2. أنشئ حسابًا مجانيًا
-3. أضف بريدك الإلكتروني
-4. استخدم رابط API في النموذج
+## Images
+All product images reference sps-intl.com CDN directly.
 
-**الطريقة البديلة - تعديل ملف النموذج:**
-افتح الملف `src/app/contact/page.tsx` وغير رابط الإرسال:
+## Contact Info
+- Tel: +962 6 4899 800
+- Mob: +962 79 825 0071
+- Fax: +962 6 4899 801
+- Email: info@sps-intl.com
+- Address: 3 Tudmor St. Marka Ash Shamaliyya, P.O. Box 1510, Amman 11947, Jordan
+- Hours: Sat-Thu 9:00-17:00
 
-```jsx
-<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-```
-
-### 3. تحديث الصور في صفحة الخدمات
-الصور الحالية موجودة في المجلد `public/`:
-- `shuttle-racking.jpg` - صورة نظام الرفوف المتحركة
-- `forklift1.jpg` - صورة رافعات STILL
-- `forklift2.jpg` - صورة أنظمة التخزين
-- `industrial-door.jpg` - صورة الأبواب الصناعية
-- `warehouse-interior.jpg` - صورة داخل المستودع
-- `pallets.jpg` - صورة البليتات والتغليف
-
-**لتغيير الصور:**
-1. ضع الصورة الجديدة في المجلد `public/`
-2. غير اسمها حسب المطلوب
-3. احفظ وانتظر النشر التلقائي
-
-### 4. تحديث المعلومات الاتصالية
-لتحديث العناوين والمعلومات:
-1. افتح الملف `src/components/Footer.tsx`
-2. غير العنوان والبريد الإلكتروني والهاتف
-
-## هيكل الملفات المهمة
-
-```
-src/
-├── app/
-│   ├── page.tsx          (الصفحة الرئيسية)
-│   ├── about/page.tsx    (عن الشركة)
-│   ├── services/page.tsx (الخدمات)
-│   └── contact/page.tsx  (اتصل بنا)
-├── components/
-│   ├── Navbar.tsx        (القائمة العلوية)
-│   ├── Footer.tsx        ( التذييل)
-│   └── ScrollReveal.tsx  (تأثيرات التمرير)
-└── public/               (الصور والملفات)
-```
-
-## ملاحظات مهمة
-- كل تغيير تقوم به يتم نشره تلقائيًا خلال 30-60 ثانية
-- لا تحتاج إلى إعداد قاعدة بيانات
-- الموقع مُحسّن للهواتف المحمولة
-- جميع الصور مُحسّنة للسرعة
+## Social
+- Facebook: facebook.com/sps.int
+- LinkedIn: linkedin.com/company/sps-intl
+- YouTube: UCtrLYGglBnb7a2wvAnZ-w8A

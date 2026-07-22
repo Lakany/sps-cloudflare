@@ -22,7 +22,7 @@ const categories = [
     subs: [
       { name: "Shuttle Racking", tag: "Maximum Space Utilization", img: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle-1.jpg", desc: "Semi-automated high-density storage. Up to 80% more capacity than regular solutions. LIFO and FIFO possible. Speed: 0.8 m/s loaded. Load capacity: 25-1500 kg." },
       { name: "Conventional Pallet Racking", tag: "Selectivity", img: "https://sps-intl.com/wp-content/uploads/2021/04/conventional-pallet-racking-warehouse.jpg", desc: "Most universal system for direct single access to each pallet. Total stock control. Maximum adaptability to any load type. Can be combined with longspan beams." },
-      { name: "Drive-in Racking", tag: "Zero Dead Space", img: "https://sps-in1.com/wp-content/uploads/2021/05/drive-in-racking-food-industry.jpg", desc: "Storage by accumulation principle. Up to 85% space utilization. LIFO and FIFO systems. Three types: single drive-in, double drive-in, and drive-through." },
+      { name: "Drive-in Racking", tag: "Zero Dead Space", img: "https://sps-intl.com/wp-content/uploads/2021/05/drive-in-racking-food-industry.jpg", desc: "Storage by accumulation principle. Up to 85% space utilization. LIFO and FIFO systems. Three types: single drive-in, double drive-in, and drive-through." },
       { name: "Pallet Live Storage", tag: "Efficient & Ultra-Dense", img: "https://sps-intl.com/wp-content/uploads/2021/04/live.jpg", desc: "Gravity-based FIFO/LIFO storage. Fewer aisles needed. Back-up stock in each lane. Reduces travel time and energy costs." },
       { name: "Long Span Shelving", tag: "Storage for All Requirements", img: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle1111.jpg", desc: "Manual selection shelving for medium-sized goods. Adjustable shelf levels. Easy installation and reconfiguration." },
       { name: "Light Shelving", tag: "Spare Parts and Archive", img: "https://sps-intl.com/wp-content/uploads/2021/05/live2.jpg", desc: "Light duty shelving for spare parts, archives and small items. Easy access and organization." },
@@ -195,20 +195,12 @@ export default function Services() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Category Header */}
           <ScrollReveal>
-            <div className="flex flex-col lg:flex-row gap-10 mb-16 items-start">
-              <div className="flex-1">
-                <div className={`inline-flex items-center gap-3 w-16 h-16 rounded-2xl bg-gradient-to-br ${current.gradient} text-white mb-6 shadow-xl`}>
-                  {current.icon}
-                </div>
-                <h2 className="text-4xl md:text-5xl font-black text-[#0a0f1c] mb-4">{current.title}</h2>
-                <p className="text-gray-400 text-lg leading-relaxed max-w-2xl">{current.desc}</p>
+            <div className="flex flex-col items-center text-center mb-16">
+              <div className={`w-20 h-20 rounded-2xl bg-gradient-to-br ${current.gradient} flex items-center justify-center text-white mb-6 shadow-xl`}>
+                {current.icon}
               </div>
-              <div className="lg:w-[420px] flex-shrink-0">
-                <div className="relative rounded-2xl overflow-hidden shadow-2xl">
-                  <img src={current.image} alt={current.title} className="w-full h-64 lg:h-72 object-cover" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1c]/60 to-transparent" />
-                </div>
-              </div>
+              <h2 className="text-4xl md:text-5xl font-black text-[#0a0f1c] mb-4">{current.title}</h2>
+              <p className="text-gray-400 text-lg leading-relaxed max-w-2xl">{current.desc}</p>
             </div>
           </ScrollReveal>
 

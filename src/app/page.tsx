@@ -13,8 +13,8 @@ const stats = [
 
 const services = [
   {
-    title: "Racking & Storage",
-    desc: "Heavy-duty racking systems, pallet racking, mezzanine floors, and custom storage solutions designed for maximum space efficiency.",
+    title: "Storage Solutions",
+    desc: "Shuttle racking, conventional pallet racking, drive-in racking, and mezzanine systems for maximum space utilization.",
     gradient: "from-blue-600 to-blue-800",
     icon: (
       <svg className="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -23,18 +23,8 @@ const services = [
     ),
   },
   {
-    title: "Material Handling",
-    desc: "Complete material handling solutions including conveyors, lift tables, and automated systems for streamlined warehouse operations.",
-    gradient: "from-emerald-600 to-emerald-800",
-    icon: (
-      <svg className="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2" />
-      </svg>
-    ),
-  },
-  {
-    title: "Forklift Trucks",
-    desc: "Authorized dealer for STILL forklifts — electric, diesel, and LPG models from 1.5 to 16 tons with full after-sales service.",
+    title: "STILL Forklifts",
+    desc: "Authorized dealer for STILL forklifts — electric, diesel, and LPG trucks with full after-sales service and genuine spare parts.",
     gradient: "from-[#d4890a] to-[#a06800]",
     icon: (
       <svg className="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -43,12 +33,22 @@ const services = [
     ),
   },
   {
-    title: "Industrial Doors",
-    desc: "High-speed roller doors, sectional overhead doors, fire-rated doors, and loading dock equipment for commercial and industrial facilities.",
+    title: "Door Solutions",
+    desc: "Industrial doors, hinged doors, loading technology, garage doors, and air curtains for every facility.",
     gradient: "from-purple-600 to-purple-800",
     icon: (
       <svg className="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z" />
+      </svg>
+    ),
+  },
+  {
+    title: "Access Platforms",
+    desc: "HAULOTTE access platforms and lifters — scissor lifts, boom lifts, and personnel lifts for safe work at height.",
+    gradient: "from-emerald-600 to-emerald-800",
+    icon: (
+      <svg className="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2" />
       </svg>
     ),
   },
@@ -59,8 +59,10 @@ const clients = [
   "STILL GmbH",
   "Royal Jordanian Airlines",
   "Jordan Free Zones",
-  "Oasis 500",
   "Aqaba Development Corporation",
+  "Arab Potash Company",
+  "Jordan Phosphate Mines",
+  "Saudi Private Aviation",
 ];
 
 export default function Home() {

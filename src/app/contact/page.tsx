@@ -67,7 +67,12 @@ export default function Contact() {
                       icon: "M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z",
                       icon2: "M15 11a3 3 0 11-6 0 3 3 0 016 0z",
                       title: "Visit Us",
-                      lines: ["Tadmur Street, Marka", "Amman 1510, Jordan"],
+                      lines: ["3 Tudmor St. Marka Ash Shamaliyya", "P.O. Box 1510 Amman 11947 Jordan"],
+                    },
+                    {
+                      icon: "M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z",
+                      title: "Call Us",
+                      lines: ["Tel: +962 6 4899 800", "Mob: +962 79 825 0071", "Fax: +962 6 4899 801"],
                     },
                     {
                       icon: "M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9",
@@ -77,7 +82,7 @@ export default function Contact() {
                     {
                       icon: "M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z",
                       title: "Working Hours",
-                      lines: ["Sun - Thu: 8:00 AM - 5:00 PM", "Friday & Saturday: Closed"],
+                      lines: ["Sat - Thu: 9:00 AM - 5:00 PM", "Friday: Closed"],
                     },
                   ].map((item) => (
                     <div key={item.title} className="flex items-start gap-4 group">

@@ -94,14 +94,51 @@ const services = [
 ];
 
 const clients = [
-  "Aqaba Container Terminal",
-  "STILL GmbH",
   "Royal Jordanian Airlines",
   "Jordan Free Zones",
   "Aqaba Development Corporation",
   "Arab Potash Company",
   "Jordan Phosphate Mines",
   "Saudi Private Aviation",
+];
+
+const brands = [
+  {
+    name: "STILL",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/STILL_Logo.svg/200px-STILL_Logo.svg.png",
+    desc: "World leader in intralogistics. Electric, diesel and LPG forklift trucks, warehouse equipment, racking systems and fully automated solutions.",
+    color: "#003399",
+  },
+  {
+    name: "HÖRMANN",
+    logo: "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Hoermann_logo.png/200px-Hoermann_logo.png",
+    desc: "Europe's largest manufacturer of doors. Industrial doors, sectional doors, garage doors, loading technology and entrance doors.",
+    color: "#005baa",
+  },
+  {
+    name: "HAULOTTE",
+    logo: "https://companieslogo.com/img/orig/HAUP-e53c5354.png",
+    desc: "World leading manufacturer of aerial work platforms. Scissor lifts, boom lifts, telehandlers and vertical masts for rental and sale.",
+    color: "#e30613",
+  },
+  {
+    name: "INKEMA",
+    logo: "https://www.inkema.com/wp-content/uploads/2021/09/inkema-logo.png",
+    desc: "Specialists in loading bays and industrial doors. Dock levellers, shelters, high-speed doors and complete loading solutions.",
+    color: "#00a651",
+  },
+  {
+    name: "BMP",
+    logo: "https://berca-mp.co.id/wp-content/uploads/2021/08/logo-BMP.png",
+    desc: "PT Berca Mandiri Perkasa. Forklift sales, rental, service and spare parts. Electric and diesel forklifts for heavy duty operations.",
+    color: "#ff6600",
+  },
+  {
+    name: "DITEC",
+    logo: "https://ditecdoors.com/wp-content/uploads/2022/09/ditec-logo.png",
+    desc: "Automatic doors and gate systems. Industrial, commercial and residential door solutions with advanced automation technology.",
+    color: "#0066cc",
+  },
 ];
 
 function Particles() {
@@ -393,29 +430,45 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Partners */}
+      {/* Partners / Dealers */}
       <section className="py-20 bg-white relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center mb-14">
-              <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">Our Partners</span>
-              <h2 className="text-3xl md:text-4xl font-black text-[#0a0f1c]">World-Class Brands</h2>
+              <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">Authorized Dealer</span>
+              <h2 className="text-3xl md:text-4xl font-black text-[#0a0f1c]">Our Agencies</h2>
             </div>
           </ScrollReveal>
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-            {[
-              { name: "STILL", desc: "Forklift Trucks", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg" },
-              { name: "HAULOTTE", desc: "Access Platforms", img: "https://sps-intl.com/wp-content/uploads/2021/07/turkish_technic_1_1500x1000.jpg" },
-              { name: "EIKTO", desc: "Lithium Batteries", img: "https://sps-intl.com/wp-content/uploads/2024/06/1212.png" },
-              { name: "Atlanta Stretch", desc: "Packaging Machines", img: "https://sps-intl.com/wp-content/uploads/2021/05/1.png" },
-            ].map((p, i) => (
-              <ScrollReveal key={p.name} delay={i * 0.1}>
-                <div className="group relative rounded-2xl overflow-hidden h-48 cursor-pointer">
-                  <img src={p.img} alt={p.name} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1c]/80 via-[#0a0f1c]/20 to-transparent" />
-                  <div className="absolute bottom-0 left-0 right-0 p-5">
-                    <h3 className="font-black text-white text-lg">{p.name}</h3>
-                    <p className="text-white/50 text-xs">{p.desc}</p>
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 sm:gap-6">
+            {brands.map((brand, i) => (
+              <ScrollReveal key={brand.name} delay={i * 0.08}>
+                <div className="group relative">
+                  {/* Card */}
+                  <div className="bg-white rounded-2xl border border-gray-100 p-6 h-full flex flex-col items-center justify-center text-center hover:shadow-xl hover:border-gray-200 transition-all duration-500 cursor-pointer min-h-[160px]">
+                    {/* Logo */}
+                    <div className="h-14 flex items-center justify-center mb-3 group-hover:scale-110 transition-transform duration-500">
+                      <img
+                        src={brand.logo}
+                        alt={brand.name}
+                        className="max-h-12 max-w-[100px] object-contain"
+                        onError={(e) => {
+                          const target = e.target as HTMLImageElement;
+                          target.style.display = "none";
+                          target.nextElementSibling?.classList.remove("hidden");
+                        }}
+                      />
+                      <span className="hidden font-black text-xl" style={{ color: brand.color }}>{brand.name}</span>
+                    </div>
+                    <h3 className="font-bold text-sm text-[#0a0f1c]">{brand.name}</h3>
+                  </div>
+                  {/* Tooltip on hover */}
+                  <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-64 opacity-0 group-hover:opacity-100 pointer-events-none transition-all duration-300 z-50 group-hover:translate-y-0 translate-y-2">
+                    <div className="bg-[#0a0f1c] rounded-xl p-4 shadow-2xl">
+                      <div className="w-8 h-0.5 rounded-full mb-2" style={{ background: brand.color }} />
+                      <h4 className="font-bold text-white text-sm mb-1">{brand.name}</h4>
+                      <p className="text-white/50 text-xs leading-relaxed">{brand.desc}</p>
+                    </div>
+                    <div className="w-3 h-3 bg-[#0a0f1c] rotate-45 mx-auto -mt-1.5" />
                   </div>
                 </div>
               </ScrollReveal>

@@ -7,18 +7,17 @@ import CountUp from "@/components/CountUp";
 const services = [
   {
     id: "racking",
-    title: "Racking & Storage Solutions",
-    subtitle: "Maximize Every Square Meter",
-    desc: "Comprehensive range of industrial racking systems designed to maximize your warehouse space and operational efficiency. From selective pallet racking to high-density drive-in systems.",
+    title: "Storage Solutions",
+    subtitle: "Maximum Space Utilization",
+    desc: "We are one of the leading solution providers of racking and advanced storage solutions. Our comprehensive range includes everything from shuttle racking to mezzanine systems, designed to maximize your warehouse space.",
     features: [
-      "Selective Pallet Racking",
-      "Drive-In / Drive-Through Racking",
-      "Push-Back Racking",
-      "Cantilever Racking",
-      "Mezzanine Floors",
-      "Multi-Tier Racking",
-      "Mobile Racking Systems",
-      "Custom Storage Solutions",
+      "Shuttle Racking",
+      "Conventional Pallet Racking",
+      "Drive-in Racking",
+      "Pallet Live Storage",
+      "Long Span Shelving",
+      "Light Shelving",
+      "Mezzanine Racking System",
     ],
     gradient: "from-blue-600 to-indigo-700",
     bgGlow: "from-blue-500/10",
@@ -30,41 +29,23 @@ const services = [
     ),
   },
   {
-    id: "handling",
-    title: "Material Handling Equipment",
-    subtitle: "Streamline Your Operations",
-    desc: "Complete range of material handling solutions to streamline your warehouse and production operations. Engineered for efficiency and built to last.",
-    features: [
-      "Conveyor Systems",
-      "Scissor Lift Tables",
-      "Pallet Jacks & Stackers",
-      "Dock Levelers",
-      "Warehouse Trolleys",
-      "Automated Guided Vehicles",
-      "Custom Handling Solutions",
-    ],
-    gradient: "from-emerald-600 to-teal-700",
-    bgGlow: "from-emerald-500/10",
-    icon: (
-      <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2" />
-      </svg>
-    ),
-  },
-  {
     id: "forklifts",
-    title: "Forklift Trucks",
-    subtitle: "Powered by STILL",
-    desc: "Authorized dealer for STILL forklifts — the world leader in material handling. Full range of electric, diesel, and LPG models with comprehensive after-sales support.",
+    title: "STILL Forklift Trucks",
+    subtitle: "Simply Efficient",
+    desc: "STILL provides the right truck for every situation. Whether they are high lift pallet trucks, warehousing trucks or order pickers with electric, diesel or LP gas drives — they are all highly optimized in strength, precision, ergonomics, safety and environmental responsibility.",
     features: [
-      "Electric Forklifts (1.5 - 8 tons)",
-      "Diesel Forklifts (2 - 16 tons)",
-      "LPG Forklifts",
+      "Electric Forklift Trucks",
+      "Diesel and LP Gas Forklift Trucks",
       "Reach Trucks",
-      "Pallet Trucks & Stackers",
+      "Platform Trucks and Tractors",
+      "High Lift Pallet Trucks",
+      "Double Stacker Trucks",
+      "Low Lift Pallet Trucks",
       "Order Pickers",
-      "Full After-Sales Service",
-      "Genuine Spare Parts",
+      "Order Picking Stacker Trucks",
+      "Tugger Trains",
+      "Hand Pallet Trucks",
+      "Explosion Protection",
     ],
     gradient: "from-[#d4890a] to-[#a06800]",
     bgGlow: "from-[#d4890a]/10",
@@ -77,17 +58,16 @@ const services = [
   },
   {
     id: "doors",
-    title: "Industrial Doors",
-    subtitle: "Security Meets Performance",
-    desc: "High-performance doors and loading dock solutions for commercial and industrial facilities. Engineered for durability, speed, and energy efficiency.",
+    title: "Door Solutions",
+    subtitle: "Smart Solutions for Every Facility",
+    desc: "Don't limit yourself to traditional doors and the standard sizes. We provide smart solutions for industrial facilities, commercial buildings, and residential projects with various track applications.",
     features: [
-      "High-Speed Roller Doors",
-      "Sectional Overhead Doors",
-      "Fire-Rated Doors",
-      "Loading Dock Equipment",
-      "Dock Shelters & Seals",
+      "Industrial Doors",
+      "Hinged Doors",
+      "Loading Technology",
+      "Garage Doors",
+      "Air Curtains",
       "Automatic Door Systems",
-      "Insulated Cold Storage Doors",
     ],
     gradient: "from-purple-600 to-violet-700",
     bgGlow: "from-purple-500/10",
@@ -95,6 +75,48 @@ const services = [
     icon: (
       <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z" />
+      </svg>
+    ),
+  },
+  {
+    id: "handling",
+    title: "HAULOTTE Access Platforms",
+    subtitle: "Reach New Heights",
+    desc: "HAULOTTE access platforms and lifters for safe and efficient work at height. From scissor lifts to boom lifts, we provide the right equipment for every application.",
+    features: [
+      "Scissor Lifts",
+      "Boom Lifts",
+      "Vertical Mast Lifts",
+      "Personnel Lifts",
+      "Lithium Ion Batteries",
+      "Custom Solutions",
+    ],
+    gradient: "from-emerald-600 to-teal-700",
+    bgGlow: "from-emerald-500/10",
+    icon: (
+      <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2" />
+      </svg>
+    ),
+  },
+  {
+    id: "pallets",
+    title: "Pallets & Packaging",
+    subtitle: "Tight and Safe",
+    desc: "Complete range of plastic pallets and packaging solutions for warehousing and logistics. Hygienic, durable, and designed for long life.",
+    features: [
+      "Plastic Pallets",
+      "Packaging Solutions",
+      "Custom Sizes Available",
+      "Hygienic Materials",
+      "Long Life Duration",
+      "Recyclable Products",
+    ],
+    gradient: "from-rose-600 to-pink-700",
+    bgGlow: "from-rose-500/10",
+    icon: (
+      <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
       </svg>
     ),
   },

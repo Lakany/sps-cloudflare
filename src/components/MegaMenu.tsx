@@ -105,7 +105,7 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
     <div
       ref={menuRef}
       onMouseLeave={handleMouseLeave}
-      className="absolute top-full left-0 right-0 bg-white/95 backdrop-blur-xl border-t border-gray-100 shadow-2xl shadow-black/10 z-50"
+      className="absolute top-full left-0 right-0 bg-white backdrop-blur-xl border-t border-gray-200 shadow-[0_20px_60px_-10px_rgba(0,0,0,0.3)] z-50"
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex">

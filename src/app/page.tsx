@@ -441,8 +441,7 @@ export default function Home() {
                   <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-72 opacity-0 group-hover:opacity-100 pointer-events-none transition-all duration-300 z-50 group-hover:translate-y-0 translate-y-2">
                     <div className="rounded-2xl p-5 shadow-2xl relative" style={{ background: `linear-gradient(135deg, ${brand.color}f0, ${brand.color}cc)` }}>
                       <div className="flex items-center gap-3 mb-2">
-                        <img src={brand.logo} alt={brand.name} className="h-6 object-contain brightness-0 invert" onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
-                        <span className="font-bold text-white text-sm">{brand.name}</span>
+                        <span className="font-bold text-white text-lg">{brand.name}</span>
                       </div>
                       <p className="text-white/80 text-xs leading-relaxed">{brand.desc}</p>
                     </div>

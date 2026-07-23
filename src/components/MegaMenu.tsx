@@ -112,19 +112,32 @@ const categories: Category[] = [
 
 export default function MegaMenu({ onClose }: { onClose: () => void }) {
   const [activeIndex, setActiveIndex] = useState<number | null>(0);
+  const [isVisible, setIsVisible] = useState(false);
+  const [isAnimatingOut, setIsAnimatingOut] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
   const closeTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const activeCat = activeIndex !== null ? categories[activeIndex] : null;
 
   useEffect(() => {
+    requestAnimationFrame(() => setIsVisible(true));
+  }, []);
+
+  useEffect(() => {
     const handleClick = (e: MouseEvent) => {
       if (menuRef.current && !menuRef.current.contains(e.target as Node)) {
-        onClose();
+        handleClose();
       }
     };
     document.addEventListener("mousedown", handleClick);
     return () => document.removeEventListener("mousedown", handleClick);
-  }, [onClose]);
+  }, []);
+
+  const handleClose = () => {
+    setIsAnimatingOut(true);
+    setTimeout(() => {
+      onClose();
+    }, 250);
+  };
 
   useEffect(() => {
     return () => {
@@ -134,8 +147,22 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
 
   return (
     <>
-      <div className="fixed inset-0 z-40 bg-black/10 backdrop-blur-[1px]" onClick={onClose} />
-      <div ref={menuRef} className="absolute top-full left-1/2 -translate-x-1/2 w-full max-w-5xl z-50 pt-2">
+      <div
+        className={`fixed inset-0 z-40 transition-all duration-300 ${
+          isAnimatingOut ? "bg-transparent" : "bg-black/15 backdrop-blur-[2px]"
+        }`}
+        onClick={handleClose}
+      />
+      <div
+        ref={menuRef}
+        className={`absolute top-full left-1/2 -translate-x-1/2 w-full max-w-5xl z-50 pt-2 transition-all duration-300 ease-out origin-top ${
+          isAnimatingOut
+            ? "opacity-0 scale-y-95 translate-y-[-8px]"
+            : isVisible
+            ? "opacity-100 scale-y-100 translate-y-0"
+            : "opacity-0 scale-y-95 translate-y-[-8px]"
+        }`}
+      >
         <div className="bg-white rounded-2xl shadow-2xl shadow-black/15 border border-gray-100 overflow-hidden flex min-h-[400px]">
           <div className="w-[240px] shrink-0 bg-gray-50/80 border-r border-gray-100 py-2">
             {categories.map((cat, i) => (
@@ -149,10 +176,11 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
                 }`}
               >
                 <span
-                  className="w-9 h-9 rounded-lg flex items-center justify-center shrink-0 transition-transform duration-150"
+                  className="w-9 h-9 rounded-lg flex items-center justify-center shrink-0 transition-all duration-200"
                   style={{
                     backgroundColor: activeIndex === i ? cat.color + "18" : cat.color + "0a",
                     color: cat.color,
+                    transform: activeIndex === i ? "scale(1.05)" : "scale(1)",
                   }}
                 >
                   {cat.icon}
@@ -167,7 +195,10 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
 
           <div className="flex-1 p-6 overflow-hidden">
             {activeCat && (
-              <div key={activeCat.label} className="animate-fade-in">
+              <div
+                key={activeCat.label}
+                className="animate-mega-panel"
+              >
                 <div className="flex items-center justify-between mb-5">
                   <div>
                     <h3 className="text-base font-bold text-gray-900">{activeCat.label}</h3>
@@ -175,7 +206,7 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
                   </div>
                   <Link
                     href={activeCat.href}
-                    onClick={onClose}
+                    onClick={handleClose}
                     className="text-xs font-semibold px-3 py-1.5 rounded-lg transition-colors"
                     style={{ color: activeCat.color, backgroundColor: activeCat.color + "12" }}
                   >
@@ -183,14 +214,18 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
                   </Link>
                 </div>
                 <div className="grid grid-cols-2 gap-2">
-                  {activeCat.children.map((child) => (
+                  {activeCat.children.map((child, idx) => (
                     <Link
                       key={child.label}
                       href={child.href}
-                      onClick={onClose}
-                      className="flex items-start gap-3 p-3 rounded-xl hover:bg-gray-50 transition-all duration-150 group"
+                      onClick={handleClose}
+                      className="flex items-start gap-3 p-3 rounded-xl hover:bg-gray-50 transition-all duration-150 group mega-item"
+                      style={{ animationDelay: `${idx * 30}ms` }}
                     >
-                      <div className="w-8 h-8 rounded-lg shrink-0 flex items-center justify-center mt-0.5" style={{ backgroundColor: activeCat.color + "10" }}>
+                      <div
+                        className="w-8 h-8 rounded-lg shrink-0 flex items-center justify-center mt-0.5 transition-transform duration-200 group-hover:scale-110"
+                        style={{ backgroundColor: activeCat.color + "10" }}
+                      >
                         <svg className="w-4 h-4" style={{ color: activeCat.color }} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                         </svg>

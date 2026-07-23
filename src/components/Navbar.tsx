@@ -34,7 +34,7 @@ export default function Navbar() {
   };
 
   const handleMegaLeave = () => {
-    megaTimeoutRef.current = setTimeout(() => setMegaOpen(false), 300);
+    megaTimeoutRef.current = setTimeout(() => setMegaOpen(false), 200);
   };
 
   return (

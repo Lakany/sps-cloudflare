@@ -27,14 +27,14 @@ const menuData: MegaMenuItem[] = [
     label: "STILL Forklifts",
     href: "/services",
     children: [
-      { label: "Electric Forklifts", href: "/products/electric-forklift-trucks", image: "https://sps-intl.com/wp-content/uploads/2021/03/electric_folklift_truck_rx50-2.png", desc: "RX 20, RX 50, RX 60 series" },
-      { label: "Diesel & LP Gas Forklifts", href: "/products/diesel-gas-forklift-trucks", image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Dieselstapler_3840x1400.jpg", desc: "RX 70 series 1.6 – 8.0t" },
-      { label: "Reach Trucks", href: "/products/reach-trucks", image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Schubmaststapler_3840x1400.jpg", desc: "FM-X, FM-X SE, FM 4w" },
-      { label: "Order Pickers", href: "/products/order-pickers", image: "https://sps-intl.com/wp-content/uploads/2021/03/OPX_Kommissionierer_Neufahrzeuge_Hauptbuehne.jpg", desc: "OPX series + iGo neo" },
-      { label: "High Lift Pallet Trucks", href: "/products/high-lift-pallet-trucks", desc: "ECV, EXV, FXV series" },
-      { label: "Low Lift Pallet Trucks", href: "/products/low-lift-pallet-trucks", desc: "ECU, EXU, FXH series" },
-      { label: "Platform Trucks & Tractors", href: "/products/platform-trucks-tractors", desc: "LTX, R series" },
-      { label: "Hand Pallet Trucks", href: "/products/hand-pallet-trucks", desc: "HPS / HPT series" },
+      { label: "RX 50 Electric", href: "/products/rx-50-10-16t", desc: "1.0 – 1.6t compact electric" },
+      { label: "RX 60 Electric 2.5-3.5t", href: "/products/rx-60-25-35t", desc: "Heavy duty electric forklift" },
+      { label: "RX 60 Electric 3.5-5.0t", href: "/products/rx-60-35-50t", desc: "3.5 – 5.0t electric" },
+      { label: "RX 70 Diesel/LP Gas", href: "/products/rx-70-16-20t", desc: "1.6 – 8.0t diesel and LP gas" },
+      { label: "FM-X Reach Truck", href: "/products/fm-x", desc: "High lift heights in narrow aisles" },
+      { label: "FM-X SE Reach Truck", href: "/products/fm-x-se", desc: "Special edition reach truck" },
+      { label: "OPX Order Pickers", href: "/products/opx-20-25-plus", desc: "Efficient order picking" },
+      { label: "Hand Pallet Trucks", href: "/products/hand-pallet-trucks", desc: "Robust manual pallet transport" },
     ],
   },
   {
@@ -55,14 +55,14 @@ const menuData: MegaMenuItem[] = [
     label: "HAULOTTE Platforms",
     href: "/services",
     children: [
-      { label: "Electric Scissor Lifts", href: "/products/scissor-lifts", image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-8.jpg", desc: "Compact 8 to HS18 E PRO" },
-      { label: "Diesel Scissor Lifts", href: "/products/compact-10-dx", desc: "Compact 10/12 DX" },
-      { label: "Telescopic Booms", href: "/products/telescopic-booms", image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-tel.png", desc: "HT16 to HT43 RTJ Pro" },
-      { label: "Articulating Booms", href: "/products/ha16-rtj", desc: "HA16 to HA41 RTJ Pro" },
-      { label: "Self-Propelled Booms", href: "/products/hla16-px", desc: "HLA 16/19 PX" },
-      { label: "Telehandlers", href: "/products/htl-3207", desc: "HTL 3207 to 4017" },
-      { label: "Vertical Masts", href: "/products/star-6", desc: "Star 6, 8, 10" },
-      { label: "Push Arounds", href: "/products/quick-up-8", desc: "Quick Up 8, 12" },
+      { label: "Compact 8", href: "/products/compact-8", desc: "8m indoor electric scissor" },
+      { label: "Compact 12", href: "/products/compact-12", desc: "12m electric scissor lift" },
+      { label: "HS15 E PRO", href: "/products/hs15-e-pro", desc: "15m heavy duty electric" },
+      { label: "HT23 RTJ O", href: "/products/ht23-rtj-o", desc: "23m telescopic boom" },
+      { label: "HA16 RTJ", href: "/products/ha16-rtj", desc: "16m articulating boom" },
+      { label: "HLA 16 PX", href: "/products/hla16-px", desc: "Self-propelled boom" },
+      { label: "Star 6", href: "/products/star-6", desc: "Compact vertical mast" },
+      { label: "Quick Up 8", href: "/products/quick-up-8", desc: "Push-around platform" },
     ],
   },
   {
@@ -72,7 +72,7 @@ const menuData: MegaMenuItem[] = [
       { label: "Lithium Ion Batteries", href: "/products/forklift-batteries", desc: "EIKTO forklift batteries" },
       { label: "Plastic Pallets", href: "/products/plastic-pallets", desc: "CS3, EURO H1, D1, CR3, H3" },
       { label: "Stretch Wrapping", href: "/products/stretch-wrapping-machines", desc: "Atlanta Stretch machines" },
-      { label: "Cleaning Machines", href: "/services", desc: "Scrubbers, sweepers, vacuums" },
+      { label: "Scrubber Dryers", href: "/products/scrubber-dryers", desc: "Cleaning machines" },
     ],
   },
 ];
@@ -105,17 +105,16 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
     <div
       ref={menuRef}
       onMouseLeave={handleMouseLeave}
-      className="absolute top-full left-0 right-0 bg-white backdrop-blur-xl border-t border-gray-200 shadow-[0_20px_60px_-10px_rgba(0,0,0,0.3)] z-50"
+      className="absolute top-full left-0 right-0 bg-white rounded-b-2xl border-t border-gray-200 shadow-[0_25px_60px_-10px_rgba(0,0,0,0.3)] z-50"
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex">
-          {/* Left nav */}
-          <div className="w-56 py-6 border-r border-gray-100">
+      <div className="max-w-7xl mx-auto px-0">
+        <div className="flex min-h-[420px]">
+          <div className="w-56 shrink-0 py-4 border-r border-gray-100">
             {menuData.map((item, i) => (
               <button
                 key={item.label}
                 onMouseEnter={() => handleMouseEnter(i)}
-                className={`w-full text-left px-5 py-3 text-sm font-semibold transition-all duration-200 flex items-center justify-between group ${
+                className={`w-full text-left px-5 py-3 text-sm font-semibold transition-all duration-200 flex items-center justify-between ${
                   activeIndex === i
                     ? "text-[#d4890a] bg-[#d4890a]/5"
                     : "text-gray-700 hover:text-[#d4890a] hover:bg-gray-50"
@@ -123,7 +122,7 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
               >
                 {item.label}
                 <svg
-                  className={`w-4 h-4 transition-transform duration-200 ${
+                  className={`w-4 h-4 shrink-0 transition-transform duration-200 ${
                     activeIndex === i ? "rotate-90 text-[#d4890a]" : "text-gray-300"
                   }`}
                   fill="none"
@@ -136,14 +135,13 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
             ))}
           </div>
 
-          {/* Right content */}
-          <div className="flex-1 py-6 px-8 min-h-[400px]">
+          <div className="flex-1 p-6 overflow-hidden">
             {activeIndex !== null && menuData[activeIndex] && (
               <div className="animate-fade-in">
                 <h3 className="text-xs font-bold text-gray-400 uppercase tracking-[0.2em] mb-4">
                   {menuData[activeIndex].label}
                 </h3>
-                <div className="grid grid-cols-2 lg:grid-cols-3 gap-3">
+                <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-1">
                   {menuData[activeIndex].children?.map((child) => (
                     <Link
                       key={child.label}
@@ -152,7 +150,7 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
                       className="group flex items-start gap-3 p-3 rounded-xl hover:bg-gray-50 transition-all duration-200"
                     >
                       {child.image && (
-                        <div className="w-16 h-12 rounded-lg overflow-hidden bg-gray-100 shrink-0">
+                        <div className="w-14 h-10 rounded-lg overflow-hidden bg-gray-100 shrink-0">
                           <img
                             src={child.image}
                             alt={child.label}
@@ -161,11 +159,11 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
                         </div>
                       )}
                       <div className="min-w-0">
-                        <div className="text-sm font-semibold text-gray-900 group-hover:text-[#d4890a] transition-colors">
+                        <div className="text-sm font-semibold text-gray-900 group-hover:text-[#d4890a] transition-colors leading-snug">
                           {child.label}
                         </div>
                         {child.desc && (
-                          <div className="text-xs text-gray-400 mt-0.5 line-clamp-1">
+                          <div className="text-xs text-gray-400 mt-0.5 leading-snug">
                             {child.desc}
                           </div>
                         )}
@@ -173,7 +171,7 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
                     </Link>
                   ))}
                 </div>
-                <div className="mt-4 pt-4 border-t border-gray-100">
+                <div className="mt-4 pt-3 border-t border-gray-100">
                   <Link
                     href={menuData[activeIndex].href}
                     onClick={onClose}

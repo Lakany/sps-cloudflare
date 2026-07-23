@@ -19,6 +19,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [megaOpen, setMegaOpen] = useState(false);
   const megaTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const megaOpenTimeoutRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -26,15 +27,25 @@ export default function Navbar() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  useEffect(() => {
+    return () => {
+      if (megaTimeoutRef.current) clearTimeout(megaTimeoutRef.current);
+      if (megaOpenTimeoutRef.current) clearTimeout(megaOpenTimeoutRef.current);
+    };
+  }, []);
+
   useEffect(() => { setOpen(false); setMegaOpen(false); }, [pathname]);
 
   const handleMegaEnter = () => {
     if (megaTimeoutRef.current) clearTimeout(megaTimeoutRef.current);
-    setMegaOpen(true);
+    if (megaOpen) return;
+    if (megaOpenTimeoutRef.current) clearTimeout(megaOpenTimeoutRef.current);
+    megaOpenTimeoutRef.current = setTimeout(() => setMegaOpen(true), 2000);
   };
 
   const handleMegaLeave = () => {
-    megaTimeoutRef.current = setTimeout(() => setMegaOpen(false), 200);
+    if (megaOpenTimeoutRef.current) clearTimeout(megaOpenTimeoutRef.current);
+    megaTimeoutRef.current = setTimeout(() => setMegaOpen(false), 300);
   };
 
   return (

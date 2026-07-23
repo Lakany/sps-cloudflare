@@ -3,6 +3,8 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import ScrollProgress from "@/components/ScrollProgress";
+import CursorGlow from "@/components/CursorGlow";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -90,6 +92,8 @@ export default function RootLayout({
         <meta name="theme-color" content="#0a0f1c" />
       </head>
       <body className="min-h-full flex flex-col">
+        <ScrollProgress />
+        <CursorGlow />
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />

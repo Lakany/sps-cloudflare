@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useRef, useEffect } from "react";
+import { useState, useRef, useEffect, useCallback } from "react";
 
 interface Category {
   label: string;
@@ -110,95 +110,94 @@ const categories: Category[] = [
   },
 ];
 
-export default function MegaMenu({ onClose }: { onClose: () => void }) {
+interface MegaMenuProps {
+  onClose: () => void;
+}
+
+export default function MegaMenu({ onClose }: MegaMenuProps) {
   const [activeIndex, setActiveIndex] = useState<number | null>(0);
   const [isVisible, setIsVisible] = useState(false);
-  const [isAnimatingOut, setIsAnimatingOut] = useState(false);
-  const menuRef = useRef<HTMLDivElement>(null);
+  const [isClosing, setIsClosing] = useState(false);
+  const panelTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const closeTimeoutRef = useRef<NodeJS.Timeout | null>(null);
   const activeCat = activeIndex !== null ? categories[activeIndex] : null;
+
+  const handleClose = useCallback(() => {
+    setIsClosing(true);
+    setTimeout(() => onClose(), 280);
+  }, [onClose]);
 
   useEffect(() => {
     requestAnimationFrame(() => setIsVisible(true));
   }, []);
 
   useEffect(() => {
-    const handleClick = (e: MouseEvent) => {
-      if (menuRef.current && !menuRef.current.contains(e.target as Node)) {
-        handleClose();
-      }
-    };
-    document.addEventListener("mousedown", handleClick);
-    return () => document.removeEventListener("mousedown", handleClick);
-  }, []);
-
-  const handleClose = () => {
-    setIsAnimatingOut(true);
-    setTimeout(() => {
-      onClose();
-    }, 250);
-  };
-
-  useEffect(() => {
     return () => {
+      if (panelTimeoutRef.current) clearTimeout(panelTimeoutRef.current);
       if (closeTimeoutRef.current) clearTimeout(closeTimeoutRef.current);
     };
   }, []);
 
+  const handleCatMouseEnter = (i: number) => {
+    if (panelTimeoutRef.current) clearTimeout(panelTimeoutRef.current);
+    setActiveIndex(i);
+  };
+
   return (
     <>
+      {/* Backdrop */}
       <div
         className={`fixed inset-0 z-40 transition-all duration-300 ${
-          isAnimatingOut ? "bg-transparent" : "bg-black/15 backdrop-blur-[2px]"
-        }`}
+          isClosing ? "opacity-0" : "opacity-100"
+        } bg-black/15 backdrop-blur-[2px]`}
         onClick={handleClose}
       />
+
+      {/* Menu panel */}
       <div
-        ref={menuRef}
-        className={`absolute top-full left-1/2 -translate-x-1/2 w-full max-w-5xl z-50 pt-2 transition-all duration-300 ease-out origin-top ${
-          isAnimatingOut
-            ? "opacity-0 scale-y-95 translate-y-[-8px]"
+        className={`absolute top-full left-1/2 w-full max-w-5xl z-50 pt-2 transition-all duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] origin-top ${
+          isClosing
+            ? "opacity-0 -translate-y-2 scale-[0.98]"
             : isVisible
-            ? "opacity-100 scale-y-100 translate-y-0"
-            : "opacity-0 scale-y-95 translate-y-[-8px]"
+            ? "opacity-100 translate-y-0 scale-100 -translate-x-1/2"
+            : "opacity-0 -translate-y-2 scale-[0.98] -translate-x-1/2"
         }`}
       >
-        <div className="bg-white rounded-2xl shadow-2xl shadow-black/15 border border-gray-100 overflow-hidden flex min-h-[400px]">
-          <div className="w-[240px] shrink-0 bg-gray-50/80 border-r border-gray-100 py-2">
+        <div className="bg-white rounded-2xl shadow-2xl shadow-black/15 border border-gray-100/80 overflow-hidden flex min-h-[420px]">
+          {/* Left categories */}
+          <div className="w-[280px] shrink-0 bg-gray-50/60 border-r border-gray-100 py-2">
             {categories.map((cat, i) => (
               <button
                 key={cat.label}
-                onMouseEnter={() => setActiveIndex(i)}
-                className={`w-full text-left px-4 py-3.5 flex items-center gap-3 transition-all duration-150 ${
+                onMouseEnter={() => handleCatMouseEnter(i)}
+                className={`w-full text-left px-4 py-3.5 flex items-center gap-3 transition-all duration-200 ${
                   activeIndex === i
-                    ? "bg-white text-gray-900 shadow-sm"
-                    : "text-gray-600 hover:bg-white/60 hover:text-gray-900"
+                    ? "bg-white text-gray-900 shadow-sm shadow-black/5"
+                    : "text-gray-600 hover:bg-white/50 hover:text-gray-900"
                 }`}
               >
                 <span
                   className="w-9 h-9 rounded-lg flex items-center justify-center shrink-0 transition-all duration-200"
                   style={{
-                    backgroundColor: activeIndex === i ? cat.color + "18" : cat.color + "0a",
+                    backgroundColor: activeIndex === i ? cat.color + "18" : cat.color + "08",
                     color: cat.color,
                     transform: activeIndex === i ? "scale(1.05)" : "scale(1)",
                   }}
                 >
                   {cat.icon}
                 </span>
-                <span className="text-[13px] font-semibold truncate">{cat.label}</span>
-                <svg className="w-3.5 h-3.5 ml-auto shrink-0 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <span className="text-sm font-semibold whitespace-nowrap">{cat.label}</span>
+                <svg className="w-4 h-4 ml-auto shrink-0 text-gray-300" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
               </button>
             ))}
           </div>
 
+          {/* Right content */}
           <div className="flex-1 p-6 overflow-hidden">
             {activeCat && (
-              <div
-                key={activeCat.label}
-                className="animate-mega-panel"
-              >
+              <div key={activeCat.label} className="animate-mega-panel">
                 <div className="flex items-center justify-between mb-5">
                   <div>
                     <h3 className="text-base font-bold text-gray-900">{activeCat.label}</h3>
@@ -213,20 +212,20 @@ export default function MegaMenu({ onClose }: { onClose: () => void }) {
                     View All
                   </Link>
                 </div>
-                <div className="grid grid-cols-2 gap-2">
+                <div className="grid grid-cols-2 gap-1.5">
                   {activeCat.children.map((child, idx) => (
                     <Link
                       key={child.label}
                       href={child.href}
                       onClick={handleClose}
-                      className="flex items-start gap-3 p-3 rounded-xl hover:bg-gray-50 transition-all duration-150 group mega-item"
+                      className="flex items-start gap-3 p-3 rounded-xl hover:bg-gray-50 transition-all duration-200 group mega-item"
                       style={{ animationDelay: `${idx * 30}ms` }}
                     >
                       <div
                         className="w-8 h-8 rounded-lg shrink-0 flex items-center justify-center mt-0.5 transition-transform duration-200 group-hover:scale-110"
                         style={{ backgroundColor: activeCat.color + "10" }}
                       >
-                        <svg className="w-4 h-4" style={{ color: activeCat.color }} fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <svg className="w-3.5 h-3.5" style={{ color: activeCat.color }} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                         </svg>
                       </div>

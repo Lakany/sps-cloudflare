@@ -74,10 +74,10 @@ const categories = [
     color: "#ef4444",
     icon: "M13 10V3L4 14h7v7l9-11h-7z",
     children: [
-      { label: "Lithium Ion Batteries", href: "/products/forklift-batteries/" },
-      { label: "Plastic Pallets", href: "/products/plastic-pallets/" },
-      { label: "Stretch Wrapping", href: "/products/stretch-wrapping-machines/" },
-      { label: "Scrubber Dryers", href: "/products/scrubber-dryers/" },
+      { label: "Lithium Ion Batteries", href: "/products/forklift-batteries/", img: "/forklift1.jpg" },
+      { label: "Plastic Pallets", href: "/products/plastic-pallets/", img: "/pallets.jpg" },
+      { label: "Stretch Wrapping", href: "/products/stretch-wrapping-machines/", img: "/pallets.jpg" },
+      { label: "Scrubber Dryers", href: "/products/scrubber-dryers/", img: "/warehouse-interior.jpg" },
     ],
   },
 ];
@@ -168,15 +168,7 @@ export default function MegaMenu({ onClose }: MegaMenuProps) {
                       className="flex items-center gap-4 p-3 rounded-xl hover:bg-gray-50 transition-all group border border-transparent hover:border-gray-100"
                     >
                       <div className="w-16 h-16 rounded-xl overflow-hidden shrink-0 bg-gray-100">
-                        {child.img ? (
-                          <img src={child.img} alt={child.label} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
-                        ) : (
-                          <div className="w-full h-full flex items-center justify-center" style={{ backgroundColor: cat.color + "15" }}>
-                            <svg className="w-7 h-7" style={{ color: cat.color }} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
-                            </svg>
-                          </div>
-                        )}
+                        <img src={child.img} alt={child.label} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
                       </div>
                       <div className="min-w-0 flex-1">
                         <div className="text-sm font-semibold text-gray-800 group-hover:text-gray-950 leading-tight">{child.label}</div>

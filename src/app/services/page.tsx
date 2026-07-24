@@ -12,20 +12,20 @@ const categories = [
     desc: "Comprehensive range of advanced racking and storage solutions designed to maximize your warehouse capacity. From semi-automated shuttle systems to multi-tier mezzanine structures.",
     gradient: "from-blue-600 to-cyan-700",
     bgGlow: "from-blue-500/10",
-    image: "/shuttle-racking.jpg",
+    image: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle-1.jpg",
     icon: (
       <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
       </svg>
     ),
     subs: [
-      { slug: "shuttle-racking", name: "Shuttle Racking", tag: "Maximum Space Utilization", img: "/shuttle-racking.jpg", desc: "Semi-automated high-density storage. Up to 80% more capacity than regular solutions. LIFO and FIFO possible. Speed: 0.8 m/s loaded. Load capacity: 25-1500 kg." },
-      { slug: "conventional-pallet-racking", name: "Conventional Pallet Racking", tag: "Selectivity", img: "/pallet-racking.jpg", desc: "Most universal system for direct single access to each pallet. Total stock control. Maximum adaptability to any load type." },
-      { slug: "drive-in-racking", name: "Drive-in Racking", tag: "Zero Dead Space", img: "/pallet-racking.jpg", desc: "Storage by accumulation principle. Up to 85% space utilization. LIFO and FIFO systems." },
-      { slug: "pallet-live-storage", name: "Pallet Live Storage", tag: "Efficient & Ultra-Dense", img: "/pallet-racking.jpg", desc: "Gravity-based FIFO/LIFO storage. Fewer aisles needed. Back-up stock in each lane." },
-      { slug: "long-span-shelving", name: "Long Span Shelving", tag: "Storage for All Requirements", img: "/warehouse-interior.jpg", desc: "Manual selection shelving for medium-sized goods. Adjustable shelf levels." },
-      { slug: "light-shelving", name: "Light Shelving", tag: "Spare Parts and Archive", img: "/warehouse-interior.jpg", desc: "Light duty shelving for spare parts, archives and small items." },
-      { slug: "mezzanine-racking-system", name: "Mezzanine Racking System", tag: "Easy Access Multi Floor", img: "/warehouse-interior.jpg", desc: "Multi-tier system creating additional workspace. Totally dismountable and re-usable." },
+      { slug: "shuttle-racking", name: "Shuttle Racking", tag: "Maximum Space Utilization", img: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle-1.jpg", desc: "Semi-automated high-density storage. Up to 80% more capacity than regular solutions. LIFO and FIFO possible. Speed: 0.8 m/s loaded. Load capacity: 25-1500 kg." },
+      { slug: "conventional-pallet-racking", name: "Conventional Pallet Racking", tag: "Selectivity", img: "https://sps-intl.com/wp-content/uploads/2021/04/conventional-pallet-racking-warehouse.jpg", desc: "Most universal system for direct single access to each pallet. Total stock control. Maximum adaptability to any load type." },
+      { slug: "drive-in-racking", name: "Drive-in Racking", tag: "Zero Dead Space", img: "https://sps-intl.com/wp-content/uploads/2021/04/conventional-pallet-racking-warehouse.jpg", desc: "Storage by accumulation principle. Up to 85% space utilization. LIFO and FIFO systems." },
+      { slug: "pallet-live-storage", name: "Pallet Live Storage", tag: "Efficient & Ultra-Dense", img: "https://sps-intl.com/wp-content/uploads/2021/04/conventional-pallet-racking-warehouse.jpg", desc: "Gravity-based FIFO/LIFO storage. Fewer aisles needed. Back-up stock in each lane." },
+      { slug: "long-span-shelving", name: "Long Span Shelving", tag: "Storage for All Requirements", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "Manual selection shelving for medium-sized goods. Adjustable shelf levels." },
+      { slug: "light-shelving", name: "Light Shelving", tag: "Spare Parts and Archive", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "Light duty shelving for spare parts, archives and small items." },
+      { slug: "mezzanine-racking-system", name: "Mezzanine Racking System", tag: "Easy Access Multi Floor", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "Multi-tier system creating additional workspace. Totally dismountable and re-usable." },
     ],
   },
   {
@@ -35,25 +35,25 @@ const categories = [
     desc: "STILL provides the right truck for every situation. Highly optimized in strength, precision, ergonomics, safety and environmental responsibility.",
     gradient: "from-[#d4890a] to-[#a06800]",
     bgGlow: "from-[#d4890a]/10",
-    image: "/forklift1.jpg",
+    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg",
     icon: (
       <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0" />
       </svg>
     ),
     subs: [
-      { slug: "rx-50-10-16t", name: "RX 50 Electric Forklifts", tag: "Compact electric power", img: "/forklift1.jpg", desc: "Zero emission, quiet operation. 1.0 – 1.6t capacity. Ideal for indoor use." },
-      { slug: "rx-60-25-35t", name: "RX 60 Electric 2.5-3.5t", tag: "Heavy duty electric", img: "/forklift1.jpg", desc: "Powerful electric forklift for heavy duty indoor applications." },
-      { slug: "rx-60-35-50t", name: "RX 60 Electric 3.5-5.0t", tag: "Medium-heavy electric", img: "/forklift1.jpg", desc: "3.5 – 5.0t electric forklift for demanding operations." },
-      { slug: "rx-70-16-20t", name: "RX 70 Diesel/LP Gas", tag: "Everything is covered", img: "/forklift2.jpg", desc: "Powerful and versatile. 1.6 – 8.0t diesel and LP gas. Outdoor and heavy duty." },
-      { slug: "fm-x", name: "FM-X Reach Truck", tag: "Innovation at every level", img: "/forklift1.jpg", desc: "High lift heights in narrow aisles. Excellent visibility and ergonomics." },
-      { slug: "fm-x-se", name: "FM-X SE Reach Truck", tag: "Special edition", img: "/forklift1.jpg", desc: "Special edition reach truck with enhanced features." },
-      { slug: "opx-20-25-plus", name: "OPX Order Pickers", tag: "Our professionals", img: "/forklift2.jpg", desc: "Efficient order picking at various heights. Operator platform models." },
-      { slug: "platform-trucks-tractors", name: "Platform Trucks & Tractors", tag: "Trucks for material movements", img: "/forklift1.jpg", desc: "Efficient internal transport solutions. Various configurations." },
-      { slug: "high-lift-pallet-trucks", name: "High Lift Pallet Trucks", tag: "Outreach themselves", img: "/forklift2.jpg", desc: "Combines pallet truck with lift table functionality." },
-      { slug: "low-lift-pallet-trucks", name: "Low Lift Pallet Trucks", tag: "Practical and convenient", img: "/forklift1.jpg", desc: "Electric and manual options. Ideal for short distances." },
-      { slug: "hand-pallet-trucks", name: "Hand Pallet Trucks", tag: "Simply moving more", img: "/forklift2.jpg", desc: "Robust and ergonomic manual pallet transport." },
-      { slug: "explosion-protection", name: "Explosion Protection", tag: "Explosive Atmospheres", img: "/forklift1.jpg", desc: "Certified trucks for potentially explosive atmospheres." },
+      { slug: "rx-50-10-16t", name: "RX 50 Electric Forklifts", tag: "Compact electric power", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg", desc: "Zero emission, quiet operation. 1.0 – 1.6t capacity. Ideal for indoor use." },
+      { slug: "rx-60-25-35t", name: "RX 60 Electric 2.5-3.5t", tag: "Heavy duty electric", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg", desc: "Powerful electric forklift for heavy duty indoor applications." },
+      { slug: "rx-60-35-50t", name: "RX 60 Electric 3.5-5.0t", tag: "Medium-heavy electric", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg", desc: "3.5 – 5.0t electric forklift for demanding operations." },
+      { slug: "rx-70-16-20t", name: "RX 70 Diesel/LP Gas", tag: "Everything is covered", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Dieselstapler_3840x1400.jpg", desc: "Powerful and versatile. 1.6 – 8.0t diesel and LP gas. Outdoor and heavy duty." },
+      { slug: "fm-x", name: "FM-X Reach Truck", tag: "Innovation at every level", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg", desc: "High lift heights in narrow aisles. Excellent visibility and ergonomics." },
+      { slug: "fm-x-se", name: "FM-X SE Reach Truck", tag: "Special edition", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg", desc: "Special edition reach truck with enhanced features." },
+      { slug: "opx-20-25-plus", name: "OPX Order Pickers", tag: "Our professionals", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Dieselstapler_3840x1400.jpg", desc: "Efficient order picking at various heights. Operator platform models." },
+      { slug: "platform-trucks-tractors", name: "Platform Trucks & Tractors", tag: "Trucks for material movements", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg", desc: "Efficient internal transport solutions. Various configurations." },
+      { slug: "high-lift-pallet-trucks", name: "High Lift Pallet Trucks", tag: "Outreach themselves", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Dieselstapler_3840x1400.jpg", desc: "Combines pallet truck with lift table functionality." },
+      { slug: "low-lift-pallet-trucks", name: "Low Lift Pallet Trucks", tag: "Practical and convenient", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg", desc: "Electric and manual options. Ideal for short distances." },
+      { slug: "hand-pallet-trucks", name: "Hand Pallet Trucks", tag: "Simply moving more", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Dieselstapler_3840x1400.jpg", desc: "Robust and ergonomic manual pallet transport." },
+      { slug: "explosion-protection", name: "Explosion Protection", tag: "Explosive Atmospheres", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg", desc: "Certified trucks for potentially explosive atmospheres." },
     ],
   },
   {
@@ -87,25 +87,25 @@ const categories = [
     desc: "Haulotte is one of the world's leading manufacturers of people and material lifting equipment. Comprehensive range for equipment rental and manufacturing sectors.",
     gradient: "from-emerald-600 to-teal-700",
     bgGlow: "from-emerald-500/10",
-    image: "/warehouse-interior.jpg",
+    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg",
     icon: (
       <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2" />
       </svg>
     ),
     subs: [
-      { slug: "compact-8", name: "Compact 8", tag: "Indoor electric scissor", img: "/warehouse-interior.jpg", desc: "8m working height. Compact and agile for indoor applications." },
-      { slug: "compact-12", name: "Compact 12", tag: "12m electric scissor", img: "/warehouse-interior.jpg", desc: "12m working height. Versatile electric scissor lift." },
-      { slug: "hs15-e-pro", name: "HS15 E PRO", tag: "15m heavy duty electric", img: "/warehouse-interior.jpg", desc: "15m working height. Heavy duty electric scissor lift." },
-      { slug: "compact-10-dx", name: "Compact 10/12 DX", tag: "Diesel scissor lifts", img: "/warehouse-interior.jpg", desc: "Diesel scissor lifts for outdoor applications." },
-      { slug: "ht23-rtj-o", name: "HT23 RTJ O", tag: "23m telescopic boom", img: "/warehouse-interior.jpg", desc: "23m outreach. Telescopic boom for maximum horizontal reach." },
-      { slug: "ht16-rtj-pro", name: "HT16 RTJ Pro", tag: "16m telescopic boom", img: "/warehouse-interior.jpg", desc: "16m working height. Professional telescopic boom lift." },
-      { slug: "ha16-rtj", name: "HA16 RTJ", tag: "16m articulating boom", img: "/warehouse-interior.jpg", desc: "16m working height. Articulating boom for up and over access." },
-      { slug: "ha26-rtj-o", name: "HA26 RTJ O", tag: "26m articulating boom", img: "/warehouse-interior.jpg", desc: "26m working height. Large articulating boom lift." },
-      { slug: "hla16-px", name: "HLA 16 PX", tag: "Self-propelled boom", img: "/warehouse-interior.jpg", desc: "Self-propelled boom lift for outdoor applications." },
-      { slug: "star-6", name: "Star 6", tag: "Compact vertical mast", img: "/warehouse-interior.jpg", desc: "Compact vertical mast lift for tight spaces." },
-      { slug: "quick-up-8", name: "Quick Up 8", tag: "Push-around platform", img: "/warehouse-interior.jpg", desc: "Lightweight push-around platform for light maintenance." },
-      { slug: "htl-3207", name: "HTL 3207", tag: "Telehandler", img: "/warehouse-interior.jpg", desc: "Telescopic handler for construction and agriculture." },
+      { slug: "compact-8", name: "Compact 8", tag: "Indoor electric scissor", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "8m working height. Compact and agile for indoor applications." },
+      { slug: "compact-12", name: "Compact 12", tag: "12m electric scissor", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "12m working height. Versatile electric scissor lift." },
+      { slug: "hs15-e-pro", name: "HS15 E PRO", tag: "15m heavy duty electric", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "15m working height. Heavy duty electric scissor lift." },
+      { slug: "compact-10-dx", name: "Compact 10/12 DX", tag: "Diesel scissor lifts", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "Diesel scissor lifts for outdoor applications." },
+      { slug: "ht23-rtj-o", name: "HT23 RTJ O", tag: "23m telescopic boom", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "23m outreach. Telescopic boom for maximum horizontal reach." },
+      { slug: "ht16-rtj-pro", name: "HT16 RTJ Pro", tag: "16m telescopic boom", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "16m working height. Professional telescopic boom lift." },
+      { slug: "ha16-rtj", name: "HA16 RTJ", tag: "16m articulating boom", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "16m working height. Articulating boom for up and over access." },
+      { slug: "ha26-rtj-o", name: "HA26 RTJ O", tag: "26m articulating boom", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "26m working height. Large articulating boom lift." },
+      { slug: "hla16-px", name: "HLA 16 PX", tag: "Self-propelled boom", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "Self-propelled boom lift for outdoor applications." },
+      { slug: "star-6", name: "Star 6", tag: "Compact vertical mast", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "Compact vertical mast lift for tight spaces." },
+      { slug: "quick-up-8", name: "Quick Up 8", tag: "Push-around platform", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "Lightweight push-around platform for light maintenance." },
+      { slug: "htl-3207", name: "HTL 3207", tag: "Telehandler", img: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg", desc: "Telescopic handler for construction and agriculture." },
     ],
   },
   {
@@ -115,14 +115,14 @@ const categories = [
     desc: "SPS partners with EIKTO, a global supplier of new energy applications. Specialized in lithium ion batteries for industrial vehicles, forklifts and solar storage.",
     gradient: "from-rose-600 to-pink-700",
     bgGlow: "from-rose-500/10",
-    image: "/forklift1.jpg",
+    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg",
     icon: (
       <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M13 10V3L4 14h7v7l9-11h-7z" />
       </svg>
     ),
     subs: [
-      { slug: "forklift-batteries", name: "Forklift Batteries", tag: "Industrial vehicle power", img: "/forklift1.jpg", desc: "Lithium ion batteries for forklift trucks and industrial vehicles." },
+      { slug: "forklift-batteries", name: "Forklift Batteries", tag: "Industrial vehicle power", img: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg", desc: "Lithium ion batteries for forklift trucks and industrial vehicles." },
     ],
   },
   {
@@ -132,15 +132,15 @@ const categories = [
     desc: "Complete range of plastic pallets and packaging solutions. From industrial pallets to hygiene series, stretch wrapping machines.",
     gradient: "from-amber-600 to-orange-700",
     bgGlow: "from-amber-500/10",
-    image: "/pallets.jpg",
+    image: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle-1.jpg",
     icon: (
       <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" />
       </svg>
     ),
     subs: [
-      { slug: "plastic-pallets", name: "Plastic Pallets", tag: "Multi-talented industrial pallet", img: "/pallets.jpg", desc: "CS3, EURO H1, D1, CR3, H3 pallets for every industry." },
-      { slug: "stretch-wrapping-machines", name: "Stretch Wrapping Machines", tag: "Turntable wrapping", img: "/pallets.jpg", desc: "Atlanta Stretch machines. Easy installation, low maintenance." },
+      { slug: "plastic-pallets", name: "Plastic Pallets", tag: "Multi-talented industrial pallet", img: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle-1.jpg", desc: "CS3, EURO H1, D1, CR3, H3 pallets for every industry." },
+      { slug: "stretch-wrapping-machines", name: "Stretch Wrapping Machines", tag: "Turntable wrapping", img: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle-1.jpg", desc: "Atlanta Stretch machines. Easy installation, low maintenance." },
     ],
   },
 ];

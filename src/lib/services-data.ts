@@ -22,7 +22,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "Shuttle Racking",
     tag: "Maximum Space Utilization",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle-1.jpg",
+    image: "/storage-shuttle.jpg",
     description: "The pallet shuttle system is a high-density storage system. The main concept is a carrier used to move pallets within a specifically designed racking structure, resulting in optimized storage capacity. Up to 80% more capacity than regular storage solutions.",
     features: [
       "Semi-automated high-density storage",
@@ -57,7 +57,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "Conventional Pallet Racking",
     tag: "Selectivity",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/conventional-pallet-racking-warehouse.jpg",
+    image: "/storage-conventional.jpg",
     description: "The most universal system for direct and single access to each pallet. The optimal solutions for warehouses with palletized products and a wide variety of SKUs.",
     features: [
       "Total stock control - each space holds one pallet",
@@ -85,7 +85,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "Drive-in Racking",
     tag: "Zero Dead Space",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle1.jpg",
+    image: "/storage-drivein.jpg",
     description: "Based on storage by accumulation principle, enabling the highest use of available space in terms of both area and height. Designed for homogenous products with large number of pallets per SKU.",
     features: [
       "Up to 85% space utilization",
@@ -113,7 +113,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "Pallet Live Storage",
     tag: "Efficient & Ultra-Dense",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/live.jpg",
+    image: "/storage-pallet-live.jpg",
     description: "Provides efficient and ultra-dense storage of palletized goods with fewer aisles. Increases storage capacity considerably and reduces unnecessary internal transport.",
     features: [
       "FIFO and LIFO systems available",
@@ -140,7 +140,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "High Bay Racking",
     tag: "Heights Up To 40m",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/conventional-pallet-racking-warehouse.jpg",
+    image: "/storage-conventional.jpg",
     description: "Designed for warehouses with very high ceilings, maximizing vertical storage space. Ideal for automated storage and retrieval systems (ASRS).",
     features: [
       "Heights up to 40 meters",
@@ -160,7 +160,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "Long Span Shelving",
     tag: "Storage for All Requirements",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle1111.jpg",
+    image: "/storage-longspan.jpg",
     description: "Manual selection shelving designed for medium-sized goods and components. Adjustable shelf levels for complete flexibility.",
     features: [
       "Manual selection shelving",
@@ -180,7 +180,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "Light Shelving",
     tag: "Spare Parts and Archive",
-    image: "https://sps-intl.com/wp-content/uploads/2021/05/live2.jpg",
+    image: "/storage-light.jpg",
     description: "Light duty shelving for spare parts, archives and small items. Easy access and organization for office and warehouse environments.",
     features: [
       "Light duty construction",
@@ -196,7 +196,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "Mezzanine Racking System",
     tag: "Easy Access Multi Floor",
-    image: "https://sps-intl.com/wp-content/uploads/2021/05/multi.jpg",
+    image: "/storage-mezzanine.jpg",
     description: "Special designed multi-tier system allowing to create additional workspace within the warehouse. Heavy or light duty shelving with walkways, railings, stairs, loading doors.",
     features: [
       "Multi-tier workspace creation",
@@ -223,7 +223,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-forklifts",
     name: "RX 50 1.0 – 1.6t",
     tag: "Compact Electric Power",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg",
+    image: "/still-electric.jpg",
     description: "Compact and maneuverable electric forklift for indoor and outdoor use. Ideal for tight spaces with impressive lifting capacity up to 1600 kg.",
     features: [
       "24V electric drive",
@@ -248,7 +248,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-forklifts",
     name: "RX 20 1.4 – 2.0t",
     tag: "Versatile Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg",
+    image: "/still-electric.jpg",
     description: "Versatile electric forklift with 48V drive for demanding indoor and outdoor applications. Excellent visibility and handling.",
     features: [
       "48V electric drive",
@@ -271,7 +271,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-forklifts",
     name: "RX 60 2.5 – 3.5t",
     tag: "Heavy Duty Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg",
+    image: "/still-electric.jpg",
     description: "Powerful electric forklift for heavy duty applications. 80V system with diesel-level performance at lower maintenance costs.",
     features: [
       "80V electric drive",
@@ -294,7 +294,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-forklifts",
     name: "RX 60 3.5 – 5.0t",
     tag: "Maximum Electric Power",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg",
+    image: "/still-electric.jpg",
     description: "Top-tier electric forklift for the most demanding heavy duty applications. Up to 5 tons capacity with up to 20 km/h travel speed.",
     features: [
       "80V electric drive",
@@ -317,7 +317,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-forklifts",
     name: "RX 60 6.0 – 8.0t",
     tag: "Ultra Heavy Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Elektrostapler_HB.jpg",
+    image: "/still-electric.jpg",
     description: "The most powerful electric forklift in the range. 6 to 8 ton capacity for extreme heavy duty indoor and outdoor operations.",
     features: [
       "80V electric drive",
@@ -344,7 +344,7 @@ export const subServices: SubService[] = [
     categorySlug: "diesel-forklifts",
     name: "RX 70 1.6 – 2.0t",
     tag: "Compact Diesel Power",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Dieselstapler_3840x1400.jpg",
+    image: "/still-diesel.jpg",
     description: "Compact diesel/LP gas forklift for versatile outdoor applications. Powerful engine with low fuel consumption.",
     features: [
       "Diesel and LP gas options",
@@ -366,7 +366,7 @@ export const subServices: SubService[] = [
     categorySlug: "diesel-forklifts",
     name: "RX 70 2.0 – 3.5t",
     tag: "Versatile Diesel",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Dieselstapler_3840x1400.jpg",
+    image: "/still-diesel.jpg",
     description: "Versatile diesel forklift range covering 2 to 3.5 tons. The workhorse for any outdoor warehouse operation.",
     features: [
       "Diesel and LP gas options",
@@ -388,7 +388,7 @@ export const subServices: SubService[] = [
     categorySlug: "diesel-forklifts",
     name: "RX 70 4.0 – 5.0t",
     tag: "Heavy Duty Diesel",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Dieselstapler_3840x1400.jpg",
+    image: "/still-diesel.jpg",
     description: "Heavy duty diesel forklift for demanding outdoor operations. 4 to 5 ton capacity with maximum reliability.",
     features: [
       "High power diesel engine",
@@ -410,7 +410,7 @@ export const subServices: SubService[] = [
     categorySlug: "diesel-forklifts",
     name: "RX 70 6.0 – 8.0t",
     tag: "Ultra Heavy Diesel",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Dieselstapler_3840x1400.jpg",
+    image: "/still-diesel.jpg",
     description: "The most powerful diesel forklift in the range. 6 to 8 ton capacity for extreme heavy duty outdoor operations.",
     features: [
       "Maximum power diesel engine",
@@ -435,7 +435,7 @@ export const subServices: SubService[] = [
     categorySlug: "reach-trucks",
     name: "FM-X",
     tag: "Premium Reach",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Schubmaststapler_3840x1400.jpg",
+    image: "/still-reach.jpg",
     description: "Premium reach truck with maximum lift heights up to 13 meters. Innovation at every level for narrow aisle operations.",
     features: [
       "Lift heights up to 13 meters",
@@ -457,7 +457,7 @@ export const subServices: SubService[] = [
     categorySlug: "reach-trucks",
     name: "FM-X SE",
     tag: "Special Edition",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Schubmaststapler_3840x1400.jpg",
+    image: "/still-reach.jpg",
     description: "Special edition reach truck with enhanced features and premium specifications for the most demanding warehouse operations.",
     features: [
       "Enhanced specifications",
@@ -477,7 +477,7 @@ export const subServices: SubService[] = [
     categorySlug: "reach-trucks",
     name: "FM 4w",
     tag: "Four-Wheel Stability",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Schubmaststapler_3840x1400.jpg",
+    image: "/still-reach.jpg",
     description: "Four-wheel reach truck for maximum stability and versatility in various warehouse configurations.",
     features: [
       "Four-wheel design for stability",
@@ -501,7 +501,7 @@ export const subServices: SubService[] = [
     categorySlug: "order-pickers",
     name: "OPX 20/25 Plus",
     tag: "Premium Picking",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/OPX_Kommissionierer_Neufahrzeuge_Hauptbuehne.jpg",
+    image: "/still-picker.jpg",
     description: "Premium order picker for high-performance picking operations. Operator platform for comfortable and productive work at height.",
     features: [
       "Operator platform for elevated picking",
@@ -521,7 +521,7 @@ export const subServices: SubService[] = [
     categorySlug: "order-pickers",
     name: "OPX 20/25",
     tag: "Efficient Picking",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/OPX_Kommissionierer_Neufahrzeuge_Hauptbuehne.jpg",
+    image: "/still-picker.jpg",
     description: "Efficient order picker for standard picking operations. Reliable performance for daily warehouse tasks.",
     features: [
       "Efficient order picking",
@@ -540,7 +540,7 @@ export const subServices: SubService[] = [
     categorySlug: "order-pickers",
     name: "OPX 20/25 iGo neo",
     tag: "Semi-Autonomous",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/OPX_Kommissionierer_Neufahrzeuge_Hauptbuehne.jpg",
+    image: "/still-picker.jpg",
     description: "Semi-autonomous order picker with intelligent navigation. The truck follows the operator automatically for maximum efficiency.",
     features: [
       "Semi-autonomous navigation",
@@ -560,7 +560,7 @@ export const subServices: SubService[] = [
     categorySlug: "order-pickers",
     name: "OPX L-12",
     tag: "Low Level Picking",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/OPX_Kommissionierer_Neufahrzeuge_Hauptbuehne.jpg",
+    image: "/still-picker.jpg",
     description: "Low level order picker for ground-level picking operations. Compact and maneuverable for efficient warehouse workflows.",
     features: [
       "Low level picking",
@@ -579,7 +579,7 @@ export const subServices: SubService[] = [
     categorySlug: "order-pickers",
     name: "OPX L-16",
     tag: "Medium Level Picking",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/OPX_Kommissionierer_Neufahrzeuge_Hauptbuehne.jpg",
+    image: "/still-picker.jpg",
     description: "Medium level order picker for elevated picking operations. Ideal for multi-level warehouse picking.",
     features: [
       "Medium level picking",
@@ -598,7 +598,7 @@ export const subServices: SubService[] = [
     categorySlug: "order-pickers",
     name: "OPX L20",
     tag: "High Level Picking",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/OPX_Kommissionierer_Neufahrzeuge_Hauptbuehne.jpg",
+    image: "/still-picker.jpg",
     description: "High level order picker for maximum picking height. Operator elevated to reach high rack positions safely.",
     features: [
       "High level picking",
@@ -621,7 +621,7 @@ export const subServices: SubService[] = [
     categorySlug: "platform-trucks",
     name: "Platform Trucks & Tractors",
     tag: "Material Movement",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Wagen-Schlepper_3840x1400.jpg",
+    image: "/still-platform.jpg",
     description: "Electric platform trucks and tractors for efficient material movement across large facilities and outdoor areas.",
     features: [
       "Electric platform trucks",
@@ -641,7 +641,7 @@ export const subServices: SubService[] = [
     categorySlug: "high-lift",
     name: "High Lift Pallet Trucks",
     tag: "Lift and Transport",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Hochhubwagen_3840x1400.jpg",
+    image: "/still-highlift.jpg",
     description: "Electric high lift pallet trucks that combine transport and lifting in one. Lift pallets to working height for ergonomic loading.",
     features: [
       "Lift and transport combination",
@@ -661,7 +661,7 @@ export const subServices: SubService[] = [
     categorySlug: "double-stackers",
     name: "Double Stacker Trucks",
     tag: "Twice the Load",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_HB_Doppelstock-Hochhubwagen_3840x1400.jpg",
+    image: "/still-doublestacker.jpg",
     description: "Double stacker trucks for handling two pallets simultaneously. Double the load capacity in half the time.",
     features: [
       "Two pallets simultaneously",
@@ -681,7 +681,7 @@ export const subServices: SubService[] = [
     categorySlug: "low-lift",
     name: "Low Lift Pallet Trucks",
     tag: "Practical & Convenient",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Niederhubwagen_3840x1400.jpg",
+    image: "/still-lowlift.jpg",
     description: "Electric low lift pallet trucks for practical and convenient pallet transport. Various models for every need.",
     features: [
       "Electric transport",
@@ -701,7 +701,7 @@ export const subServices: SubService[] = [
     categorySlug: "picking-stackers",
     name: "Order Picking Stacker Trucks",
     tag: "High Up in Narrow Aisles",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/MX-X_Schmalgangstapler_Neufahrzeuge_Hauptbuehne.jpg",
+    image: "/still-stacker.jpg",
     description: "Narrow aisle order picking stacker trucks for high-level picking in very narrow warehouse aisles.",
     features: [
       "Very narrow aisle operation",
@@ -721,7 +721,7 @@ export const subServices: SubService[] = [
     categorySlug: "tugger-trains",
     name: "STILL LiftRunner",
     tag: "Tugger Train Systems",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Routenzug-Einsatz-2_HB_3840x1400.jpg",
+    image: "/still-tugger.jpg",
     description: "STILL LiftRunner tugger train systems for efficient material supply in production environments. Automated and manual options.",
     features: [
       "Efficient material supply",
@@ -741,7 +741,7 @@ export const subServices: SubService[] = [
     categorySlug: "hand-pallet",
     name: "Hand Pallet Trucks",
     tag: "Simply Moving More",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Fahrzeuge_Neufahrzeuge_Handhubwagen_3840x1400.jpg",
+    image: "/still-handpallet.jpg",
     description: "Manual hand pallet trucks for simple and efficient pallet movement. The most economical solution for occasional pallet transport.",
     features: [
       "Manual operation",
@@ -762,7 +762,7 @@ export const subServices: SubService[] = [
     categorySlug: "explosion-protection",
     name: "Explosion Protection",
     tag: "EX-Safe Operations",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Hauptbuehne_Gabelseiten_EX-Schutz_3840x1400.jpg",
+    image: "/still-explosion.jpg",
     description: "STILL intralogistics solutions for potentially explosive atmospheres. ATEX certified equipment for hazardous environments.",
     features: [
       "ATEX certified equipment",
@@ -786,7 +786,7 @@ export const subServices: SubService[] = [
     categorySlug: "industrial-doors",
     name: "Sectional Doors",
     tag: "Space Saving Door Systems",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/operator-industrial-sectional-doors-500x500-1.png",
+    image: "/door-sectional.png",
     description: "Space-saving door systems that can be adapted to different industrial facilities using various track applications.",
     features: [
       "Space-saving design",
@@ -803,7 +803,7 @@ export const subServices: SubService[] = [
     categorySlug: "industrial-doors",
     name: "High Speed Doors",
     tag: "Fast Operating Speed",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/banner2.jpg",
+    image: "/door-highspeed.jpg",
     description: "Fast opening and closing for high traffic areas. Energy efficient solutions for warehouses and production facilities.",
     features: [
       "Fast opening/closing speed",
@@ -819,7 +819,7 @@ export const subServices: SubService[] = [
     categorySlug: "industrial-doors",
     name: "Rolling Shutters",
     tag: "Security and Durability",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/99-1.jpg",
+    image: "/door-rolling.jpg",
     description: "Industrial rolling shutters for security and weather protection. Heavy duty construction for demanding environments.",
     features: [
       "Security and protection",
@@ -835,7 +835,7 @@ export const subServices: SubService[] = [
     categorySlug: "doors",
     name: "Cold Chain Solutions",
     tag: "Temperature Control",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/999.jpg",
+    image: "/door-coldchain.jpg",
     description: "Insulated doors for cold storage and temperature sensitive goods.",
     features: [
       "Insulated construction",
@@ -851,7 +851,7 @@ export const subServices: SubService[] = [
     categorySlug: "doors",
     name: "Garage Doors",
     tag: "Personalize Your Home",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/33.jpg",
+    image: "/door-garage.jpg",
     description: "Premium garage doors for residential and commercial applications.",
     features: [
       "Sectional garage doors",
@@ -867,7 +867,7 @@ export const subServices: SubService[] = [
     categorySlug: "doors",
     name: "Hinged Doors",
     tag: "Barrier-Free Access",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/industrial2-1.jpg",
+    image: "/door-hinged.jpg",
     description: "Range of hinged doors including steel, stainless steel, wood, aluminum, hygienic and fire-rated options.",
     features: [
       "Steel and stainless steel doors",
@@ -883,7 +883,7 @@ export const subServices: SubService[] = [
     categorySlug: "doors",
     name: "Air Curtains",
     tag: "HVAC and Energy Saving",
-    image: "https://sps-intl.com/wp-content/uploads/2022/06/VCST4_CZ_Olomouc_Moritz-Gallery-1.png",
+    image: "/door-aircurtain.png",
     description: "Air curtains, heat recovery units and HVAC products for commercial and industrial buildings.",
     features: [
       "Air curtains for doorways",
@@ -899,7 +899,7 @@ export const subServices: SubService[] = [
     categorySlug: "doors",
     name: "Automatic Doors & Gates",
     tag: "Automated Access",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/industrial-1.jpg",
+    image: "/door-industrial.jpg",
     description: "Automatic sliding, swinging and folding doors. Gate automation systems for commercial and industrial access control.",
     features: [
       "Automatic sliding doors",
@@ -915,7 +915,7 @@ export const subServices: SubService[] = [
     categorySlug: "doors",
     name: "Loading Dock Solutions",
     tag: "Complete Loading Bays",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/22.jpg",
+    image: "/door-loadingdock.jpg",
     description: "Complete loading dock solutions including dock levellers, shelters, seals and bumpers.",
     features: [
       "Dock levellers",
@@ -935,7 +935,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Compact 8",
     tag: "Indoor Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-8.jpg",
+    image: "/haulotte-compact8.jpg",
     description: "Compact electric scissor lift for indoor applications. 8 meter platform height with 350 kg capacity.",
     features: ["8m platform height", "350 kg load capacity", "Ultra-compact design", "Indoor use", "Zero emission", "Silent operation"],
     specs: [
@@ -951,7 +951,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Compact 8W",
     tag: "Wider Platform",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-8w.jpg",
+    image: "/haulotte-compact8w.jpg",
     description: "Wider version of the Compact 8 with 450 kg capacity. More workspace while maintaining compact dimensions.",
     features: ["8m platform height", "450 kg load capacity", "Wider platform", "Indoor use", "Zero emission"],
     specs: [
@@ -966,7 +966,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Optimum 8",
     tag: "Budget Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/optimum-8.jpg",
+    image: "/haulotte-optimum8.jpg",
     description: "Cost-effective electric scissor lift with 8m height. Ideal for light duty indoor applications.",
     features: ["8m platform height", "230 kg load capacity", "Cost-effective", "Indoor use"],
     specs: [
@@ -981,7 +981,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Compact 10",
     tag: "10m Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-10.jpg",
+    image: "/haulotte-compact10.jpg",
     description: "10 meter electric scissor lift with 450 kg capacity for medium-height indoor work.",
     features: ["10m platform height", "450 kg load capacity", "Compact dimensions", "Easy transport"],
     specs: [
@@ -996,7 +996,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Compact 10N",
     tag: "Narrow 10m",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-10n.jpg",
+    image: "/haulotte-compact10n.jpg",
     description: "Narrow version of the Compact 10 for the tightest indoor spaces.",
     features: ["10m platform height", "230 kg load capacity", "Ultra-narrow chassis", "Tight space access"],
     specs: [
@@ -1011,7 +1011,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Compact 12",
     tag: "12m Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg",
+    image: "/haulotte-compact12.jpg",
     description: "12 meter electric scissor lift for higher reach applications with excellent stability.",
     features: ["12m platform height", "300 kg load capacity", "Excellent stability", "Indoor use"],
     specs: [
@@ -1026,7 +1026,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Compact 14",
     tag: "14m Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-14.jpg",
+    image: "/haulotte-compact14.jpg",
     description: "14 meter electric scissor lift for maximum indoor height applications.",
     features: ["14m platform height", "350 kg load capacity", "Maximum electric height", "Indoor use"],
     specs: [
@@ -1041,7 +1041,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "HS15 E",
     tag: "15m Heavy Duty Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/HS15-e.jpg",
+    image: "/haulotte-hs15e.jpg",
     description: "15 meter heavy duty electric scissor lift with 750 kg capacity.",
     features: ["15m platform height", "750 kg load capacity", "Indoor and outdoor use", "Heavy duty construction"],
     specs: [
@@ -1056,7 +1056,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "HS15 E PRO",
     tag: "Pro 15m Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/HS15-epro.jpg",
+    image: "/haulotte-hs15epro.jpg",
     description: "Professional version of the HS15 E with enhanced features.",
     features: ["15m platform height", "750 kg load capacity", "Enhanced performance", "Professional specifications"],
     specs: [
@@ -1071,7 +1071,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "HS18 E",
     tag: "18m Maximum Height",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/Hs-18e.jpg",
+    image: "/haulotte-hs18e.jpg",
     description: "18 meter electric scissor lift for the highest indoor applications.",
     features: ["18m platform height", "750 kg load capacity", "Maximum electric reach", "Indoor applications"],
     specs: [
@@ -1086,7 +1086,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "HS18 E PRO",
     tag: "Pro 18m Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/Hs-18e-pro.jpg",
+    image: "/haulotte-hs18epro.jpg",
     description: "Professional 18m electric scissor lift with premium features.",
     features: ["18m platform height", "750 kg load capacity", "Premium features", "Maximum stability"],
     specs: [
@@ -1105,7 +1105,7 @@ export const subServices: SubService[] = [
     categorySlug: "diesel-scissor",
     name: "Compact 10 DX",
     tag: "Diesel All Terrain",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/COMPACT-12-DX.jpg",
+    image: "/haulotte-compact12dx.jpg",
     description: "10 meter diesel scissor lift for outdoor all terrain applications.",
     features: ["10m platform height", "565 kg load capacity", "Diesel all terrain", "Outdoor use"],
     specs: [
@@ -1120,7 +1120,7 @@ export const subServices: SubService[] = [
     categorySlug: "diesel-scissor",
     name: "Compact 12 DX",
     tag: "12m Diesel",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/COMPACT-12-DX.jpg",
+    image: "/haulotte-compact12dx.jpg",
     description: "12 meter diesel scissor lift for challenging outdoor terrains.",
     features: ["12m platform height", "450 kg load capacity", "Diesel powered", "Outrigger stability"],
     specs: [
@@ -1139,7 +1139,7 @@ export const subServices: SubService[] = [
     categorySlug: "telescopic-booms",
     name: "HT16 RTJ Pro",
     tag: "16m Telescopic",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-tel.png",
+    image: "/haulotte-telescopic.png",
     description: "16 meter telescopic boom lift for maximum horizontal reach.",
     features: ["16m working height", "Maximum horizontal reach", "360° turret rotation", "Rough terrain"],
     specs: [
@@ -1153,7 +1153,7 @@ export const subServices: SubService[] = [
     categorySlug: "telescopic-booms",
     name: "HT23 RTJ O",
     tag: "23m Outreach",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-tel.png",
+    image: "/haulotte-telescopic.png",
     description: "23 meter telescopic boom with maximum outreach.",
     features: ["23m working height", "Maximum outreach", "Rough terrain", "Diesel powered"],
     specs: [
@@ -1167,7 +1167,7 @@ export const subServices: SubService[] = [
     categorySlug: "telescopic-booms",
     name: "HT28 RTJ O",
     tag: "28m Maximum",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-tel.png",
+    image: "/haulotte-telescopic.png",
     description: "28 meter telescopic boom for extreme height applications.",
     features: ["28m working height", "Extreme height access", "Large platform capacity"],
     specs: [
@@ -1181,7 +1181,7 @@ export const subServices: SubService[] = [
     categorySlug: "telescopic-booms",
     name: "HT43 RTJ Pro",
     tag: "43m Ultra Reach",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-tel.png",
+    image: "/haulotte-telescopic.png",
     description: "43 meter telescopic boom for the most demanding high-altitude work.",
     features: ["43m working height", "Ultimate reach capability", "Large working envelope"],
     specs: [
@@ -1199,7 +1199,7 @@ export const subServices: SubService[] = [
     categorySlug: "self-propelled-booms",
     name: "HLA 16 PX",
     tag: "16m Self-Propelled",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/lightweight_boom.png",
+    image: "/haulotte-selfpropelled.png",
     description: "16 meter self-propelled boom lift for flexible aerial access.",
     features: ["16m working height", "Self-propelled", "Electric drive", "Indoor and outdoor"],
     specs: [
@@ -1213,7 +1213,7 @@ export const subServices: SubService[] = [
     categorySlug: "self-propelled-booms",
     name: "HLA 19 PX",
     tag: "19m Self-Propelled",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/lightweight_boom.png",
+    image: "/haulotte-selfpropelled.png",
     description: "19 meter self-propelled boom for extended reach applications.",
     features: ["19m working height", "Self-propelled", "Electric drive", "Zero emission"],
     specs: [
@@ -1231,7 +1231,7 @@ export const subServices: SubService[] = [
     categorySlug: "articulating-booms",
     name: "HA16 RTJ",
     tag: "16m Articulated",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-art.png",
+    image: "/haulotte-articulating.png",
     description: "16 meter articulating boom lift for reaching over obstacles.",
     features: ["16m working height", "Articulated boom", "Obstacle reach capability", "Diesel powered"],
     specs: [
@@ -1245,7 +1245,7 @@ export const subServices: SubService[] = [
     categorySlug: "articulating-booms",
     name: "HA20 RTJ",
     tag: "20m Articulated",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-art.png",
+    image: "/haulotte-articulating.png",
     description: "20 meter articulating boom for complex aerial access requirements.",
     features: ["20m working height", "Multiple articulation points", "Excellent up-and-over reach"],
     specs: [
@@ -1259,7 +1259,7 @@ export const subServices: SubService[] = [
     categorySlug: "articulating-booms",
     name: "HA26 RTJ O",
     tag: "26m Outreach",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-art.png",
+    image: "/haulotte-articulating.png",
     description: "26 meter articulating boom with maximum outreach capability.",
     features: ["26m working height", "Maximum outreach", "Complex access solutions"],
     specs: [
@@ -1273,7 +1273,7 @@ export const subServices: SubService[] = [
     categorySlug: "articulating-booms",
     name: "HA32 RTJ Pro",
     tag: "32m Professional",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-art.png",
+    image: "/haulotte-articulating.png",
     description: "32 meter articulating boom for demanding construction and maintenance.",
     features: ["32m working height", "Professional grade", "Large platform capacity"],
     specs: [
@@ -1287,7 +1287,7 @@ export const subServices: SubService[] = [
     categorySlug: "articulating-booms",
     name: "HA41 RTJ Pro",
     tag: "41m Maximum",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-art.png",
+    image: "/haulotte-articulating.png",
     description: "41 meter articulating boom for the most extreme aerial access requirements.",
     features: ["41m working height", "Maximum articulation", "Extreme reach applications"],
     specs: [
@@ -1305,7 +1305,7 @@ export const subServices: SubService[] = [
     categorySlug: "vertical-masts",
     name: "Star 6",
     tag: "6m Vertical Mast",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-mat.png",
+    image: "/haulotte-mast.png",
     description: "6 meter vertical mast lift for tight space access. Compact and lightweight for easy transport.",
     features: ["6m working height", "Compact design", "Lightweight", "Easy transport", "Indoor use"],
     specs: [
@@ -1319,7 +1319,7 @@ export const subServices: SubService[] = [
     categorySlug: "vertical-masts",
     name: "Star 8S",
     tag: "8m Vertical Mast",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-mat.png",
+    image: "/haulotte-mast.png",
     description: "8 meter vertical mast lift for medium height indoor applications.",
     features: ["8m working height", "Compact footprint", "Electric drive", "Indoor use"],
     specs: [
@@ -1333,7 +1333,7 @@ export const subServices: SubService[] = [
     categorySlug: "vertical-masts",
     name: "Star 10",
     tag: "10m Vertical Mast",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-mat.png",
+    image: "/haulotte-mast.png",
     description: "10 meter vertical mast lift for higher indoor access requirements.",
     features: ["10m working height", "Electric operation", "Narrow access capable"],
     specs: [
@@ -1347,7 +1347,7 @@ export const subServices: SubService[] = [
     categorySlug: "push-arounds",
     name: "Quick Up 8",
     tag: "8m Push Around",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-push.png",
+    image: "/haulotte-pusharound.png",
     description: "8 meter push-around platform for light duty indoor access.",
     features: ["8m working height", "Push-around operation", "No battery needed", "Compact"],
     specs: [
@@ -1360,7 +1360,7 @@ export const subServices: SubService[] = [
     categorySlug: "push-arounds",
     name: "Quick Up 12",
     tag: "12m Push Around",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-nac-push.png",
+    image: "/haulotte-pusharound.png",
     description: "12 meter push-around platform for higher indoor access.",
     features: ["12m working height", "Push-around operation", "Lightweight design"],
     specs: [
@@ -1377,7 +1377,7 @@ export const subServices: SubService[] = [
     categorySlug: "telehandlers",
     name: "HTL 3207",
     tag: "3.2t / 7m",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-cha-tel.png",
+    image: "/haulotte-telehandler.png",
     description: "Compact telehandler with 3.2 ton capacity and 7 meter lift height.",
     features: ["3.2 ton capacity", "7m lift height", "Compact design", "Versatile attachments"],
     specs: [
@@ -1391,7 +1391,7 @@ export const subServices: SubService[] = [
     categorySlug: "telehandlers",
     name: "HTL 4010",
     tag: "4.0t / 10m",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-cha-tel.png",
+    image: "/haulotte-telehandler.png",
     description: "4 ton telehandler with 10 meter lift height for construction sites.",
     features: ["4 ton capacity", "10m lift height", "Construction site ready", "Multiple attachment options"],
     specs: [
@@ -1405,7 +1405,7 @@ export const subServices: SubService[] = [
     categorySlug: "telehandlers",
     name: "HTL 5210",
     tag: "5.2t / 10m",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-cha-tel.png",
+    image: "/haulotte-telehandler.png",
     description: "5.2 ton heavy duty telehandler with 10 meter lift height.",
     features: ["5.2 ton capacity", "10m lift height", "Heavy duty construction", "Maximum reach"],
     specs: [
@@ -1419,7 +1419,7 @@ export const subServices: SubService[] = [
     categorySlug: "telehandlers",
     name: "HTL 4017",
     tag: "4.0t / 17m",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/picto-cha-tel.png",
+    image: "/haulotte-telehandler.png",
     description: "4 ton telehandler with 17 meter lift height for high-level work.",
     features: ["4 ton capacity", "17m lift height", "High-level access", "Rough terrain"],
     specs: [
@@ -1437,7 +1437,7 @@ export const subServices: SubService[] = [
     categorySlug: "lithium",
     name: "Forklift Batteries",
     tag: "Industrial vehicle power",
-    image: "https://sps-intl.com/wp-content/uploads/2024/06/222.png",
+    image: "/battery-eikto.png",
     description: "EIKTO lithium ion batteries for forklift trucks and industrial vehicles. SPS is exclusive dealer in Jordan.",
     features: [
       "Lithium ion technology",
@@ -1458,7 +1458,7 @@ export const subServices: SubService[] = [
     categorySlug: "pallets",
     name: "Plastic Pallets",
     tag: "Hygienic and long life",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle-1.jpg",
+    image: "/storage-shuttle.jpg",
     description: "Complete range of industrial plastic pallets including CS3, EURO H1, D1, CR3, H3, TC3 series.",
     features: [
       "CS3: Multi-talented industrial pallet",
@@ -1477,7 +1477,7 @@ export const subServices: SubService[] = [
     categorySlug: "pallets",
     name: "Stretch Wrapping Machines",
     tag: "Turntable wrapping",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle-1.jpg",
+    image: "/storage-shuttle.jpg",
     description: "Atlanta Stretch turntable wrapping machines. Easy installation, low maintenance costs, robust and durable.",
     features: [
       "Turntable wrapping machines",
@@ -1496,7 +1496,7 @@ export const subServices: SubService[] = [
     categorySlug: "pallets",
     name: "MS Box Containers",
     tag: "Foldable containers",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/stow-atlas-pallet-shuttle-1.jpg",
+    image: "/storage-shuttle.jpg",
     description: "Foldable plastic containers for efficient storage and transport. Various sizes and configurations.",
     features: [
       "Foldable design",
@@ -1516,7 +1516,7 @@ export const subServices: SubService[] = [
     categorySlug: "cleaning",
     name: "Scrubber Dryers",
     tag: "Floor cleaning",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/industrial-1.jpg",
+    image: "/door-industrial.jpg",
     description: "Walk-behind and ride-on scrubber dryers for professional floor cleaning. Various sizes from compact to large industrial.",
     features: [
       "Walk-behind models",
@@ -1532,7 +1532,7 @@ export const subServices: SubService[] = [
     categorySlug: "cleaning",
     name: "Sweepers",
     tag: "Industrial sweeping",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/industrial-1.jpg",
+    image: "/door-industrial.jpg",
     description: "Manual, walk-behind and ride-on sweepers for industrial and commercial floor cleaning.",
     features: [
       "Manual sweepers",
@@ -1548,7 +1548,7 @@ export const subServices: SubService[] = [
     categorySlug: "cleaning",
     name: "Vacuum Cleaners",
     tag: "Professional vacuums",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/industrial-1.jpg",
+    image: "/door-industrial.jpg",
     description: "Professional dry, wet and dry vacuum cleaners for industrial applications.",
     features: [
       "Dry vacuum cleaners",

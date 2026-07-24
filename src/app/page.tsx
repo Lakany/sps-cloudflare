@@ -81,7 +81,7 @@ const productCategories = [
   {
     title: "Industrial Doors",
     desc: "Sectional, high speed, rolling shutters, garage doors",
-    image: "/doors.jpg",
+    image: "https://sps-intl.com/wp-content/uploads/2021/04/industrial-1.jpg",
     count: subServices.filter(s => ["industrial-doors", "doors"].includes(s.categorySlug)).length,
     gradient: "from-sky-600 to-blue-700",
   },

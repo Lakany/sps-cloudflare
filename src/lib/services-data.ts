@@ -113,7 +113,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "Pallet Live Storage",
     tag: "Efficient & Ultra-Dense",
-    image: "https://sps-intl.com/wp-content/uploads/2021/05/pallet-live-picking.jpg",
+    image: "/pallet-racking.jpg",
     description: "Provides efficient and ultra-dense storage of palletized goods with fewer aisles. Increases storage capacity considerably and reduces unnecessary internal transport.",
     features: [
       "FIFO and LIFO systems available",
@@ -160,7 +160,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "Long Span Shelving",
     tag: "Storage for All Requirements",
-    image: "https://sps-intl.com/wp-content/uploads/",
+    image: "/warehouse-interior.jpg",
     description: "Manual selection shelving designed for medium-sized goods and components. Adjustable shelf levels for complete flexibility.",
     features: [
       "Manual selection shelving",
@@ -180,7 +180,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "Light Shelving",
     tag: "Spare Parts and Archive",
-    image: "https://sps-intl.com/wp-content/uploads/",
+    image: "/warehouse-interior.jpg",
     description: "Light duty shelving for spare parts, archives and small items. Easy access and organization for office and warehouse environments.",
     features: [
       "Light duty construction",
@@ -196,7 +196,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "Mezzanine Racking System",
     tag: "Easy Access Multi Floor",
-    image: "https://sps-intl.com/wp-content/uploads/2021/05/1-3.png",
+    image: "/warehouse-interior.jpg",
     description: "Special designed multi-tier system allowing to create additional workspace within the warehouse. Heavy or light duty shelving with walkways, railings, stairs, loading doors.",
     features: [
       "Multi-tier workspace creation",
@@ -223,7 +223,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-forklifts",
     name: "RX 50 1.0 – 1.6t",
     tag: "Compact Electric Power",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/electric_folklift_truck_rx50-2.png",
+    image: "/forklift1.jpg",
     description: "Compact and maneuverable electric forklift for indoor and outdoor use. Ideal for tight spaces with impressive lifting capacity up to 1600 kg.",
     features: [
       "24V electric drive",
@@ -248,7 +248,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-forklifts",
     name: "RX 20 1.4 – 2.0t",
     tag: "Versatile Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Produktbilder_RX-20-14-20.png",
+    image: "/forklift1.jpg",
     description: "Versatile electric forklift with 48V drive for demanding indoor and outdoor applications. Excellent visibility and handling.",
     features: [
       "48V electric drive",
@@ -271,7 +271,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-forklifts",
     name: "RX 60 2.5 – 3.5t",
     tag: "Heavy Duty Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Rollout_RX-60-30_Heckdiagonale-1_Mobile_800x800.png",
+    image: "/forklift2.jpg",
     description: "Powerful electric forklift for heavy duty applications. 80V system with diesel-level performance at lower maintenance costs.",
     features: [
       "80V electric drive",
@@ -294,7 +294,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-forklifts",
     name: "RX 60 3.5 – 5.0t",
     tag: "Maximum Electric Power",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/new2.png",
+    image: "/forklift2.jpg",
     description: "Top-tier electric forklift for the most demanding heavy duty applications. Up to 5 tons capacity with up to 20 km/h travel speed.",
     features: [
       "80V electric drive",
@@ -317,7 +317,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-forklifts",
     name: "RX 60 6.0 – 8.0t",
     tag: "Ultra Heavy Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/04/new3.png",
+    image: "/forklift1.jpg",
     description: "The most powerful electric forklift in the range. 6 to 8 ton capacity for extreme heavy duty indoor and outdoor operations.",
     features: [
       "80V electric drive",
@@ -661,7 +661,7 @@ export const subServices: SubService[] = [
     categorySlug: "double-stackers",
     name: "Double Stacker Trucks",
     tag: "Twice the Load",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_HB_Doppelstock-Hochhubwagen_3840x1400.jpg",
+    image: "/forklift2.jpg",
     description: "Double stacker trucks for handling two pallets simultaneously. Double the load capacity in half the time.",
     features: [
       "Two pallets simultaneously",
@@ -701,7 +701,7 @@ export const subServices: SubService[] = [
     categorySlug: "picking-stackers",
     name: "Order Picking Stacker Trucks",
     tag: "High Up in Narrow Aisles",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/MX-X_Schmalgangstapler_Neufahrzeuge_Hauptbuehne.jpg",
+    image: "/forklift1.jpg",
     description: "Narrow aisle order picking stacker trucks for high-level picking in very narrow warehouse aisles.",
     features: [
       "Very narrow aisle operation",
@@ -721,7 +721,7 @@ export const subServices: SubService[] = [
     categorySlug: "tugger-trains",
     name: "STILL LiftRunner",
     tag: "Tugger Train Systems",
-    image: "https://sps-intl.com/wp-content/uploads/2021/03/STILL_Routenzug-Einsatz-2_HB_3840x1400.jpg",
+    image: "/forklift2.jpg",
     description: "STILL LiftRunner tugger train systems for efficient material supply in production environments. Automated and manual options.",
     features: [
       "Efficient material supply",
@@ -951,7 +951,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Compact 8W",
     tag: "Wider Platform",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-8w.jpg",
+    image: "/warehouse-interior.jpg",
     description: "Wider version of the Compact 8 with 450 kg capacity. More workspace while maintaining compact dimensions.",
     features: ["8m platform height", "450 kg load capacity", "Wider platform", "Indoor use", "Zero emission"],
     specs: [
@@ -966,7 +966,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Optimum 8",
     tag: "Budget Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/optimum-8.jpg",
+    image: "/warehouse-interior.jpg",
     description: "Cost-effective electric scissor lift with 8m height. Ideal for light duty indoor applications.",
     features: ["8m platform height", "230 kg load capacity", "Cost-effective", "Indoor use"],
     specs: [
@@ -981,7 +981,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Compact 10",
     tag: "10m Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-10.jpg",
+    image: "/warehouse-interior.jpg",
     description: "10 meter electric scissor lift with 450 kg capacity for medium-height indoor work.",
     features: ["10m platform height", "450 kg load capacity", "Compact dimensions", "Easy transport"],
     specs: [
@@ -996,7 +996,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Compact 10N",
     tag: "Narrow 10m",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-10n.jpg",
+    image: "/warehouse-interior.jpg",
     description: "Narrow version of the Compact 10 for the tightest indoor spaces.",
     features: ["10m platform height", "230 kg load capacity", "Ultra-narrow chassis", "Tight space access"],
     specs: [
@@ -1011,7 +1011,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Compact 12",
     tag: "12m Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-12.jpg",
+    image: "/warehouse-interior.jpg",
     description: "12 meter electric scissor lift for higher reach applications with excellent stability.",
     features: ["12m platform height", "300 kg load capacity", "Excellent stability", "Indoor use"],
     specs: [
@@ -1026,7 +1026,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "Compact 14",
     tag: "14m Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/compact-14.jpg",
+    image: "/warehouse-interior.jpg",
     description: "14 meter electric scissor lift for maximum indoor height applications.",
     features: ["14m platform height", "350 kg load capacity", "Maximum electric height", "Indoor use"],
     specs: [
@@ -1041,7 +1041,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "HS15 E",
     tag: "15m Heavy Duty Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/HS15-e.jpg",
+    image: "/warehouse-interior.jpg",
     description: "15 meter heavy duty electric scissor lift with 750 kg capacity.",
     features: ["15m platform height", "750 kg load capacity", "Indoor and outdoor use", "Heavy duty construction"],
     specs: [
@@ -1056,7 +1056,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "HS15 E PRO",
     tag: "Pro 15m Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/HS15-epro.jpg",
+    image: "/warehouse-interior.jpg",
     description: "Professional version of the HS15 E with enhanced features.",
     features: ["15m platform height", "750 kg load capacity", "Enhanced performance", "Professional specifications"],
     specs: [
@@ -1071,7 +1071,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "HS18 E",
     tag: "18m Maximum Height",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/Hs-18e.jpg",
+    image: "/warehouse-interior.jpg",
     description: "18 meter electric scissor lift for the highest indoor applications.",
     features: ["18m platform height", "750 kg load capacity", "Maximum electric reach", "Indoor applications"],
     specs: [
@@ -1086,7 +1086,7 @@ export const subServices: SubService[] = [
     categorySlug: "electric-scissor",
     name: "HS18 E PRO",
     tag: "Pro 18m Electric",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/Hs-18e-pro.jpg",
+    image: "/warehouse-interior.jpg",
     description: "Professional 18m electric scissor lift with premium features.",
     features: ["18m platform height", "750 kg load capacity", "Premium features", "Maximum stability"],
     specs: [
@@ -1105,7 +1105,7 @@ export const subServices: SubService[] = [
     categorySlug: "diesel-scissor",
     name: "Compact 10 DX",
     tag: "Diesel All Terrain",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/COMPACT-12-DX.jpg",
+    image: "/warehouse-interior.jpg",
     description: "10 meter diesel scissor lift for outdoor all terrain applications.",
     features: ["10m platform height", "565 kg load capacity", "Diesel all terrain", "Outdoor use"],
     specs: [
@@ -1120,7 +1120,7 @@ export const subServices: SubService[] = [
     categorySlug: "diesel-scissor",
     name: "Compact 12 DX",
     tag: "12m Diesel",
-    image: "https://sps-intl.com/wp-content/uploads/2021/07/COMPACT-12-DX.jpg",
+    image: "/warehouse-interior.jpg",
     description: "12 meter diesel scissor lift for challenging outdoor terrains.",
     features: ["12m platform height", "450 kg load capacity", "Diesel powered", "Outrigger stability"],
     specs: [
@@ -1437,7 +1437,7 @@ export const subServices: SubService[] = [
     categorySlug: "lithium",
     name: "Forklift Batteries",
     tag: "Industrial vehicle power",
-    image: "https://sps-intl.com/wp-content/uploads/2024/06/1212.png",
+    image: "/warehouse-interior.jpg",
     description: "EIKTO lithium ion batteries for forklift trucks and industrial vehicles. SPS is exclusive dealer in Jordan.",
     features: [
       "Lithium ion technology",
@@ -1458,7 +1458,7 @@ export const subServices: SubService[] = [
     categorySlug: "pallets",
     name: "Plastic Pallets",
     tag: "Hygienic and long life",
-    image: "https://sps-intl.com/wp-content/uploads/2021/05/03_CS3_7mm_standing_front_new-170x300.jpg",
+    image: "/pallets.jpg",
     description: "Complete range of industrial plastic pallets including CS3, EURO H1, D1, CR3, H3, TC3 series.",
     features: [
       "CS3: Multi-talented industrial pallet",
@@ -1477,7 +1477,7 @@ export const subServices: SubService[] = [
     categorySlug: "pallets",
     name: "Stretch Wrapping Machines",
     tag: "Turntable wrapping",
-    image: "https://sps-intl.com/wp-content/uploads/2021/05/1.png",
+    image: "/pallets.jpg",
     description: "Atlanta Stretch turntable wrapping machines. Easy installation, low maintenance costs, robust and durable.",
     features: [
       "Turntable wrapping machines",
@@ -1496,7 +1496,7 @@ export const subServices: SubService[] = [
     categorySlug: "pallets",
     name: "MS Box Containers",
     tag: "Foldable containers",
-    image: "https://sps-intl.com/wp-content/uploads/2021/05/1.png",
+    image: "/pallets.jpg",
     description: "Foldable plastic containers for efficient storage and transport. Various sizes and configurations.",
     features: [
       "Foldable design",
@@ -1516,7 +1516,7 @@ export const subServices: SubService[] = [
     categorySlug: "cleaning",
     name: "Scrubber Dryers",
     tag: "Floor cleaning",
-    image: "https://sps-intl.com/wp-content/uploads/",
+    image: "/warehouse-interior.jpg",
     description: "Walk-behind and ride-on scrubber dryers for professional floor cleaning. Various sizes from compact to large industrial.",
     features: [
       "Walk-behind models",
@@ -1532,7 +1532,7 @@ export const subServices: SubService[] = [
     categorySlug: "cleaning",
     name: "Sweepers",
     tag: "Industrial sweeping",
-    image: "https://sps-intl.com/wp-content/uploads/",
+    image: "/warehouse-interior.jpg",
     description: "Manual, walk-behind and ride-on sweepers for industrial and commercial floor cleaning.",
     features: [
       "Manual sweepers",
@@ -1548,7 +1548,7 @@ export const subServices: SubService[] = [
     categorySlug: "cleaning",
     name: "Vacuum Cleaners",
     tag: "Professional vacuums",
-    image: "https://sps-intl.com/wp-content/uploads/",
+    image: "/warehouse-interior.jpg",
     description: "Professional dry, wet and dry vacuum cleaners for industrial applications.",
     features: [
       "Dry vacuum cleaners",

@@ -63,21 +63,21 @@ const categories = [
     desc: "Don't limit yourself to traditional doors. We provide smart solutions for industrial facilities, commercial buildings, and residential projects.",
     gradient: "from-purple-600 to-violet-700",
     bgGlow: "from-purple-500/10",
-    image: "/doors.jpg",
+    image: "https://sps-intl.com/wp-content/uploads/2021/04/industrial-1.jpg",
     icon: (
       <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M8 14v3m4-3v3m4-3v3M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z" />
       </svg>
     ),
     subs: [
-      { slug: "sectional-doors", name: "Industrial Sectional Doors", tag: "Space-saving door systems", img: "/doors.jpg", desc: "Adaptable to different industrial facilities using various track applications." },
-      { slug: "high-speed-doors", name: "PVC High Speed Doors", tag: "Rapid operation", img: "/doors.jpg", desc: "Fast opening and closing for high traffic areas. Energy efficient." },
-      { slug: "rolling-shutters", name: "Rolling Shutters & Grilles", tag: "Security and ventilation", img: "/industrial-door.jpg", desc: "Security shutters and grilles for commercial and industrial use." },
-      { slug: "cold-chain-doors", name: "Cold Chain Solutions", tag: "Temperature control", img: "/doors.jpg", desc: "Insulated doors for cold storage and temperature sensitive goods." },
-      { slug: "hinged-doors", name: "Hinged Doors", tag: "Barrier-free access", img: "/doors.jpg", desc: "Hinged doors with operators for public areas and workplaces." },
-      { slug: "garage-doors", name: "Garage Doors", tag: "Personalize your home", img: "/industrial-door.jpg", desc: "Residential and commercial garage door solutions." },
-      { slug: "air-curtains", name: "Air Curtains", tag: "HVAC and energy saving", img: "/industrial-door.jpg", desc: "Air curtains, heat recovery units and HVAC products." },
-      { slug: "loading-dock", name: "Loading Dock Solutions", tag: "Complete loading bays", img: "/doors.jpg", desc: "Dock levellers, shelters, seals and complete loading bay systems." },
+      { slug: "sectional-doors", name: "Industrial Sectional Doors", tag: "Space-saving door systems", img: "https://sps-intl.com/wp-content/uploads/2021/04/operator-industrial-sectional-doors-500x500-1.png", desc: "Adaptable to different industrial facilities using various track applications." },
+      { slug: "high-speed-doors", name: "PVC High Speed Doors", tag: "Rapid operation", img: "https://sps-intl.com/wp-content/uploads/2021/04/banner2.jpg", desc: "Fast opening and closing for high traffic areas. Energy efficient." },
+      { slug: "rolling-shutters", name: "Rolling Shutters & Grilles", tag: "Security and ventilation", img: "https://sps-intl.com/wp-content/uploads/2021/04/99-1.jpg", desc: "Security shutters and grilles for commercial and industrial use." },
+      { slug: "cold-chain-doors", name: "Cold Chain Solutions", tag: "Temperature control", img: "https://sps-intl.com/wp-content/uploads/2021/04/999.jpg", desc: "Insulated doors for cold storage and temperature sensitive goods." },
+      { slug: "hinged-doors", name: "Hinged Doors", tag: "Barrier-free access", img: "https://sps-intl.com/wp-content/uploads/2021/04/industrial2-1.jpg", desc: "Hinged doors with operators for public areas and workplaces." },
+      { slug: "garage-doors", name: "Garage Doors", tag: "Personalize your home", img: "https://sps-intl.com/wp-content/uploads/2021/04/33.jpg", desc: "Residential and commercial garage door solutions." },
+      { slug: "air-curtains", name: "Air Curtains", tag: "HVAC and energy saving", img: "https://sps-intl.com/wp-content/uploads/2022/06/VCST4_CZ_Olomouc_Moritz-Gallery-1.png", desc: "Air curtains, heat recovery units and HVAC products." },
+      { slug: "loading-dock", name: "Loading Dock Solutions", tag: "Complete loading bays", img: "https://sps-intl.com/wp-content/uploads/2021/04/22.jpg", desc: "Dock levellers, shelters, seals and complete loading bay systems." },
     ],
   },
   {

@@ -102,7 +102,7 @@ export default function MegaMenu({ onClose }: MegaMenuProps) {
       className="fixed top-[72px] left-0 right-0 z-[60]"
     >
       <div className="max-w-7xl mx-auto px-4">
-        <div className="bg-white rounded-b-2xl shadow-2xl shadow-black/15 border-x border-b border-gray-200 flex overflow-hidden" style={{ minHeight: 460 }}>
+        <div className="bg-white rounded-2xl shadow-2xl shadow-black/15 border border-gray-200 flex" style={{ minHeight: 400, maxHeight: 500 }}>
           {/* SIDEBAR */}
           <div className="w-[360px] shrink-0 bg-gray-50 border-r border-gray-100">
             <div className="px-5 py-4 border-b border-gray-100">

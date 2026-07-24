@@ -87,25 +87,25 @@ const categories = [
     desc: "Haulotte is one of the world's leading manufacturers of people and material lifting equipment. Comprehensive range for equipment rental and manufacturing sectors.",
     gradient: "from-emerald-600 to-teal-700",
     bgGlow: "from-emerald-500/10",
-    image: "/forklift2.jpg",
+    image: "/warehouse-interior.jpg",
     icon: (
       <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2" />
       </svg>
     ),
     subs: [
-      { slug: "compact-8", name: "Compact 8", tag: "Indoor electric scissor", img: "/forklift1.jpg", desc: "8m working height. Compact and agile for indoor applications." },
-      { slug: "compact-12", name: "Compact 12", tag: "12m electric scissor", img: "/forklift2.jpg", desc: "12m working height. Versatile electric scissor lift." },
-      { slug: "hs15-e-pro", name: "HS15 E PRO", tag: "15m heavy duty electric", img: "/forklift2.jpg", desc: "15m working height. Heavy duty electric scissor lift." },
-      { slug: "compact-10-dx", name: "Compact 10/12 DX", tag: "Diesel scissor lifts", img: "/forklift2.jpg", desc: "Diesel scissor lifts for outdoor applications." },
-      { slug: "ht23-rtj-o", name: "HT23 RTJ O", tag: "23m telescopic boom", img: "/forklift1.jpg", desc: "23m outreach. Telescopic boom for maximum horizontal reach." },
-      { slug: "ht16-rtj-pro", name: "HT16 RTJ Pro", tag: "16m telescopic boom", img: "/forklift1.jpg", desc: "16m working height. Professional telescopic boom lift." },
-      { slug: "ha16-rtj", name: "HA16 RTJ", tag: "16m articulating boom", img: "/forklift2.jpg", desc: "16m working height. Articulating boom for up and over access." },
-      { slug: "ha26-rtj-o", name: "HA26 RTJ O", tag: "26m articulating boom", img: "/forklift2.jpg", desc: "26m working height. Large articulating boom lift." },
-      { slug: "hla16-px", name: "HLA 16 PX", tag: "Self-propelled boom", img: "/forklift1.jpg", desc: "Self-propelled boom lift for outdoor applications." },
-      { slug: "star-6", name: "Star 6", tag: "Compact vertical mast", img: "/forklift2.jpg", desc: "Compact vertical mast lift for tight spaces." },
-      { slug: "quick-up-8", name: "Quick Up 8", tag: "Push-around platform", img: "/forklift1.jpg", desc: "Lightweight push-around platform for light maintenance." },
-      { slug: "htl-3207", name: "HTL 3207", tag: "Telehandler", img: "/forklift2.jpg", desc: "Telescopic handler for construction and agriculture." },
+      { slug: "compact-8", name: "Compact 8", tag: "Indoor electric scissor", img: "/warehouse-interior.jpg", desc: "8m working height. Compact and agile for indoor applications." },
+      { slug: "compact-12", name: "Compact 12", tag: "12m electric scissor", img: "/warehouse-interior.jpg", desc: "12m working height. Versatile electric scissor lift." },
+      { slug: "hs15-e-pro", name: "HS15 E PRO", tag: "15m heavy duty electric", img: "/warehouse-interior.jpg", desc: "15m working height. Heavy duty electric scissor lift." },
+      { slug: "compact-10-dx", name: "Compact 10/12 DX", tag: "Diesel scissor lifts", img: "/warehouse-interior.jpg", desc: "Diesel scissor lifts for outdoor applications." },
+      { slug: "ht23-rtj-o", name: "HT23 RTJ O", tag: "23m telescopic boom", img: "/warehouse-interior.jpg", desc: "23m outreach. Telescopic boom for maximum horizontal reach." },
+      { slug: "ht16-rtj-pro", name: "HT16 RTJ Pro", tag: "16m telescopic boom", img: "/warehouse-interior.jpg", desc: "16m working height. Professional telescopic boom lift." },
+      { slug: "ha16-rtj", name: "HA16 RTJ", tag: "16m articulating boom", img: "/warehouse-interior.jpg", desc: "16m working height. Articulating boom for up and over access." },
+      { slug: "ha26-rtj-o", name: "HA26 RTJ O", tag: "26m articulating boom", img: "/warehouse-interior.jpg", desc: "26m working height. Large articulating boom lift." },
+      { slug: "hla16-px", name: "HLA 16 PX", tag: "Self-propelled boom", img: "/warehouse-interior.jpg", desc: "Self-propelled boom lift for outdoor applications." },
+      { slug: "star-6", name: "Star 6", tag: "Compact vertical mast", img: "/warehouse-interior.jpg", desc: "Compact vertical mast lift for tight spaces." },
+      { slug: "quick-up-8", name: "Quick Up 8", tag: "Push-around platform", img: "/warehouse-interior.jpg", desc: "Lightweight push-around platform for light maintenance." },
+      { slug: "htl-3207", name: "HTL 3207", tag: "Telehandler", img: "/warehouse-interior.jpg", desc: "Telescopic handler for construction and agriculture." },
     ],
   },
   {

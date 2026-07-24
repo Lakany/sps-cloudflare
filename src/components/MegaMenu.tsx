@@ -97,21 +97,26 @@ export default function MegaMenu({ onClose }: MegaMenuProps) {
   }, [onClose]);
 
   return (
-    <div ref={ref} className="fixed top-[72px] left-0 right-0 z-50 pointer-events-none">
-      <div className="max-w-7xl mx-auto px-4 pointer-events-auto">
-        <div className="bg-white rounded-2xl shadow-2xl shadow-black/15 border border-gray-200 flex overflow-hidden" style={{ minHeight: 460 }}>
+    <div
+      ref={ref}
+      className="fixed top-[72px] left-0 right-0 z-40"
+      onMouseEnter={() => {}}
+    >
+      <div className="max-w-7xl mx-auto px-4">
+        <div className="bg-white rounded-b-2xl shadow-2xl shadow-black/15 border-x border-b border-gray-200 flex overflow-hidden" style={{ minHeight: 460 }}>
           {/* SIDEBAR */}
-          <div className="w-[340px] shrink-0 bg-gray-50 border-r border-gray-100">
-            <div className="px-5 py-3 border-b border-gray-100">
-              <p className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Categories</p>
+          <div className="w-[360px] shrink-0 bg-gray-50 border-r border-gray-100">
+            <div className="px-5 py-4 border-b border-gray-100">
+              <p className="text-xs font-bold text-gray-400 uppercase tracking-widest">Browse Categories</p>
             </div>
             {categories.map((c, i) => (
               <button
                 key={c.label}
                 onMouseEnter={() => setActiveIdx(i)}
-                className={`w-full text-left px-5 py-4 flex items-center gap-4 transition-all duration-100 ${
-                  activeIdx === i ? "bg-white shadow-sm" : "hover:bg-white/60"
+                className={`w-full text-left px-5 py-[18px] flex items-center gap-4 transition-all duration-75 ${
+                  activeIdx === i ? "bg-white shadow-sm border-l-[3px]" : "hover:bg-white/60 border-l-[3px] border-transparent"
                 }`}
+                style={activeIdx === i ? { borderLeftColor: c.color } : {}}
               >
                 <span
                   className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
@@ -121,10 +126,10 @@ export default function MegaMenu({ onClose }: MegaMenuProps) {
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d={c.icon} />
                   </svg>
                 </span>
-                <span className={`text-sm font-semibold flex-1 ${activeIdx === i ? "text-gray-900" : "text-gray-600"}`}>
+                <span className={`text-sm font-semibold ${activeIdx === i ? "text-gray-900" : "text-gray-600"}`}>
                   {c.label}
                 </span>
-                <svg className={`w-4 h-4 shrink-0 transition-transform duration-150 ${activeIdx === i ? "text-gray-900 rotate-90" : "text-gray-300"}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className={`w-4 h-4 ml-auto shrink-0 transition-transform duration-150 ${activeIdx === i ? "text-gray-900 rotate-90" : "text-gray-300"}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
               </button>

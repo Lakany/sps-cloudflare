@@ -18,7 +18,7 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [megaOpen, setMegaOpen] = useState(false);
-  const megaTimeoutRef = useRef<NodeJS.Timeout | null>(null);
+  const leaveRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -27,19 +27,10 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
-    return () => { if (megaTimeoutRef.current) clearTimeout(megaTimeoutRef.current); };
+    return () => { if (leaveRef.current) clearTimeout(leaveRef.current); };
   }, []);
 
   useEffect(() => { setOpen(false); setMegaOpen(false); }, [pathname]);
-
-  const handleMegaEnter = () => {
-    if (megaTimeoutRef.current) clearTimeout(megaTimeoutRef.current);
-    setMegaOpen(true);
-  };
-
-  const handleMegaLeave = () => {
-    megaTimeoutRef.current = setTimeout(() => setMegaOpen(false), 300);
-  };
 
   return (
     <>
@@ -56,13 +47,10 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-1">
             {links.map((l) =>
               l.hasMega ? (
-                <div
-                  key={l.href}
-                  className="relative"
-                  onMouseEnter={handleMegaEnter}
-                  onMouseLeave={handleMegaLeave}
-                >
+                <div key={l.href} className="relative">
                   <button
+                    onMouseEnter={() => { if (leaveRef.current) clearTimeout(leaveRef.current); setMegaOpen(true); }}
+                    onMouseLeave={() => { leaveRef.current = setTimeout(() => setMegaOpen(false), 200); }}
                     className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 flex items-center gap-1 ${
                       megaOpen ? "bg-white/10 text-white" : "text-white/50 hover:text-white hover:bg-white/5"
                     }`}
@@ -72,7 +60,6 @@ export default function Navbar() {
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
                     </svg>
                   </button>
-                  {megaOpen && <MegaMenu onClose={() => setMegaOpen(false)} />}
                 </div>
               ) : (
                 <Link key={l.href} href={l.href} className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 ${pathname === l.href ? "bg-white/10 text-white" : "text-white/50 hover:text-white hover:bg-white/5"}`}>
@@ -101,9 +88,15 @@ export default function Navbar() {
         </div>
       </nav>
 
+      {megaOpen && (
+        <div onMouseEnter={() => { if (leaveRef.current) clearTimeout(leaveRef.current); }} onMouseLeave={() => { leaveRef.current = setTimeout(() => setMegaOpen(false), 200); }}>
+          <MegaMenu onClose={() => setMegaOpen(false)} />
+        </div>
+      )}
+
       {open && (
         <div className="fixed inset-0 z-40 md:hidden">
-          <div className="absolute inset-0 bg-black/60 backdrop-blur-sm" onClick={() => setOpen(false)} />
+          <div className="absolute inset-0 bg-black/60" onClick={() => setOpen(false)} />
           <div className="absolute top-0 right-0 w-80 h-full glass-dark p-8 pt-24 overflow-y-auto animate-slide-left">
             <div className="space-y-1">
               {links.map((l) => (

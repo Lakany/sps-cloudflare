@@ -142,7 +142,7 @@ export default function MegaMenu({ onClose }: MegaMenuProps) {
                 <h3 className="text-lg font-bold text-gray-900">{cat.label}</h3>
                 <p className="text-sm text-gray-400">{cat.children.length} products</p>
               </div>
-              <Link href={cat.href} onClick={onClose} className="text-sm font-semibold px-4 py-2 rounded-lg" style={{ color: cat.color, backgroundColor: cat.color + "12" }}>
+              <Link href="/services" onClick={onClose} className="text-sm font-semibold px-4 py-2 rounded-lg" style={{ color: cat.color, backgroundColor: cat.color + "12" }}>
                 View All
               </Link>
             </div>

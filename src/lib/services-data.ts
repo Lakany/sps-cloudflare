@@ -140,7 +140,7 @@ export const subServices: SubService[] = [
     categorySlug: "storage",
     name: "High Bay Racking",
     tag: "Heights Up To 40m",
-    image: "/storage-conventional.jpg",
+    image: "/storage-highbay.jpg",
     description: "Designed for warehouses with very high ceilings, maximizing vertical storage space. Ideal for automated storage and retrieval systems (ASRS).",
     features: [
       "Heights up to 40 meters",

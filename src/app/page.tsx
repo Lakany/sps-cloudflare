@@ -228,11 +228,12 @@ export default function Home() {
 
           {/* Brand logos row */}
           <ScrollReveal>
-            <div className="flex items-center justify-center gap-6 sm:gap-10 mb-12 flex-wrap">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4 mb-12">
               {brands.map((brand) => (
-                <div key={brand.name} className="group flex items-center gap-2 px-4 py-2 rounded-xl hover:bg-gray-50 transition-all cursor-pointer">
-                  <img src={brand.logo} alt={brand.name} className="h-8 sm:h-10 object-contain group-hover:scale-110 transition-transform" onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
-                  <span className="font-bold text-sm text-gray-500 group-hover:text-gray-900 transition-colors hidden sm:inline">{brand.name}</span>
+                <div key={brand.name} className="group flex flex-col items-center gap-2 px-3 py-4 rounded-xl bg-white border border-gray-100 hover:shadow-lg hover:border-gray-200 transition-all cursor-pointer text-center">
+                  <img src={brand.logo} alt={brand.name} className="h-10 sm:h-12 object-contain group-hover:scale-110 transition-transform" onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
+                  <span className="font-bold text-xs text-gray-700 group-hover:text-[#d4890a] transition-colors">{brand.name}</span>
+                  <span className="text-[10px] text-gray-400 leading-tight">{brand.desc.substring(0, 60)}...</span>
                 </div>
               ))}
             </div>
@@ -428,7 +429,7 @@ export default function Home() {
             {brands.map((brand, i) => (
               <ScrollReveal key={brand.name} delay={i * 0.08}>
                 <div className="group relative">
-                  <div className="bg-white rounded-2xl border border-gray-100 p-5 h-full flex flex-col items-center justify-center text-center hover:shadow-2xl transition-all duration-500 cursor-pointer min-h-[170px] relative overflow-hidden">
+                  <div className="bg-white rounded-2xl border border-gray-100 p-5 h-full flex flex-col items-center justify-center text-center hover:shadow-2xl transition-all duration-500 cursor-pointer min-h-[220px] relative overflow-hidden">
                     <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${brand.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
                     <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500" style={{ background: `radial-gradient(circle at center, ${brand.color}08 0%, transparent 70%)` }} />
                     <div className="h-16 flex items-center justify-center mb-2 group-hover:scale-110 transition-transform duration-500 relative z-10">
@@ -437,15 +438,7 @@ export default function Home() {
                     </div>
                     <h3 className="font-bold text-sm text-[#0a0f1c] relative z-10">{brand.name}</h3>
                     <p className="text-[10px] text-gray-400 mt-0.5 relative z-10 uppercase tracking-widest">{brand.tagline}</p>
-                  </div>
-                  <div className="absolute bottom-full left-1/2 -translate-x-1/2 mb-3 w-72 opacity-0 group-hover:opacity-100 pointer-events-none transition-all duration-300 z-50 group-hover:translate-y-0 translate-y-2">
-                    <div className="rounded-2xl p-5 shadow-2xl relative" style={{ background: `linear-gradient(135deg, ${brand.color}f0, ${brand.color}cc)` }}>
-                      <div className="flex items-center gap-3 mb-2">
-                        <span className="font-bold text-white text-lg">{brand.name}</span>
-                      </div>
-                      <p className="text-white/80 text-xs leading-relaxed">{brand.desc}</p>
-                    </div>
-                    <div className="w-3 h-3 rotate-45 mx-auto -mt-1.5" style={{ background: `${brand.color}cc` }} />
+                    <p className="text-[10px] text-gray-400 mt-2 leading-relaxed relative z-10 line-clamp-3">{brand.desc}</p>
                   </div>
                 </div>
               </ScrollReveal>

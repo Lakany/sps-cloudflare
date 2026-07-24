@@ -67,14 +67,14 @@ const productCategories = [
   {
     title: "Scissor Lifts",
     desc: "Electric and diesel scissor lifts from 8m to 18m",
-    image: "/forklift1.jpg",
+    image: "/warehouse-interior.jpg",
     count: subServices.filter(s => ["electric-scissor", "diesel-scissor"].includes(s.categorySlug)).length,
     gradient: "from-rose-600 to-pink-700",
   },
   {
     title: "Boom Lifts",
     desc: "Telescopic, articulating and self-propelled boom lifts",
-    image: "/forklift2.jpg",
+    image: "/warehouse-interior.jpg",
     count: subServices.filter(s => ["telescopic-booms", "articulating-booms", "self-propelled-booms"].includes(s.categorySlug)).length,
     gradient: "from-amber-600 to-orange-700",
   },

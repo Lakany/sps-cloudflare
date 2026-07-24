@@ -99,8 +99,7 @@ export default function MegaMenu({ onClose }: MegaMenuProps) {
   return (
     <div
       ref={ref}
-      className="fixed top-[72px] left-0 right-0 z-40"
-      onMouseEnter={() => {}}
+      className="fixed top-[72px] left-0 right-0 z-[60]"
     >
       <div className="max-w-7xl mx-auto px-4">
         <div className="bg-white rounded-b-2xl shadow-2xl shadow-black/15 border-x border-b border-gray-200 flex overflow-hidden" style={{ minHeight: 460 }}>

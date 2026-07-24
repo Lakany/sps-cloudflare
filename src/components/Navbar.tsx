@@ -19,7 +19,6 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [megaOpen, setMegaOpen] = useState(false);
   const leaveRef = useRef<NodeJS.Timeout | null>(null);
-  const navRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -33,10 +32,19 @@ export default function Navbar() {
 
   useEffect(() => { setOpen(false); setMegaOpen(false); }, [pathname]);
 
+  const toggleMega = () => {
+    if (megaOpen) {
+      setMegaOpen(false);
+    } else {
+      if (leaveRef.current) clearTimeout(leaveRef.current);
+      setMegaOpen(true);
+    }
+  };
+
   return (
     <>
       <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled ? "glass-dark shadow-2xl shadow-black/20 py-3" : "bg-transparent py-5"}`}>
-        <div ref={navRef} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 group">
             <img src="/sps-icon.png" alt="SPS Logo" className="h-10 w-auto group-hover:scale-105 transition-transform" />
             <div className="hidden sm:block">
@@ -50,8 +58,9 @@ export default function Navbar() {
               l.hasMega ? (
                 <div key={l.href} className="relative">
                   <button
+                    onClick={toggleMega}
                     onMouseEnter={() => { if (leaveRef.current) clearTimeout(leaveRef.current); setMegaOpen(true); }}
-                    onMouseLeave={() => { leaveRef.current = setTimeout(() => setMegaOpen(false), 200); }}
+                    onMouseLeave={() => { leaveRef.current = setTimeout(() => setMegaOpen(false), 300); }}
                     className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 flex items-center gap-1 ${
                       megaOpen ? "bg-white/10 text-white" : "text-white/50 hover:text-white hover:bg-white/5"
                     }`}
@@ -92,7 +101,7 @@ export default function Navbar() {
       {megaOpen && (
         <div
           onMouseEnter={() => { if (leaveRef.current) clearTimeout(leaveRef.current); }}
-          onMouseLeave={() => { leaveRef.current = setTimeout(() => setMegaOpen(false), 200); }}
+          onMouseLeave={() => { leaveRef.current = setTimeout(() => setMegaOpen(false), 300); }}
         >
           <MegaMenu onClose={() => setMegaOpen(false)} />
         </div>

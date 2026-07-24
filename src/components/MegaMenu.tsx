@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState, useEffect, useCallback } from "react";
+import { useState, useEffect, useCallback, useRef } from "react";
 
 const categories = [
   {
@@ -88,100 +88,85 @@ interface MegaMenuProps {
 
 export default function MegaMenu({ onClose }: MegaMenuProps) {
   const [activeIdx, setActiveIdx] = useState(0);
-  const [visible, setVisible] = useState(false);
-  const [closing, setClosing] = useState(false);
-
-  const close = useCallback(() => {
-    setClosing(true);
-    setTimeout(onClose, 200);
-  }, [onClose]);
-
-  useEffect(() => {
-    const t = requestAnimationFrame(() => setVisible(true));
-    return () => cancelAnimationFrame(t);
-  }, []);
-
+  const panelRef = useRef<HTMLDivElement>(null);
   const cat = categories[activeIdx];
 
+  useEffect(() => {
+    function handleClickOutside(e: MouseEvent) {
+      if (panelRef.current && !panelRef.current.contains(e.target as Node)) {
+        onClose();
+      }
+    }
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, [onClose]);
+
   return (
-    <>
-      <div
-        className={`fixed inset-0 z-40 bg-black/20 transition-opacity duration-200 ${closing ? "opacity-0" : "opacity-100"}`}
-        onClick={close}
-      />
+    <div ref={panelRef} className="absolute top-full left-1/2 -translate-x-1/2 z-50 pt-3" style={{ width: 900 }}>
+      <div className="bg-white rounded-2xl shadow-2xl shadow-black/15 border border-gray-200 flex overflow-visible" style={{ minHeight: 440 }}>
 
-      <div className="fixed top-[72px] left-0 right-0 z-50 pointer-events-none">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div
-            className={`pointer-events-auto transition-all duration-200 origin-top ${
-              closing ? "opacity-0 scale-y-95" : visible ? "opacity-100 scale-y-100" : "opacity-0 scale-y-95"
-            }`}
-          >
-            <div className="bg-white rounded-2xl shadow-2xl border border-gray-100 flex" style={{ minHeight: 460 }}>
+        {/* LEFT SIDEBAR - 340px so all text fits */}
+        <div className="w-[340px] shrink-0 bg-gray-50 rounded-l-2xl border-r border-gray-100">
+          <div className="px-5 py-3 border-b border-gray-100">
+            <p className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Categories</p>
+          </div>
+          {categories.map((c, i) => (
+            <button
+              key={c.label}
+              onMouseEnter={() => setActiveIdx(i)}
+              className={`w-full text-left px-5 py-4 flex items-center gap-4 transition-all duration-100 ${
+                activeIdx === i ? "bg-white shadow-sm" : "hover:bg-white/60"
+              }`}
+            >
+              <span
+                className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
+                style={{ backgroundColor: activeIdx === i ? c.color + "18" : c.color + "0a", color: c.color }}
+              >
+                <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d={c.icon} />
+                </svg>
+              </span>
+              <span className={`text-sm font-semibold flex-1 ${activeIdx === i ? "text-gray-900" : "text-gray-600"}`}>
+                {c.label}
+              </span>
+              <svg className={`w-4 h-4 shrink-0 transition-transform duration-150 ${activeIdx === i ? "text-gray-900 rotate-90" : "text-gray-300"}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+              </svg>
+            </button>
+          ))}
+        </div>
 
-              {/* LEFT SIDEBAR */}
-              <div className="w-[300px] shrink-0 bg-gray-50 border-r border-gray-100">
-                <div className="px-5 py-4 border-b border-gray-100">
-                  <p className="text-[10px] font-bold text-gray-400 uppercase tracking-widest">Browse Categories</p>
-                </div>
-                {categories.map((c, i) => (
-                  <button
-                    key={c.label}
-                    onMouseEnter={() => setActiveIdx(i)}
-                    className={`w-full text-left px-5 py-4 flex items-center gap-4 transition-all ${activeIdx === i ? "bg-white shadow-sm" : "hover:bg-white/60"}`}
-                  >
-                    <span
-                      className="w-10 h-10 rounded-xl flex items-center justify-center shrink-0"
-                      style={{ backgroundColor: activeIdx === i ? c.color + "18" : c.color + "0a", color: c.color }}
-                    >
-                      <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d={c.icon} />
-                      </svg>
-                    </span>
-                    <span className={`text-sm font-semibold flex-1 ${activeIdx === i ? "text-gray-900" : "text-gray-600"}`}>
-                      {c.label}
-                    </span>
-                    <svg className={`w-4 h-4 shrink-0 ${activeIdx === i ? "text-gray-900 rotate-90" : "text-gray-300"}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                    </svg>
-                  </button>
-                ))}
-              </div>
-
-              {/* RIGHT CONTENT */}
-              <div className="flex-1 bg-white p-6">
-                <div className="flex items-center justify-between mb-5">
-                  <div>
-                    <h3 className="text-lg font-bold text-gray-900">{cat.label}</h3>
-                    <p className="text-sm text-gray-400">{cat.children.length} products</p>
-                  </div>
-                  <Link href={cat.href} onClick={close} className="text-sm font-semibold px-4 py-2 rounded-lg" style={{ color: cat.color, backgroundColor: cat.color + "12" }}>
-                    View All
-                  </Link>
-                </div>
-                <div className="grid grid-cols-2 gap-3">
-                  {cat.children.map((child) => (
-                    <Link
-                      key={child.label}
-                      href={child.href}
-                      onClick={close}
-                      className="flex items-center gap-4 p-3 rounded-xl hover:bg-gray-50 transition-all group border border-transparent hover:border-gray-100"
-                    >
-                      <div className="w-16 h-16 rounded-xl overflow-hidden shrink-0 bg-gray-100">
-                        <img src={child.img} alt={child.label} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
-                      </div>
-                      <div className="min-w-0 flex-1">
-                        <div className="text-sm font-semibold text-gray-800 group-hover:text-gray-950 leading-tight">{child.label}</div>
-                      </div>
-                    </Link>
-                  ))}
-                </div>
-              </div>
-
+        {/* RIGHT CONTENT - product grid */}
+        <div className="flex-1 bg-white rounded-r-2xl p-6">
+          <div className="flex items-center justify-between mb-5">
+            <div>
+              <h3 className="text-lg font-bold text-gray-900">{cat.label}</h3>
+              <p className="text-sm text-gray-400">{cat.children.length} products</p>
             </div>
+            <Link href={cat.href} onClick={onClose} className="text-sm font-semibold px-4 py-2 rounded-lg" style={{ color: cat.color, backgroundColor: cat.color + "12" }}>
+              View All
+            </Link>
+          </div>
+          <div className="grid grid-cols-2 gap-3">
+            {cat.children.map((child) => (
+              <Link
+                key={child.label}
+                href={child.href}
+                onClick={onClose}
+                className="flex items-center gap-4 p-3 rounded-xl hover:bg-gray-50 transition-all group border border-transparent hover:border-gray-100"
+              >
+                <div className="w-16 h-16 rounded-xl overflow-hidden shrink-0 bg-gray-100">
+                  <img src={child.img} alt={child.label} className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="text-sm font-semibold text-gray-800 group-hover:text-gray-950 leading-tight">{child.label}</div>
+                </div>
+              </Link>
+            ))}
           </div>
         </div>
+
       </div>
-    </>
+    </div>
   );
 }

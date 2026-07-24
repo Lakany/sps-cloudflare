@@ -19,6 +19,7 @@ export default function Navbar() {
   const [open, setOpen] = useState(false);
   const [megaOpen, setMegaOpen] = useState(false);
   const leaveRef = useRef<NodeJS.Timeout | null>(null);
+  const navRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -35,7 +36,7 @@ export default function Navbar() {
   return (
     <>
       <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-500 ${scrolled ? "glass-dark shadow-2xl shadow-black/20 py-3" : "bg-transparent py-5"}`}>
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
+        <div ref={navRef} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 group">
             <img src="/sps-icon.png" alt="SPS Logo" className="h-10 w-auto group-hover:scale-105 transition-transform" />
             <div className="hidden sm:block">
@@ -89,7 +90,10 @@ export default function Navbar() {
       </nav>
 
       {megaOpen && (
-        <div onMouseEnter={() => { if (leaveRef.current) clearTimeout(leaveRef.current); }} onMouseLeave={() => { leaveRef.current = setTimeout(() => setMegaOpen(false), 200); }}>
+        <div
+          onMouseEnter={() => { if (leaveRef.current) clearTimeout(leaveRef.current); }}
+          onMouseLeave={() => { leaveRef.current = setTimeout(() => setMegaOpen(false), 200); }}
+        >
           <MegaMenu onClose={() => setMegaOpen(false)} />
         </div>
       )}

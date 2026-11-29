@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect, useRef } from "react";
-import MegaMenu from "./MegaMenu";
+import ShiftingDropdown from "./ShiftingDropdown";
 
 const links = [
   { href: "/", label: "Home" },
@@ -17,7 +17,7 @@ export default function Navbar() {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
-  const [megaOpen, setMegaOpen] = useState(false);
+  const [productsOpen, setProductsOpen] = useState(false);
   const leaveRef = useRef<NodeJS.Timeout | null>(null);
 
   useEffect(() => {
@@ -30,15 +30,14 @@ export default function Navbar() {
     return () => { if (leaveRef.current) clearTimeout(leaveRef.current); };
   }, []);
 
-  useEffect(() => { setOpen(false); setMegaOpen(false); }, [pathname]);
+  useEffect(() => { setOpen(false); setProductsOpen(false); }, [pathname]);
 
-  const toggleMega = () => {
-    if (megaOpen) {
-      setMegaOpen(false);
-    } else {
-      if (leaveRef.current) clearTimeout(leaveRef.current);
-      setMegaOpen(true);
-    }
+  const scheduleClose = () => {
+    if (leaveRef.current) clearTimeout(leaveRef.current);
+    leaveRef.current = setTimeout(() => setProductsOpen(false), 220);
+  };
+  const cancelClose = () => {
+    if (leaveRef.current) clearTimeout(leaveRef.current);
   };
 
   return (
@@ -56,21 +55,20 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-1">
             {links.map((l) =>
               l.hasMega ? (
-                <div key={l.href} className="relative">
-                  <button
-                    onClick={toggleMega}
-                    onMouseEnter={() => { if (leaveRef.current) clearTimeout(leaveRef.current); setMegaOpen(true); }}
-                    onMouseLeave={() => { leaveRef.current = setTimeout(() => setMegaOpen(false), 300); }}
-                    className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 flex items-center gap-1 ${
-                      megaOpen ? "bg-white/10 text-white" : "text-white/50 hover:text-white hover:bg-white/5"
-                    }`}
-                  >
-                    {l.label}
-                    <svg className={`w-3 h-3 transition-transform ${megaOpen ? "rotate-180" : ""}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                    </svg>
-                  </button>
-                </div>
+                <button
+                  key={l.href}
+                  onMouseEnter={() => { cancelClose(); setProductsOpen(true); }}
+                  onMouseLeave={scheduleClose}
+                  onClick={() => { cancelClose(); setProductsOpen((v) => !v); }}
+                  className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 flex items-center gap-1 ${
+                    productsOpen ? "bg-white/10 text-white" : "text-white/50 hover:text-white hover:bg-white/5"
+                  }`}
+                >
+                  {l.label}
+                  <svg className={`w-3 h-3 transition-transform duration-200 ${productsOpen ? "rotate-180" : ""}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                  </svg>
+                </button>
               ) : (
                 <Link key={l.href} href={l.href} className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 ${pathname === l.href ? "bg-white/10 text-white" : "text-white/50 hover:text-white hover:bg-white/5"}`}>
                   {l.label}
@@ -98,12 +96,13 @@ export default function Navbar() {
         </div>
       </nav>
 
-      {megaOpen && (
+      {productsOpen && (
         <div
-          onMouseEnter={() => { if (leaveRef.current) clearTimeout(leaveRef.current); }}
-          onMouseLeave={() => { leaveRef.current = setTimeout(() => setMegaOpen(false), 300); }}
+          onMouseEnter={cancelClose}
+          onMouseLeave={scheduleClose}
+          className="fixed left-1/2 top-[76px] z-[65] hidden -translate-x-1/2 md:block"
         >
-          <MegaMenu onClose={() => setMegaOpen(false)} />
+          <ShiftingDropdown onClose={() => setProductsOpen(false)} />
         </div>
       )}
 

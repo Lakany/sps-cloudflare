@@ -18,7 +18,9 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [productsOpen, setProductsOpen] = useState(false);
+  const [pinned, setPinned] = useState(false);
   const leaveRef = useRef<NodeJS.Timeout | null>(null);
+  const productsRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 20);
@@ -30,14 +32,44 @@ export default function Navbar() {
     return () => { if (leaveRef.current) clearTimeout(leaveRef.current); };
   }, []);
 
-  useEffect(() => { setOpen(false); setProductsOpen(false); }, [pathname]);
+  useEffect(() => { setOpen(false); setProductsOpen(false); setPinned(false); }, [pathname]);
 
-  const scheduleClose = () => {
-    if (leaveRef.current) clearTimeout(leaveRef.current);
-    leaveRef.current = setTimeout(() => setProductsOpen(false), 220);
-  };
   const cancelClose = () => {
     if (leaveRef.current) clearTimeout(leaveRef.current);
+  };
+  const scheduleClose = () => {
+    if (pinned) return;
+    cancelClose();
+    leaveRef.current = setTimeout(() => setProductsOpen(false), 350);
+  };
+
+  // Esc + outside click
+  useEffect(() => {
+    if (!productsOpen) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") { setProductsOpen(false); setPinned(false); }
+    };
+    const onDown = (e: MouseEvent) => {
+      if (productsRef.current && !productsRef.current.contains(e.target as Node)) {
+        setProductsOpen(false);
+        setPinned(false);
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("mousedown", onDown);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("mousedown", onDown);
+    };
+  }, [productsOpen]);
+
+  const toggleProducts = () => {
+    cancelClose();
+    setProductsOpen((v) => {
+      if (v) setPinned(false);
+      else setPinned(true);
+      return !v;
+    });
   };
 
   return (
@@ -55,20 +87,33 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-1">
             {links.map((l) =>
               l.hasMega ? (
-                <button
+                <div
                   key={l.href}
-                  onMouseEnter={() => { cancelClose(); setProductsOpen(true); }}
+                  ref={productsRef}
+                  className="relative"
+                  onMouseEnter={cancelClose}
                   onMouseLeave={scheduleClose}
-                  onClick={() => { cancelClose(); setProductsOpen((v) => !v); }}
-                  className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 flex items-center gap-1 ${
-                    productsOpen ? "bg-white/10 text-white" : "text-white/50 hover:text-white hover:bg-white/5"
-                  }`}
                 >
-                  {l.label}
-                  <svg className={`w-3 h-3 transition-transform duration-200 ${productsOpen ? "rotate-180" : ""}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                  </svg>
-                </button>
+                  <button
+                    onClick={toggleProducts}
+                    aria-expanded={productsOpen}
+                    aria-haspopup="true"
+                    className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 flex items-center gap-1 ${
+                      productsOpen ? "bg-white/10 text-white" : "text-white/50 hover:text-white hover:bg-white/5"
+                    }`}
+                  >
+                    {l.label}
+                    <svg className={`w-3 h-3 transition-transform duration-200 ${productsOpen ? "rotate-180" : ""}`} fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
+                    </svg>
+                  </button>
+
+                  {productsOpen && (
+                    <div className="absolute left-1/2 top-full z-[70] -translate-x-1/2 pt-4">
+                      <ShiftingDropdown onClose={() => { setProductsOpen(false); setPinned(false); }} />
+                    </div>
+                  )}
+                </div>
               ) : (
                 <Link key={l.href} href={l.href} className={`px-4 py-2 rounded-lg text-sm font-semibold transition-all duration-300 ${pathname === l.href ? "bg-white/10 text-white" : "text-white/50 hover:text-white hover:bg-white/5"}`}>
                   {l.label}
@@ -86,7 +131,7 @@ export default function Navbar() {
             </Link>
           </div>
 
-          <button onClick={() => setOpen(!open)} className="md:hidden w-10 h-10 flex items-center justify-center text-white/60">
+          <button onClick={() => setOpen(!open)} className="md:hidden w-10 h-10 flex items-center justify-center text-white/60" aria-label="Toggle menu">
             {open ? (
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" /></svg>
             ) : (
@@ -95,16 +140,6 @@ export default function Navbar() {
           </button>
         </div>
       </nav>
-
-      {productsOpen && (
-        <div
-          onMouseEnter={cancelClose}
-          onMouseLeave={scheduleClose}
-          className="fixed left-1/2 top-[76px] z-[65] hidden -translate-x-1/2 md:block"
-        >
-          <ShiftingDropdown onClose={() => setProductsOpen(false)} />
-        </div>
-      )}
 
       {open && (
         <div className="fixed inset-0 z-40 md:hidden">

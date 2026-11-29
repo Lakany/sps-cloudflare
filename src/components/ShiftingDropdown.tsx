@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { type ReactNode, useEffect, useState } from "react";
+import { type ReactNode, type KeyboardEvent, useEffect, useState } from "react";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { AnimatePresence, motion } from "motion/react";
 
@@ -79,54 +79,57 @@ const categories: Category[] = [
   },
 ].map((c, idx) => ({ ...c, id: idx }));
 
-export default function ShiftingDropdown({ onClose }: { onClose?: () => void }) {
-  const [selected, setSelected] = useState<number | null>(null);
+export default function ShiftingDropdown({ onClose }: { onClose: () => void }) {
+  const [selected, setSelected] = useState<number | null>(0);
   const [dir, setDir] = useState<null | "l" | "r">(null);
 
-  const handleSetSelected = (val: number | null) => {
-    if (typeof selected === "number" && typeof val === "number") {
-      setDir(selected > val ? "r" : "l");
-    } else if (val === null) {
-      setDir(null);
-    }
+  const handleSetSelected = (val: number) => {
+    if (selected !== null && selected !== val) setDir(selected > val ? "r" : "l");
     setSelected(val);
   };
 
-  const close = () => {
-    handleSetSelected(null);
-    onClose?.();
+  const onKeyDown = (e: KeyboardEvent<HTMLDivElement>) => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    e.preventDefault();
+    const cur = selected ?? 0;
+    const next = e.key === "ArrowRight"
+      ? (cur + 1) % categories.length
+      : (cur - 1 + categories.length) % categories.length;
+    handleSetSelected(next);
+    document.getElementById(`shift-tab-${next}`)?.focus();
   };
 
   return (
-    <div
-      onMouseLeave={close}
-      className="relative flex h-fit gap-1"
-    >
-      {categories.map((c) => (
-        <button
-          id={`shift-tab-${c.id}`}
-          key={c.id}
-          onMouseEnter={() => handleSetSelected(c.id)}
-          onClick={() => handleSetSelected(c.id)}
-          className={`flex items-center gap-1 rounded-full px-3 py-1.5 text-sm transition-all duration-200 ${
-            selected === c.id
-              ? "bg-white/10 text-white"
-              : "text-white/50 hover:bg-white/5 hover:text-white"
-          }`}
-        >
-          <span>{c.label}</span>
-          <ChevronDown
-            size={14}
-            className={`transition-transform duration-200 ${
-              selected === c.id ? "rotate-180 text-white" : ""
+    <div className="relative" onKeyDown={onKeyDown}>
+      <div className="flex h-fit gap-1" role="tablist" aria-label="Product categories">
+        {categories.map((c) => (
+          <button
+            id={`shift-tab-${c.id}`}
+            key={c.id}
+            role="tab"
+            aria-selected={selected === c.id}
+            aria-controls="overlay-content"
+            onMouseEnter={() => handleSetSelected(c.id)}
+            onFocus={() => handleSetSelected(c.id)}
+            onClick={() => handleSetSelected(c.id)}
+            className={`flex items-center gap-1 rounded-full px-3 py-1.5 text-sm transition-all duration-200 outline-none focus-visible:ring-2 focus-visible:ring-[#d4890a]/60 ${
+              selected === c.id
+                ? "bg-white/10 text-white"
+                : "text-white/50 hover:bg-white/5 hover:text-white"
             }`}
-          />
-        </button>
-      ))}
+          >
+            <span>{c.label}</span>
+            <ChevronDown
+              size={14}
+              className={`transition-transform duration-200 ${selected === c.id ? "rotate-180 text-white" : ""}`}
+            />
+          </button>
+        ))}
+      </div>
 
       <AnimatePresence>
         {selected !== null && (
-          <Content dir={dir} selected={selected} onClose={close} />
+          <Content dir={dir} selected={selected} onClose={onClose} />
         )}
       </AnimatePresence>
     </div>
@@ -136,9 +139,8 @@ export default function ShiftingDropdown({ onClose }: { onClose?: () => void }) 
 function Content({
   selected,
   dir,
-  onClose,
 }: {
-  selected: number | null;
+  selected: number;
   dir: null | "l" | "r";
   onClose: () => void;
 }) {
@@ -179,7 +181,6 @@ function Content({
                 </div>
                 <Link
                   href="/services"
-                  onClick={onClose}
                   className="flex items-center gap-1 rounded-lg px-3 py-1.5 text-xs font-semibold transition-colors"
                   style={{ color: c.color, backgroundColor: c.color + "18" }}
                 >
@@ -191,7 +192,6 @@ function Content({
                   <Link
                     key={p.label}
                     href={p.href}
-                    onClick={onClose}
                     className="group flex items-center gap-3 rounded-xl border border-white/5 bg-white/[0.02] p-2 transition-all hover:border-white/15 hover:bg-white/[0.06]"
                   >
                     <span className="h-12 w-12 shrink-0 overflow-hidden rounded-lg bg-white/5">
@@ -217,18 +217,16 @@ function Content({
 
 const Bridge = () => <div className="absolute -top-[18px] left-0 right-0 h-[18px]" />;
 
-function Nub({ selected }: { selected: number | null }) {
+function Nub({ selected }: { selected: number }) {
   const [left, setLeft] = useState(0);
 
   useEffect(() => {
-    if (selected !== null) {
-      const hovered = document.getElementById(`shift-tab-${selected}`);
-      const overlay = document.getElementById("overlay-content");
-      if (!hovered || !overlay) return;
-      const r = hovered.getBoundingClientRect();
-      const o = overlay.getBoundingClientRect();
-      setLeft(r.left + r.width / 2 - o.left);
-    }
+    const hovered = document.getElementById(`shift-tab-${selected}`);
+    const overlay = document.getElementById("overlay-content");
+    if (!hovered || !overlay) return;
+    const r = hovered.getBoundingClientRect();
+    const o = overlay.getBoundingClientRect();
+    setLeft(r.left + r.width / 2 - o.left);
   }, [selected]);
 
   return (

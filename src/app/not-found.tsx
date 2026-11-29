@@ -13,8 +13,6 @@ export default function NotFound() {
       <div className="absolute inset-0 hero-grid-animated opacity-30" />
 
       {/* Glow orbs */}
-      <div className="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-[#d4890a]/8 rounded-full blur-[150px]" />
-      <div className="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-blue-500/5 rounded-full blur-[120px]" />
 
       {/* Floating particles */}
       {Array.from({ length: 20 }).map((_, i) => (

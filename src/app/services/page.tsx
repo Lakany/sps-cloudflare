@@ -42,10 +42,10 @@ const categories = [
       </svg>
     ),
     subs: [
-      { slug: "rx-50-10-16t", name: "RX 50 Electric Forklifts", tag: "Compact electric power", img: "/still-electric.jpg", desc: "Zero emission, quiet operation. 1.0 – 1.6t capacity. Ideal for indoor use." },
+      { slug: "rx-50-10-16t", name: "RX 50 Electric Forklifts", tag: "Compact electric power", img: "/still-electric.jpg", desc: "Zero emission, quiet operation. 1.0 â€“ 1.6t capacity. Ideal for indoor use." },
       { slug: "rx-60-25-35t", name: "RX 60 Electric 2.5-3.5t", tag: "Heavy duty electric", img: "/still-electric.jpg", desc: "Powerful electric forklift for heavy duty indoor applications." },
-      { slug: "rx-60-35-50t", name: "RX 60 Electric 3.5-5.0t", tag: "Medium-heavy electric", img: "/still-electric.jpg", desc: "3.5 – 5.0t electric forklift for demanding operations." },
-      { slug: "rx-70-16-20t", name: "RX 70 Diesel/LP Gas", tag: "Everything is covered", img: "/still-diesel.jpg", desc: "Powerful and versatile. 1.6 – 8.0t diesel and LP gas. Outdoor and heavy duty." },
+      { slug: "rx-60-35-50t", name: "RX 60 Electric 3.5-5.0t", tag: "Medium-heavy electric", img: "/still-electric.jpg", desc: "3.5 â€“ 5.0t electric forklift for demanding operations." },
+      { slug: "rx-70-16-20t", name: "RX 70 Diesel/LP Gas", tag: "Everything is covered", img: "/still-diesel.jpg", desc: "Powerful and versatile. 1.6 â€“ 8.0t diesel and LP gas. Outdoor and heavy duty." },
       { slug: "fm-x", name: "FM-X Reach Truck", tag: "Innovation at every level", img: "/still-electric.jpg", desc: "High lift heights in narrow aisles. Excellent visibility and ergonomics." },
       { slug: "fm-x-se", name: "FM-X SE Reach Truck", tag: "Special edition", img: "/still-electric.jpg", desc: "Special edition reach truck with enhanced features." },
       { slug: "opx-20-25-plus", name: "OPX Order Pickers", tag: "Our professionals", img: "/still-diesel.jpg", desc: "Efficient order picking at various heights. Operator platform models." },
@@ -154,7 +154,6 @@ export default function Services() {
       {/* Hero */}
       <section className="relative pt-32 pb-20 bg-[#0a0f1c] overflow-hidden">
         <div className="absolute inset-0 hero-grid opacity-20" />
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-[#d4890a]/5 rounded-full blur-[150px]" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">Our Products</span>
@@ -162,7 +161,7 @@ export default function Services() {
               Complete <span className="text-gradient">Solutions</span>
             </h1>
             <p className="text-white/40 text-lg max-w-2xl">
-              From storage systems to forklift trucks, industrial doors to access platforms — we provide everything your warehouse needs.
+              From storage systems to forklift trucks, industrial doors to access platforms â€” we provide everything your warehouse needs.
             </p>
           </ScrollReveal>
         </div>

@@ -9,7 +9,6 @@ export default function About() {
       {/* Hero */}
       <section className="relative pt-32 pb-20 bg-[#0a0f1c] overflow-hidden">
         <div className="absolute inset-0 hero-grid opacity-20" />
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-[#d4890a]/5 rounded-full blur-[150px]" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">About Us</span>
@@ -23,7 +22,6 @@ export default function About() {
 
       {/* Story */}
       <section className="py-28 bg-white relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#d4890a]/3 rounded-full blur-[120px]" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-16 items-start">
             <ScrollReveal>
@@ -71,7 +69,6 @@ export default function About() {
       {/* Stats */}
       <section className="py-20 bg-[#0a0f1c] relative overflow-hidden">
         <div className="absolute inset-0 hero-grid opacity-10" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#d4890a]/10 rounded-full blur-[150px]" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
             {[
@@ -94,7 +91,6 @@ export default function About() {
 
       {/* Timeline */}
       <section className="py-28 bg-gray-50 relative overflow-hidden">
-        <div className="absolute bottom-0 right-0 w-72 h-72 bg-[#d4890a]/5 rounded-full blur-[80px]" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <div className="text-center mb-16">

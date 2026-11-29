@@ -27,7 +27,6 @@ export default async function ProductDetail({ params }: { params: Promise<{ slug
       {/* Hero */}
       <section className="relative pt-32 pb-16 bg-[#0a0f1c] overflow-hidden">
         <div className="absolute inset-0 hero-grid opacity-20" />
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-[#d4890a]/5 rounded-full blur-[150px]" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-sm text-white/30 mb-8">

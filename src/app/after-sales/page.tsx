@@ -16,7 +16,6 @@ export default function AfterSales() {
       {/* Hero */}
       <section className="relative pt-32 pb-20 bg-[#0a0f1c] overflow-hidden">
         <div className="absolute inset-0 hero-grid opacity-20" />
-        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[800px] bg-[#d4890a]/5 rounded-full blur-[150px]" />
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScrollReveal>
             <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">After Sales</span>

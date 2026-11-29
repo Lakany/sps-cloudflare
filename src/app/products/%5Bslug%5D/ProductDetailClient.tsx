@@ -17,8 +17,6 @@ function ProductHero({ service }: { service: SubService }) {
         <div className="absolute inset-0 bg-gradient-to-t from-[#0a0f1c] via-[#0a0f1c]/80 to-[#0a0f1c]/40" />
       </div>
       <div className="absolute inset-0 hero-grid opacity-20" />
-      <div className="absolute top-1/4 right-1/4 w-[400px] h-[400px] bg-[#d4890a]/10 rounded-full blur-[120px]" />
-      <div className="absolute bottom-0 left-0 w-[300px] h-[300px] bg-blue-500/5 rounded-full blur-[100px]" />
 
       {Array.from({ length: 15 }).map((_, i) => (
         <div
@@ -144,7 +142,6 @@ export default function ProductDetailClient({ service }: { service: SubService }
       <ProductHero service={service} />
 
       <section className="py-20 bg-white relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-[#d4890a]/3 rounded-full blur-[120px]" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
           <div className="grid lg:grid-cols-5 gap-12">
             <div className="lg:col-span-3">
@@ -262,7 +259,6 @@ export default function ProductDetailClient({ service }: { service: SubService }
 
       <section className="py-20 bg-[#0a0f1c] relative overflow-hidden">
         <div className="absolute inset-0 hero-grid opacity-20" />
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-[#d4890a]/5 rounded-full blur-[150px]" />
         <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <ScrollReveal>
             <h2 className="text-3xl md:text-4xl font-black text-white mb-4">Need This Product?</h2>

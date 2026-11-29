@@ -1,128 +1,124 @@
 "use client";
 
+import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
-import CountUp from "@/components/CountUp";
 
 export default function About() {
   return (
     <>
-      {/* Hero */}
-      <section className="relative pt-32 pb-20 bg-[#0a0f1c] overflow-hidden">
-        <div className="absolute inset-0 hero-grid opacity-20" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <ScrollReveal>
-            <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">About Us</span>
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-black text-white mb-6">
-              Space Saver <span className="text-gradient">International</span>
-            </h1>
-            <p className="text-white/40 text-lg max-w-2xl">Established in 2004, we are one of the leading solution providers in Jordan and the Middle East.</p>
-          </ScrollReveal>
-        </div>
-      </section>
-
-      {/* Story */}
-      <section className="py-28 bg-white relative overflow-hidden">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-2 gap-16 items-start">
-            <ScrollReveal>
-              <div>
-                <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">Our Story</span>
-                <h2 className="text-4xl md:text-5xl font-black text-[#0a0f1c] leading-tight mb-8">
-                  We Exclusively Specialize in{" "}
-                  <span className="text-gradient">Providing Space</span>
-                </h2>
-                <div className="space-y-5 text-gray-500 leading-relaxed">
-                  <p>
-                    <strong className="text-[#0a0f1c]">SPACE SAVER INTL was established in 2004</strong> with modern ideas and up to date standards, having vision for the future of industrial and commercial projects with unchanged dedication in Jordan and countries, as we became one of the main solutions providers for racking and advanced storage solutions, material handling equipment, forklift trucks, all types of industrial doors and loading technology equipment.
-                  </p>
-                  <p>
-                    We are one of the leading solution providers of swing and advanced racking solutions. SPACE SAVER INTL is moving toward a high stage in this field, as we were able to get all the projects done with the highest quality of performance.
-                  </p>
-                  <p>
-                    Our purpose is to provide the market with the latest technology as we are always aware of customers and project new requirements supporting our products using up-to-date tools and technologies.
-                  </p>
-                </div>
-              </div>
-            </ScrollReveal>
-
-            <ScrollReveal delay={0.2}>
-              <div className="space-y-5">
-                {[
-                  { title: "Our Mission", desc: "To become one of the best solution providers for handling materials, advanced storage technology, all types of industrial doors and loading technology equipment which will improve your work procedure and give more secure, less cost, high quality products for your industrial and commercial projects.", color: "from-[#d4890a] to-[#a06800]" },
-                  { title: "Core Business", desc: "We don't provide products only, we also study the construction and plans to provide useful solutions for storage systems, warehouses, forklift trucks, and all types of industrial doors and loading technology equipment. With us, clients can reach the maximum possible extent of their expectation by optimizing space with safe and modern products.", color: "from-blue-600 to-blue-800" },
-                  { title: "After-Sales Service", desc: "We also provide the best support and after-sales service for our customers. Warehousing is our business core, we also supply various door solutions for commercial buildings and industrial projects. We also help recommend the perfect solution for the right application for consultancies and contractors.", color: "from-emerald-600 to-emerald-800" },
-                ].map((item) => (
-                  <div key={item.title} className="relative group">
-                    <div className="relative bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-lg transition-shadow">
-                      <div className={`w-1 h-12 bg-gradient-to-b ${item.color} rounded-full absolute left-0 top-0`} />
-                      <h3 className="font-bold text-lg text-[#0a0f1c] mb-2 pl-4">{item.title}</h3>
-                      <p className="text-sm text-gray-500 leading-relaxed pl-4">{item.desc}</p>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </ScrollReveal>
+      {/* HERO */}
+      <section className="relative flex items-end overflow-hidden bg-[#080c14] pb-16 pt-40">
+        <img src="/warehouse-interior.jpg" alt="" className="absolute inset-0 h-full w-full object-cover opacity-20 grayscale" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#080c14] via-[#080c14]/70 to-transparent" />
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="mb-6 flex items-center gap-3">
+            <span className="h-px w-10 bg-[#e08a1e]" />
+            <span className="font-mono text-[11px] uppercase tracking-[0.3em] text-white/50">Established 2004 · Amman, Jordan</span>
           </div>
+          <h1 className="max-w-5xl font-[family-name:var(--font-display)] text-[clamp(3.5rem,10vw,8rem)] font-extrabold uppercase leading-[0.85] tracking-tight text-[#f4f1ea]">
+            Space Saver <span className="text-[#e08a1e]">International.</span>
+          </h1>
+          <p className="mt-8 max-w-2xl text-base leading-relaxed text-white/55 sm:text-lg">
+            One of Jordan&apos;s leading solution providers for warehousing and material handling —
+            serving industrial and commercial projects across the Middle East since 2004.
+          </p>
         </div>
       </section>
 
-      {/* Stats */}
-      <section className="py-20 bg-[#0a0f1c] relative overflow-hidden">
-        <div className="absolute inset-0 hero-grid opacity-10" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
-            {[
-              { value: 20, suffix: "+", label: "Years in Business" },
-              { value: 200, suffix: "+", label: "Team Members" },
-              { value: 500, suffix: "+", label: "Projects Completed" },
-              { value: 1000, suffix: "+", label: "Happy Clients" },
-            ].map((stat) => (
-              <div key={stat.label} className="text-center glass rounded-xl p-6">
-                <div className="text-4xl font-black text-white mb-1">
-                  <CountUp target={stat.value} />
-                  <span className="text-gradient">{stat.suffix}</span>
-                </div>
-                <div className="text-xs text-white/30 uppercase tracking-widest">{stat.label}</div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Timeline */}
-      <section className="py-28 bg-gray-50 relative overflow-hidden">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <ScrollReveal>
-            <div className="text-center mb-16">
-              <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">Our Journey</span>
-              <h2 className="text-4xl md:text-5xl font-black text-[#0a0f1c]">Milestones</h2>
+      {/* STORY */}
+      <section className="bg-[#f2efe8] py-20 text-[#14181f] sm:py-28">
+        <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16 lg:px-10">
+          <ScrollReveal className="lg:col-span-7">
+            <div className="mb-8 flex items-center gap-4 border-t border-[#14181f]/20 pt-4">
+              <span className="font-mono text-[11px] tracking-[0.2em] text-[#c97610]">01</span>
+              <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-[#14181f]/50">Our story</span>
+            </div>
+            <h2 className="max-w-2xl font-[family-name:var(--font-display)] text-5xl font-bold uppercase leading-[0.92] tracking-tight sm:text-6xl">
+              We exclusively specialize in <span className="text-[#c97610]">providing space.</span>
+            </h2>
+            <div className="mt-8 space-y-5 text-base leading-relaxed text-[#14181f]/65">
+              <p><strong className="font-semibold text-[#14181f]">SPACE SAVER INTL was established in 2004</strong> with modern ideas and up-to-date standards, with a clear vision for the future of industrial and commercial projects in Jordan and the region. We became one of the main solutions providers for racking and advanced storage systems, material handling equipment, forklift trucks, industrial doors and loading technology.</p>
+              <p>We are one of the leading providers of advanced racking solutions, moving toward a high stage in this field by delivering projects with the highest quality of performance.</p>
+              <p>Our purpose is to bring the latest technology to the market, supporting our products with up-to-date tools and continuously responding to customer and project requirements.</p>
             </div>
           </ScrollReveal>
+          <ScrollReveal className="lg:col-span-5 lg:pt-20" delay={0.1}>
+            <div className="space-y-px border border-[#14181f]/12 bg-[#14181f]/12">
+              {[
+                { n: "01", t: "Our Mission", d: "To be among the best solution providers for material handling, advanced storage, industrial doors and loading equipment — improving workflow with safer, more efficient, higher-quality systems." },
+                { n: "02", t: "Core Business", d: "We don't only supply products. We study construction drawings and plans to specify storage systems, warehouses, forklifts and doors that optimize space safely." },
+                { n: "03", t: "After-Sales Service", d: "The strongest support in the market: maintenance teams, spare parts and guidance for consultancies and contractors choosing the right application." },
+              ].map((item) => (
+                <div key={item.n} className="bg-[#f2efe8] p-6">
+                  <span className="font-mono text-[11px] text-[#c97610]">{item.n}</span>
+                  <h3 className="mt-2 font-[family-name:var(--font-display)] text-2xl font-semibold uppercase tracking-wide">{item.t}</h3>
+                  <p className="mt-2 text-sm leading-relaxed text-[#14181f]/55">{item.d}</p>
+                </div>
+              ))}
+            </div>
+          </ScrollReveal>
+        </div>
+      </section>
 
-          <div className="relative">
-            <div className="absolute left-1/2 -translate-x-1/2 w-0.5 h-full bg-gradient-to-b from-[#d4890a] to-blue-600 hidden md:block" />
+      {/* FACTS */}
+      <section className="border-y border-[#e08a1e]/20 bg-[#0b0e14]">
+        <div className="mx-auto grid max-w-7xl grid-cols-2 divide-[#e08a1e]/15 md:grid-cols-4 md:divide-x">
+          {[
+            { n: "2004", l: "Established" },
+            { n: "20+", l: "Years in business" },
+            { n: "6", l: "Service teams" },
+            { n: "MENA", l: "Regional reach" },
+          ].map((f) => (
+            <div key={f.l} className="border-b border-[#e08a1e]/15 px-5 py-8 md:border-b-0 sm:px-8">
+              <div className="font-[family-name:var(--font-display)] text-4xl font-bold leading-none text-[#f4f1ea] sm:text-5xl">{f.n}</div>
+              <div className="mt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-white/35">{f.l}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+
+      {/* TIMELINE */}
+      <section className="bg-[#f2efe8] py-20 text-[#14181f] sm:py-28">
+        <div className="mx-auto max-w-5xl px-5 sm:px-8 lg:px-10">
+          <ScrollReveal>
+            <div className="mb-12 flex items-center gap-4 border-t border-[#14181f]/20 pt-4">
+              <span className="font-mono text-[11px] tracking-[0.2em] text-[#c97610]">02</span>
+              <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-[#14181f]/50">Our journey</span>
+            </div>
+            <h2 className="font-[family-name:var(--font-display)] text-5xl font-bold uppercase tracking-tight sm:text-6xl">Milestones.</h2>
+          </ScrollReveal>
+          <div className="mt-12 border-t border-[#14181f]/15">
             {[
               { year: "2004", title: "Founded", desc: "SPACE SAVER INTL established in Amman, Jordan with a vision for industrial excellence." },
-              { year: "2010", title: "STILL Partnership", desc: "Became authorized dealer for STILL forklifts, expanding our material handling capabilities." },
-              { year: "2015", title: "HAULOTTE Partnership", desc: "Added HAULOTTE access platforms to our product portfolio, covering aerial work solutions." },
-              { year: "2020", title: "Regional Expansion", desc: "Expanded operations across Jordan and neighboring countries with 200+ team members." },
-              { year: "2024", title: "EIKTO Lithium", desc: "Partnered with EIKTO for lithium ion battery solutions, leading the energy transition." },
+              { year: "2010", title: "STILL Partnership", desc: "Authorized dealer for STILL forklifts, expanding material handling capabilities." },
+              { year: "2015", title: "HAULOTTE Partnership", desc: "Added HAULOTTE access platforms, covering aerial work solutions." },
+              { year: "2020", title: "Regional Expansion", desc: "Expanded operations across Jordan and neighbouring markets." },
+              { year: "2024", title: "EIKTO Lithium", desc: "Partnered with EIKTO for lithium-ion battery solutions, leading the energy transition." },
             ].map((item, i) => (
-              <ScrollReveal key={item.year} delay={i * 0.1}>
-                <div className={`relative flex items-center gap-8 mb-12 ${i % 2 === 0 ? "md:flex-row" : "md:flex-row-reverse"}`}>
-                  <div className="hidden md:block w-1/2" />
-                  <div className="absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-[#d4890a] rounded-full border-4 border-white shadow-lg z-10 hidden md:block" />
-                  <div className="w-full md:w-1/2">
-                    <div className="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:shadow-lg transition-shadow">
-                      <span className="text-gradient font-black text-2xl">{item.year}</span>
-                      <h3 className="font-bold text-lg text-[#0a0f1c] mt-1">{item.title}</h3>
-                      <p className="text-sm text-gray-400 mt-1">{item.desc}</p>
-                    </div>
-                  </div>
+              <ScrollReveal key={item.year} delay={i * 0.05}>
+                <div className="grid grid-cols-[80px_1fr] gap-4 border-b border-[#14181f]/15 py-7 sm:grid-cols-[140px_1fr_1.2fr] sm:gap-8">
+                  <span className="font-[family-name:var(--font-display)] text-3xl font-bold text-[#c97610] sm:text-4xl">{item.year}</span>
+                  <h3 className="font-[family-name:var(--font-display)] text-2xl font-semibold uppercase tracking-wide sm:text-3xl">{item.title}</h3>
+                  <p className="col-span-2 text-sm leading-relaxed text-[#14181f]/55 sm:col-span-1">{item.desc}</p>
                 </div>
               </ScrollReveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* CTA */}
+      <section className="bg-[#e08a1e] py-16 text-[#0b0e14] sm:py-20">
+        <div className="mx-auto flex max-w-7xl flex-col gap-8 px-5 sm:px-8 lg:flex-row lg:items-end lg:justify-between lg:px-10">
+          <ScrollReveal>
+            <h2 className="max-w-2xl font-[family-name:var(--font-display)] text-5xl font-extrabold uppercase leading-[0.9] tracking-tight sm:text-6xl">
+              Work with us on your <span className="text-[#f2efe8]">next project.</span>
+            </h2>
+          </ScrollReveal>
+          <Link href="/contact" className="group inline-flex shrink-0 items-center justify-between gap-10 bg-[#0b0e14] px-8 py-5 font-semibold text-[#f4f1ea] transition-colors hover:bg-[#14181f]">
+            Get in touch
+            <svg className="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 12h14m-6-6 6 6-6 6" /></svg>
+          </Link>
         </div>
       </section>
     </>

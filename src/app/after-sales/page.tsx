@@ -4,43 +4,51 @@ import Link from "next/link";
 import ScrollReveal from "@/components/ScrollReveal";
 
 const services = [
-  { title: "Maintenance", desc: "Our goal is to ensure optimal reliability and performance through servicing intervals, service agreements and safety checks tailored to your specific needs. We prevent repairs before they arise. Costs can be planned, and you are free to focus on your core business.", icon: "M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z", color: "from-[#d4890a] to-[#a06800]" },
-  { title: "Quick Response", desc: "SPS has 6 maintenance teams ready to respond to any service as soon as possible. Our staff are well trained and equipped with the latest equipment and tools to fix any problem you may encounter.", icon: "M13 10V3L4 14h7v7l9-11h-7z", color: "from-blue-600 to-blue-800" },
-  { title: "Spare Parts", desc: "Because our priority is to serve you with no time, we have our own spare parts warehouse. If the spare part is not in our stock, it can be obtained in a short time.", icon: "M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4", color: "from-emerald-600 to-emerald-800" },
-  { title: "Battery Services", desc: "SPS has the latest equipment for battery inspection and diagnosis. We provide full repairs for lead acid batteries and regeneration for dead battery cells to extend battery life and improve functionality.", icon: "M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16", color: "from-rose-600 to-rose-800" },
+  { n: "01", title: "Maintenance", desc: "Our goal is optimal reliability and performance through service intervals, agreements and safety checks tailored to your operation. We prevent repairs before they arise, so costs stay planned and your team stays focused." },
+  { n: "02", title: "Quick Response", desc: "Six maintenance teams are ready to respond. Our technicians are trained and equipped with the latest tools to diagnose and resolve problems on site, fast." },
+  { n: "03", title: "Spare Parts", desc: "Our own spare parts warehouse keeps downtime short. If a part isn't in stock, our supplier network gets it to you in the shortest possible time." },
+  { n: "04", title: "Battery Services", desc: "Latest equipment for battery inspection and diagnosis. Full repairs for lead-acid batteries and regeneration of dead cells to extend service life and restore performance." },
 ];
 
 export default function AfterSales() {
   return (
     <>
-      {/* Hero */}
-      <section className="relative pt-32 pb-20 bg-[#0a0f1c] overflow-hidden">
-        <div className="absolute inset-0 hero-grid opacity-20" />
-        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <ScrollReveal>
-            <span className="inline-block text-[#d4890a] font-bold text-sm uppercase tracking-[0.2em] mb-4">After Sales</span>
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-black text-white mb-6">
-              After Sales <span className="text-gradient">Services</span>
-            </h1>
-            <p className="text-white/40 text-lg max-w-2xl">We apply the whole of our knowledge and concentrated expertise to tailor-made partnership concepts, because we know the importance of a good partnership.</p>
-          </ScrollReveal>
+      {/* HERO */}
+      <section className="relative flex items-end overflow-hidden bg-[#080c14] pb-16 pt-40">
+        <img src="/still-service.jpg" alt="" className="absolute inset-0 h-full w-full object-cover opacity-20 grayscale" onError={(e) => { (e.target as HTMLImageElement).style.display = "none"; }} />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#080c14] via-[#080c14]/70 to-transparent" />
+        <div className="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10">
+          <div className="mb-6 flex items-center gap-3">
+            <span className="h-px w-10 bg-[#e08a1e]" />
+            <span className="font-mono text-[11px] uppercase tracking-[0.3em] text-white/50">6 teams · Jordan &amp; region</span>
+          </div>
+          <h1 className="max-w-5xl font-[family-name:var(--font-display)] text-[clamp(3.5rem,10vw,8rem)] font-extrabold uppercase leading-[0.85] tracking-tight text-[#f4f1ea]">
+            After sales <span className="text-[#e08a1e]">services.</span>
+          </h1>
+          <p className="mt-8 max-w-2xl text-base leading-relaxed text-white/55 sm:text-lg">
+            We apply our full expertise to tailored partnership concepts — because a good
+            partnership continues long after the equipment is installed.
+          </p>
         </div>
       </section>
 
-      {/* Services */}
-      <section className="py-28 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid md:grid-cols-2 gap-8">
+      {/* SERVICES */}
+      <section className="bg-[#f2efe8] py-20 text-[#14181f] sm:py-28">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+          <ScrollReveal>
+            <div className="mb-12 flex items-center gap-4 border-t border-[#14181f]/20 pt-4">
+              <span className="font-mono text-[11px] tracking-[0.2em] text-[#c97610]">01—04</span>
+              <span className="font-mono text-[11px] uppercase tracking-[0.25em] text-[#14181f]/50">Support</span>
+            </div>
+          </ScrollReveal>
+          <div className="grid gap-px border border-[#14181f]/12 bg-[#14181f]/12 sm:grid-cols-2">
             {services.map((s, i) => (
-              <ScrollReveal key={s.title} delay={i * 0.1}>
-                <div className="glass-card rounded-2xl p-8 h-full">
-                  <div className={`w-14 h-14 rounded-2xl bg-gradient-to-br ${s.color} flex items-center justify-center text-white mb-6 shadow-xl`}>
-                    <svg className="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d={s.icon} />
-                    </svg>
-                  </div>
-                  <h3 className="font-bold text-xl text-[#0a0f1c] mb-3">{s.title}</h3>
-                  <p className="text-gray-400 leading-relaxed">{s.desc}</p>
+              <ScrollReveal key={s.title} delay={(i % 2) * 0.05}>
+                <div className="flex h-full flex-col bg-[#f2efe8] p-8 sm:p-10">
+                  <span className="font-mono text-[11px] text-[#c97610]">{s.n}</span>
+                  <h2 className="mt-4 font-[family-name:var(--font-display)] text-4xl font-bold uppercase tracking-tight sm:text-5xl">{s.title}</h2>
+                  <p className="mt-4 flex-1 text-sm leading-relaxed text-[#14181f]/60">{s.desc}</p>
+                  <div className="mt-8 h-px w-full bg-[#14181f]/12" />
                 </div>
               </ScrollReveal>
             ))}
@@ -49,19 +57,17 @@ export default function AfterSales() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-[#0a0f1c] relative overflow-hidden">
-        <div className="absolute inset-0 hero-grid opacity-10" />
-        <div className="relative max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <section className="bg-[#e08a1e] py-16 text-[#0b0e14] sm:py-20">
+        <div className="mx-auto flex max-w-7xl flex-col gap-8 px-5 sm:px-8 lg:flex-row lg:items-end lg:justify-between lg:px-10">
           <ScrollReveal>
-            <h2 className="text-3xl md:text-4xl font-black text-white mb-6">Need Service Support?</h2>
-            <p className="text-white/40 mb-8">Contact our after-sales team for maintenance, spare parts, or battery services.</p>
-            <Link href="/contact" className="inline-flex items-center gap-3 px-8 py-4 bg-gradient-to-r from-[#d4890a] to-[#a06800] text-white rounded-xl font-bold text-lg transition-all duration-500 hover:shadow-[0_0_40px_rgba(212,137,10,0.3)]">
-              Contact Service Team
-              <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </Link>
+            <h2 className="max-w-2xl font-[family-name:var(--font-display)] text-5xl font-extrabold uppercase leading-[0.9] tracking-tight sm:text-6xl">
+              Need service <span className="text-[#f2efe8]">support?</span>
+            </h2>
           </ScrollReveal>
+          <Link href="/contact" className="group inline-flex shrink-0 items-center justify-between gap-10 bg-[#0b0e14] px-8 py-5 font-semibold text-[#f4f1ea] transition-colors hover:bg-[#14181f]">
+            Contact the service team
+            <svg className="h-4 w-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 12h14m-6-6 6 6-6 6" /></svg>
+          </Link>
         </div>
       </section>
     </>
